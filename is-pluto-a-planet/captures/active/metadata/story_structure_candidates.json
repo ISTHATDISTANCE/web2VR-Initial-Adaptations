@@ -1,0 +1,2389 @@
+{
+  "story_url": "https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html",
+  "timestamp": "2026-06-09T02:23:55.541Z",
+  "title": "Quiz: Is Pluto a Planet? What Makes a Planet a Planet, Anyway? - The New York Times",
+  "captions": [
+    {
+      "category": "caption",
+      "index": 1,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "Victoire Douniama for The New York Times"
+    },
+    {
+      "category": "caption",
+      "index": 2,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "Daniel Baker"
+    },
+    {
+      "category": "caption",
+      "index": 3,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "Rebecca Noble for The New York Times"
+    },
+    {
+      "category": "caption",
+      "index": 4,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "Daniel Becerril/Reuters"
+    },
+    {
+      "category": "caption",
+      "index": 5,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "Marcus Quigley"
+    },
+    {
+      "category": "caption",
+      "index": 6,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "John Sotomayor/The New York Times"
+    },
+    {
+      "category": "caption",
+      "index": 8,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "The New York Times"
+    },
+    {
+      "category": "caption",
+      "index": 9,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "Angelina Katsanis/Reuters"
+    },
+    {
+      "category": "caption",
+      "index": 10,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "Courtesy of Lionard Luxury Real Estate"
+    },
+    {
+      "category": "caption",
+      "index": 11,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "HBO"
+    },
+    {
+      "category": "caption",
+      "index": 12,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "Goran Afarek/Alamy"
+    },
+    {
+      "category": "caption",
+      "index": 13,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "AP Images"
+    },
+    {
+      "category": "caption",
+      "index": 14,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "Igor Ivanko/Agence France-Presse — Getty Images"
+    },
+    {
+      "category": "caption",
+      "index": 15,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "Todd Heisler/The New York Times"
+    },
+    {
+      "category": "caption",
+      "index": 16,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "Illustration by Tomi Um"
+    },
+    {
+      "category": "caption",
+      "index": 17,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "figcaption",
+      "id": "",
+      "className": "css-1jrkbnf",
+      "text": "Poppy Lynch for The New York Times"
+    }
+  ],
+  "scroll_steps": [
+    {
+      "category": "scroll_step",
+      "index": 0,
+      "selector": "[data-step], [data-scrollama-index], [class*='step'], [class*='scroll-step']",
+      "tag": "div",
+      "id": "",
+      "className": "cascade stepper not-complete",
+      "text": "This debate about the icy world that used to be the ninth planet of the solar system is as much linguistics as science, and it is not a question with simple answers. But it is a fascinating story about an ancient word with shifting meanings, humanity’s evolving views of its place in the cosmos and the process of scientific discovery, which like all human endeavors, can be messy and contentious. Are you open to changing your mind about Pluto? Let’s ask a few questions to see where you stand on this question of planetary importance. A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth's.Do you think Pluto should be considered a planet? 70%Yes. 30%No."
+    },
+    {
+      "category": "scroll_step",
+      "index": 1,
+      "selector": "[data-step], [data-scrollama-index], [class*='step'], [class*='scroll-step']",
+      "tag": "div",
+      "id": "step-1634843600030",
+      "className": "fade faded mounted step",
+      "text": "This debate about the icy world that used to be the ninth planet of the solar system is as much linguistics as science, and it is not a question with simple answers. But it is a fascinating story about an ancient word with shifting meanings, humanity’s evolving views of its place in the cosmos and the process of scientific discovery, which like all human endeavors, can be messy and contentious. Are you open to changing your mind about Pluto? Let’s ask a few questions to see where you stand on this question of planetary importance. A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth's.Do you think Pluto should be considered a planet? 70%Yes. 30%No."
+    }
+  ],
+  "slides": [
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 0,
+      "tag": "div",
+      "attributes": {
+        "class": "cascade stepper not-complete"
+      },
+      "text": "This debate about the icy world that used to be the ninth planet of the solar system is as much linguistics as science, and it is not a question with simple answers. But it is a fascinating story about an ancient word with shifting meanings, humanity’s evolving views of its place in the cosmos and the process of scientific discovery, which like all human endeavors, can be messy and contentious. Are you open to changing your mind about Pluto? Let’s ask a few questions to see where you stand on this question of planetary importance. A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth's.Do you think Pluto should be considered a planet? 70%Yes. 30%No."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 1,
+      "tag": "div",
+      "attributes": {
+        "id": "step-1634843600030",
+        "class": "fade faded mounted step"
+      },
+      "text": "This debate about the icy world that used to be the ninth planet of the solar system is as much linguistics as science, and it is not a question with simple answers. But it is a fascinating story about an ancient word with shifting meanings, humanity’s evolving views of its place in the cosmos and the process of scientific discovery, which like all human endeavors, can be messy and contentious. Are you open to changing your mind about Pluto? Let’s ask a few questions to see where you stand on this question of planetary importance. A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth's.Do you think Pluto should be considered a planet? 70%Yes. 30%No."
+    }
+  ],
+  "headings": [
+    {
+      "category": "heading",
+      "index": 0,
+      "selector": "h1",
+      "tag": "h1",
+      "id": "interactive-heading",
+      "className": "interactive-heading css-1uc375s e1h9rw200",
+      "text": "Is Pluto a Planet? What’s a Planet, Anyway?"
+    }
+  ],
+  "keyword_matches": [
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 306171,
+      "context": "es\":[]},\"three_canvas-1637601485764\":{\"id\":\"three_canvas-1637601485764\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth\\'s.\"},\"entities\":[]},\"three_canva"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 306513,
+      "context": "ies\":[]},\"three_canvas-1637601605681\":{\"id\":\"three_canvas-1637601605681\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Eris. It is gray and round, with a radius about 1/5 the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601689"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 306844,
+      "context": "es\":[]},\"three_canvas-1637601689295\":{\"id\":\"three_canvas-1637601689295\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Ceres. It\\'s gray with craters, semi-round, with a radius about 1/13th the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"thre"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 307193,
+      "context": "ies\":[]},\"three_canvas-1637601743612\":{\"id\":\"three_canvas-1637601743612\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_moon_alone.glb\",\"altText\":\"A 3D model of the earth\\'s moon. It is light gray with craters, round, with a radius about 1/4th the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"accordion"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 319914,
+      "context": "es\":[]},\"three_canvas-1639608693971\":{\"id\":\"three_canvas-1639608693971\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"three_canvas-1639608771444\":{\"id\":\"three_canvas-1639608771444\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adve"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 320135,
+      "context": "es\":[]},\"three_canvas-1639608771444\":{\"id\":\"three_canvas-1639608771444\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_vesta_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"text-1639609248882\":{\"id\":\"text-1639609248882\",\"type\":\"text\",\"data\":{\"content\":\"# Perhaps the best answer is that it depends.\\\\r\\\\n\\\\"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 849515,
+      "context": "Sc})),n.d(r,\"Font\",(function(){return Tg})),n.d(r,\"FontLoader\",(function(){return Eg})),n.d(r,\"FrontSide\",(function(){return lt})),n.d(r,\"Frustum\",(function(){return Ns})),n.d(r,\"GLBufferAttribute\",(function(){return Jp})),n.d(r,\"GLSL1\",(function(){return Pi})),n.d(r,\"GLSL3\",(function(){return Ai})),n.d(r,\"GammaEncoding\",(function(){return qr})),n.d(r,\"GreaterD"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 978043,
+      "context": "te(\"position\",new Va(t,3)),this}computeBoundingBox(){null===this.boundingBox&&(this.boundingBox=new co);const e=this.attributes.position,t=this.morphAttributes.position;if(e&&e.isGLBufferAttribute)return console.error('THREE.BufferGeometry.computeBoundingBox(): GLBufferAttribute requires a manual bounding box. Alternatively set \"mesh.frustumCulled\" to \"false\".'"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 978126,
+      "context": ".boundingBox=new co);const e=this.attributes.position,t=this.morphAttributes.position;if(e&&e.isGLBufferAttribute)return console.error('THREE.BufferGeometry.computeBoundingBox(): GLBufferAttribute requires a manual bounding box. Alternatively set \"mesh.frustumCulled\" to \"false\".',this),void this.boundingBox.set(new so(-1/0,-1/0,-1/0),new so(1/0,1/0,1/0));if(voi"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 979145,
+      "context": "ave NaN values.',this)}computeBoundingSphere(){null===this.boundingSphere&&(this.boundingSphere=new Oo);const e=this.attributes.position,t=this.morphAttributes.position;if(e&&e.isGLBufferAttribute)return console.error('THREE.BufferGeometry.computeBoundingSphere(): GLBufferAttribute requires a manual bounding sphere. Alternatively set \"mesh.frustumCulled\" to \"fa"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 979231,
+      "context": "ingSphere=new Oo);const e=this.attributes.position,t=this.morphAttributes.position;if(e&&e.isGLBufferAttribute)return console.error('THREE.BufferGeometry.computeBoundingSphere(): GLBufferAttribute requires a manual bounding sphere. Alternatively set \"mesh.frustumCulled\" to \"false\".',this),void this.boundingSphere.set(new so,1/0);if(e){const n=this.boundingSpher"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 1004851,
+      "context": "ribute&&(e=e.data),r.get(e)},remove:function(t){t.isInterleavedBufferAttribute&&(t=t.data);const n=r.get(t);n&&(e.deleteBuffer(n.buffer),r.delete(t))},update:function(t,i){if(t.isGLBufferAttribute){const e=r.get(t);return void((!e||e.version<t.version)&&r.set(t,{buffer:t.buffer,type:t.type,bytesPerElement:t.elementSize,version:t.version}))}t.isInterleavedBuffer"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 1133010,
+      "context": ",a,s){if(0===s)return;let l,u;if(i)l=e,u=\"drawArraysInstanced\";else if(l=t.get(\"ANGLE_instanced_arrays\"),u=\"drawArraysInstancedANGLE\",null===l)return void console.error(\"THREE.WebGLBufferRenderer: using THREE.InstancedBufferGeometry but hardware does not support extension ANGLE_instanced_arrays.\");l[u](o,r,a,s),n.update(a,o,s)}}function Gs(e,t,n){let r;function"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 1233878,
+      "context": ";let n=null;e.depth&&(b=256,e.stencil&&(b|=1024),v=e.stencil?33306:36096,n=e.stencil?35056:33190);const a={colorFormat:e.alpha?32856:32849,depthFormat:n,scaleFactor:o};u=new XRWebGLBinding(i,t),d=u.createProjectionLayer(a),c=t.createFramebuffer(),i.updateRenderState({layers:[d]}),f&&(p=t.createFramebuffer(),m=t.createRenderbuffer(),t.bindRenderbuffer(36161,m),t"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 1432807,
+      "context": "{return this.buffer=e,this}setType(e,t){return this.type=e,this.elementSize=t,this}setItemSize(e){return this.itemSize=e,this}setCount(e){return this.count=e,this}}Jp.prototype.isGLBufferAttribute=!0;class Zp{constructor(e,t,n=0,r=1/0){this.ray=new zo(e,t),this.near=n,this.far=r,this.camera=null,this.layers=new Jo,this.params={Mesh:{},Line:{threshold:1},LOD:{},"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1348106,
+      "context": " a=e.tracks.find((function(e){return e.name===r.name&&e.ValueTypeName===i}));if(void 0===a)continue;let s=0;const l=r.getValueSize();r.createInterpolant.isInterpolantFactoryMethodGLTFCubicSpline&&(s=l/3);let u=0;const c=a.getValueSize();a.createInterpolant.isInterpolantFactoryMethodGLTFCubicSpline&&(u=c/3);const d=r.times.length-1;let h;if(o<=r.times[0]){const e"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1348210,
+      "context": "s=0;const l=r.getValueSize();r.createInterpolant.isInterpolantFactoryMethodGLTFCubicSpline&&(s=l/3);let u=0;const c=a.getValueSize();a.createInterpolant.isInterpolantFactoryMethodGLTFCubicSpline&&(u=c/3);const d=r.times.length-1;let h;if(o<=r.times[0]){const e=s,t=l-s;h=hf.arraySlice(r.values,e,t)}else if(o>=r.times[d]){const e=d*l+s,t=e+l-s;h=hf.arraySlice(r.va"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1522525,
+      "context": "nction(n){try{i.parse(n,o,(function(n){t(n),i.manager.itemEnd(e)}),a)}catch(e){a(e)}}),n,a)}setDRACOLoader(e){return this.dracoLoader=e,this}setDDSLoader(){throw new Error('THREE.GLTFLoader: \"MSFT_texture_dds\" no longer supported. Please update to \"KHR_texture_basisu\".')}setKTX2Loader(e){return this.ktx2Loader=e,this}setMeshoptDecoder(e){return this.meshoptDecod"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1523070,
+      "context": "lice(this.pluginCallbacks.indexOf(e),1),this}parse(e,t,n,r){let i;const o={},a={};if(\"string\"==typeof e)i=e;else{if(op.decodeText(new Uint8Array(e,0,4))===nv){try{o[Gy.KHR_BINARY_GLTF]=new ov(e)}catch(e){return void(r&&r(e))}i=o[Gy.KHR_BINARY_GLTF].content}else i=op.decodeText(new Uint8Array(e))}const s=JSON.parse(i);if(void 0===s.asset||s.asset.version[0]<2)ret"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1523134,
+      "context": "i;const o={},a={};if(\"string\"==typeof e)i=e;else{if(op.decodeText(new Uint8Array(e,0,4))===nv){try{o[Gy.KHR_BINARY_GLTF]=new ov(e)}catch(e){return void(r&&r(e))}i=o[Gy.KHR_BINARY_GLTF].content}else i=op.decodeText(new Uint8Array(e))}const s=JSON.parse(i);if(void 0===s.asset||s.asset.version[0]<2)return void(r&&r(new Error(\"THREE.GLTFLoader: Unsupported asset. gl"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1523286,
+      "context": "r&&r(e))}i=o[Gy.KHR_BINARY_GLTF].content}else i=op.decodeText(new Uint8Array(e))}const s=JSON.parse(i);if(void 0===s.asset||s.asset.version[0]<2)return void(r&&r(new Error(\"THREE.GLTFLoader: Unsupported asset. glTF versions >=2.0 are supported.\")));const l=new jv(s,{path:t||this.resourcePath||\"\",crossOrigin:this.crossOrigin,requestHeader:this.requestHeader,manag"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1523317,
+      "context": "].content}else i=op.decodeText(new Uint8Array(e))}const s=JSON.parse(i);if(void 0===s.asset||s.asset.version[0]<2)return void(r&&r(new Error(\"THREE.GLTFLoader: Unsupported asset. glTF versions >=2.0 are supported.\")));const l=new jv(s,{path:t||this.resourcePath||\"\",crossOrigin:this.crossOrigin,requestHeader:this.requestHeader,manager:this.manager,ktx2Loader:this"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1524175,
+      "context": "his.dracoLoader);break;case Gy.KHR_TEXTURE_TRANSFORM:o[t]=new sv;break;case Gy.KHR_MESH_QUANTIZATION:o[t]=new cv;break;default:n.indexOf(t)>=0&&void 0===a[t]&&console.warn('THREE.GLTFLoader: Unknown extension \"'+t+'\".')}}l.setExtensions(o),l.setPlugins(a),l.parse(n,r)}}function Vy(){let e={};return{get:function(t){return e[t]},add:function(t,n){e[t]=n},remove:fu"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1524432,
+      "context": ".parse(n,r)}}function Vy(){let e={};return{get:function(t){return e[t]},add:function(t,n){e[t]=n},remove:function(t){delete e[t]},removeAll:function(){e={}}}}const Gy={KHR_BINARY_GLTF:\"KHR_binary_glTF\",KHR_DRACO_MESH_COMPRESSION:\"KHR_draco_mesh_compression\",KHR_LIGHTS_PUNCTUAL:\"KHR_lights_punctual\",KHR_MATERIALS_CLEARCOAT:\"KHR_materials_clearcoat\",KHR_MATERIALS_"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1524449,
+      "context": "tion Vy(){let e={};return{get:function(t){return e[t]},add:function(t,n){e[t]=n},remove:function(t){delete e[t]},removeAll:function(){e={}}}}const Gy={KHR_BINARY_GLTF:\"KHR_binary_glTF\",KHR_DRACO_MESH_COMPRESSION:\"KHR_draco_mesh_compression\",KHR_LIGHTS_PUNCTUAL:\"KHR_lights_punctual\",KHR_MATERIALS_CLEARCOAT:\"KHR_materials_clearcoat\",KHR_MATERIALS_IOR:\"KHR_material"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1526300,
+      "context": "ath.PI/4,a.angle=o.spot.outerConeAngle,a.penumbra=1-o.spot.innerConeAngle/o.spot.outerConeAngle,a.target.position.set(0,0,-1),a.add(a.target);break;default:throw new Error(\"THREE.GLTFLoader: Unexpected light type: \"+o.type)}return a.position.set(0,0,0),a.decay=2,void 0!==o.intensity&&(a.intensity=o.intensity),a.name=t.createUniqueName(o.name||\"light_\"+e),r=Promi"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1531592,
+      "context": "null;const i=r.extensions[this.name],o=n.images[i.source],a=t.options.ktx2Loader;if(!a){if(n.extensionsRequired&&n.extensionsRequired.indexOf(this.name)>=0)throw new Error(\"THREE.GLTFLoader: setKTX2Loader must be called before loading KTX2 textures\");return null}return t.loadTextureImage(e,o,a)}}class ev{constructor(e){this.parser=e,this.name=Gy.EXT_TEXTURE_WEBP"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1532223,
+      "context": "!==e&&(s=e)}return this.detectSupport().then((function(i){if(i)return n.loadTextureImage(e,a,s);if(r.extensionsRequired&&r.extensionsRequired.indexOf(t)>=0)throw new Error(\"THREE.GLTFLoader: WebP required by asset but unsupported.\");return n.loadTexture(e)}))}detectSupport(){return this.isSupported||(this.isSupported=new Promise((function(e){const t=new Image;t."
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1532970,
+      "context": "Dependency(\"buffer\",e.buffer),i=this.parser.options.meshoptDecoder;if(!i||!i.supported){if(t.extensionsRequired&&t.extensionsRequired.indexOf(this.name)>=0)throw new Error(\"THREE.GLTFLoader: setMeshoptDecoder must be called before loading compressed files\");return null}return Promise.all([r,i.ready]).then((function(t){const n=e.byteOffset||0,r=e.byteLength||0,o="
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1533243,
+      "context": "urn Promise.all([r,i.ready]).then((function(t){const n=e.byteOffset||0,r=e.byteLength||0,o=e.count,a=e.byteStride,s=new ArrayBuffer(o*a),l=new Uint8Array(t[0],n,r);return i.decodeGltfBuffer(new Uint8Array(s),o,a,l,e.mode,e.filter),s}))}return null}}const nv=\"glTF\",rv=1313821514,iv=5130562;class ov{constructor(e){this.name=Gy.KHR_BINARY_GLTF,this.content=null,thi"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1533323,
+      "context": "ength||0,o=e.count,a=e.byteStride,s=new ArrayBuffer(o*a),l=new Uint8Array(t[0],n,r);return i.decodeGltfBuffer(new Uint8Array(s),o,a,l,e.mode,e.filter),s}))}return null}}const nv=\"glTF\",rv=1313821514,iv=5130562;class ov{constructor(e){this.name=Gy.KHR_BINARY_GLTF,this.content=null,this.body=null;const t=new DataView(e,0,12);if(this.header={magic:op.decodeText(new"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1533402,
+      "context": "n,r);return i.decodeGltfBuffer(new Uint8Array(s),o,a,l,e.mode,e.filter),s}))}return null}}const nv=\"glTF\",rv=1313821514,iv=5130562;class ov{constructor(e){this.name=Gy.KHR_BINARY_GLTF,this.content=null,this.body=null;const t=new DataView(e,0,12);if(this.header={magic:op.decodeText(new Uint8Array(e.slice(0,4))),version:t.getUint32(4,!0),length:t.getUint32(8,!0)},"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1533633,
+      "context": "taView(e,0,12);if(this.header={magic:op.decodeText(new Uint8Array(e.slice(0,4))),version:t.getUint32(4,!0),length:t.getUint32(8,!0)},this.header.magic!==nv)throw new Error(\"THREE.GLTFLoader: Unsupported glTF-Binary header.\");if(this.header.version<2)throw new Error(\"THREE.GLTFLoader: Legacy binary file detected.\");const n=this.header.length-12,r=new DataView(e,1"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1533657,
+      "context": "eader={magic:op.decodeText(new Uint8Array(e.slice(0,4))),version:t.getUint32(4,!0),length:t.getUint32(8,!0)},this.header.magic!==nv)throw new Error(\"THREE.GLTFLoader: Unsupported glTF-Binary header.\");if(this.header.version<2)throw new Error(\"THREE.GLTFLoader: Legacy binary file detected.\");const n=this.header.length-12,r=new DataView(e,12);let i=0;for(;i<n;){co"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1533727,
+      "context": "Uint32(4,!0),length:t.getUint32(8,!0)},this.header.magic!==nv)throw new Error(\"THREE.GLTFLoader: Unsupported glTF-Binary header.\");if(this.header.version<2)throw new Error(\"THREE.GLTFLoader: Legacy binary file detected.\");const n=this.header.length-12,r=new DataView(e,12);let i=0;for(;i<n;){const t=r.getUint32(i,!0);i+=4;const n=r.getUint32(i,!0);if(i+=4,n===rv)"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1534081,
+      "context": "=4,n===rv){const n=new Uint8Array(e,12+i,t);this.content=op.decodeText(n)}else if(n===iv){const n=12+i;this.body=e.slice(n,n+t)}i+=t}if(null===this.content)throw new Error(\"THREE.GLTFLoader: JSON content not found.\")}}class av{constructor(e,t){if(!t)throw new Error(\"THREE.GLTFLoader: No DRACOLoader instance provided.\");this.name=Gy.KHR_DRACO_MESH_COMPRESSION,thi"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1534175,
+      "context": "t n=12+i;this.body=e.slice(n,n+t)}i+=t}if(null===this.content)throw new Error(\"THREE.GLTFLoader: JSON content not found.\")}}class av{constructor(e,t){if(!t)throw new Error(\"THREE.GLTFLoader: No DRACOLoader instance provided.\");this.name=Gy.KHR_DRACO_MESH_COMPRESSION,this.json=e,this.dracoLoader=t,this.dracoLoader.preload()}decodePrimitive(e,t){const n=this.json,"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1535050,
+      "context": "=s[t];void 0!==r&&(n.normalized=r)}t(e)}),a,l)}))}))}}class sv{constructor(){this.name=Gy.KHR_TEXTURE_TRANSFORM}extendTexture(e,t){return void 0!==t.texCoord&&console.warn('THREE.GLTFLoader: Custom UV sets in \"'+this.name+'\" extension not yet supported.'),void 0===t.offset&&void 0===t.rotation&&void 0===t.scale||(e=e.clone(),void 0!==t.offset&&e.offset.fromArray"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1535408,
+      "context": "mArray(t.offset),void 0!==t.rotation&&(e.rotation=t.rotation),void 0!==t.scale&&e.repeat.fromArray(t.scale),e.needsUpdate=!0),e}}class lv extends nf{constructor(e){super(),this.isGLTFSpecularGlossinessMaterial=!0;const t=[\"#ifdef USE_SPECULARMAP\",\"\\tuniform sampler2D specularMap;\",\"#endif\"].join(\"\\n\"),n=[\"#ifdef USE_GLOSSINESSMAP\",\"\\tuniform sampler2D glossiness"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1535832,
+      "context": "r;\",\"#ifdef USE_SPECULARMAP\",\"\\tvec4 texelSpecular = texture2D( specularMap, vUv );\",\"\\ttexelSpecular = sRGBToLinear( texelSpecular );\",\"\\t// reads channel RGB, compatible with a glTF Specular-Glossiness (RGBA) texture\",\"\\tspecularFactor *= texelSpecular.rgb;\",\"#endif\"].join(\"\\n\"),i=[\"float glossinessFactor = glossiness;\",\"#ifdef USE_GLOSSINESSMAP\",\"\\tvec4 texel"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1536105,
+      "context": "in(\"\\n\"),i=[\"float glossinessFactor = glossiness;\",\"#ifdef USE_GLOSSINESSMAP\",\"\\tvec4 texelGlossiness = texture2D( glossinessMap, vUv );\",\"\\t// reads channel A, compatible with a glTF Specular-Glossiness (RGBA) texture\",\"\\tglossinessFactor *= texelGlossiness.a;\",\"#endif\"].join(\"\\n\"),o=[\"PhysicalMaterial material;\",\"material.diffuseColor = diffuseColor.rgb * ( 1."
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1541760,
+      "context": "ghts:\"morphTargetInfluences\"},Cv={CUBICSPLINE:void 0,LINEAR:Ir,STEP:Nr},Pv=\"OPAQUE\",Av=\"MASK\",Ov=\"BLEND\";function Rv(e,t,n){for(const r in n.extensions)void 0===e[r]&&(t.userData.gltfExtensions=t.userData.gltfExtensions||{},t.userData.gltfExtensions[r]=n.extensions[r])}function kv(e,t){void 0!==t.extras&&(\"object\"==typeof t.extras?Object.assign(e.userData,t.extr"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1541786,
+      "context": "s\"},Cv={CUBICSPLINE:void 0,LINEAR:Ir,STEP:Nr},Pv=\"OPAQUE\",Av=\"MASK\",Ov=\"BLEND\";function Rv(e,t,n){for(const r in n.extensions)void 0===e[r]&&(t.userData.gltfExtensions=t.userData.gltfExtensions||{},t.userData.gltfExtensions[r]=n.extensions[r])}function kv(e,t){void 0!==t.extras&&(\"object\"==typeof t.extras?Object.assign(e.userData,t.extras):console.warn(\"THREE.GL"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1541816,
+      "context": "EAR:Ir,STEP:Nr},Pv=\"OPAQUE\",Av=\"MASK\",Ov=\"BLEND\";function Rv(e,t,n){for(const r in n.extensions)void 0===e[r]&&(t.userData.gltfExtensions=t.userData.gltfExtensions||{},t.userData.gltfExtensions[r]=n.extensions[r])}function kv(e,t){void 0!==t.extras&&(\"object\"==typeof t.extras?Object.assign(e.userData,t.extras):console.warn(\"THREE.GLTFLoader: Ignoring primitive t"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1541969,
+      "context": "Extensions||{},t.userData.gltfExtensions[r]=n.extensions[r])}function kv(e,t){void 0!==t.extras&&(\"object\"==typeof t.extras?Object.assign(e.userData,t.extras):console.warn(\"THREE.GLTFLoader: Ignoring primitive type .extras, \"+t.extras))}function Lv(e,t){if(e.updateMorphTargets(),void 0!==t.weights)for(let n=0,r=t.weights.length;n<r;n++)e.morphTargetInfluences[n]"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1542408,
+      "context": "xtras.targetNames;if(e.morphTargetInfluences.length===n.length){e.morphTargetDictionary={};for(let t=0,r=n.length;t<r;t++)e.morphTargetDictionary[n[t]]=t}else console.warn(\"THREE.GLTFLoader: Invalid extras.targetNames length. Ignoring names.\")}}function Nv(e){const t=e.extensions&&e.extensions[Gy.KHR_DRACO_MESH_COMPRESSION];let n;return n=t?\"draco:\"+t.bufferView"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1542967,
+      "context": " t}function Dv(e){switch(e){case Int8Array:return 1/127;case Uint8Array:return 1/255;case Int16Array:return 1/32767;case Uint16Array:return 1/65535;default:throw new Error(\"THREE.GLTFLoader: Unsupported normalized accessor component type.\")}}class jv{constructor(e={},t={}){this.json=e,this.extensions={},this.plugins={},this.options=t,this.cache=new Vy,this.assoc"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1546621,
+      "context": "return n.getDependency(e,r)}))),this.cache.add(e,t)}return t}loadBuffer(e){const t=this.json.buffers[e],n=this.fileLoader;if(t.type&&\"arraybuffer\"!==t.type)throw new Error(\"THREE.GLTFLoader: \"+t.type+\" buffer type is not supported.\");if(void 0===t.uri&&0===e)return Promise.resolve(this.extensions[Gy.KHR_BINARY_GLTF].body);const r=this.options;return new Promise("
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1546754,
+      "context": "\"arraybuffer\"!==t.type)throw new Error(\"THREE.GLTFLoader: \"+t.type+\" buffer type is not supported.\");if(void 0===t.uri&&0===e)return Promise.resolve(this.extensions[Gy.KHR_BINARY_GLTF].body);const r=this.options;return new Promise((function(e,i){n.load(op.resolveURL(t.uri,r.path),e,void 0,(function(){i(new Error('THREE.GLTFLoader: Failed to load buffer \"'+t.uri+"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1546896,
+      "context": "esolve(this.extensions[Gy.KHR_BINARY_GLTF].body);const r=this.options;return new Promise((function(e,i){n.load(op.resolveURL(t.uri,r.path),e,void 0,(function(){i(new Error('THREE.GLTFLoader: Failed to load buffer \"'+t.uri+'\".'))}))}))}loadBufferView(e){const t=this.json.bufferViews[e];return this.getDependency(\"buffer\",t.buffer).then((function(e){const n=t.byteL"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1548489,
+      "context": "rmalized));for(let e=0,t=u.length;e<t;e++){const t=u[e];if(f.setX(t,c[e*o]),o>=2&&f.setY(t,c[e*o+1]),o>=3&&f.setZ(t,c[e*o+2]),o>=4&&f.setW(t,c[e*o+3]),o>=5)throw new Error(\"THREE.GLTFLoader: Unsupported itemSize in sparse BufferAttribute.\")}}return f}))}loadTexture(e){const t=this.json,n=this.options,r=t.textures[e],i=t.images[r.source];let o=this.textureLoader;"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1549210,
+      "context": "endency(\"bufferView\",t.bufferView).then((function(e){c=!0;const n=new Blob([e],{type:t.mimeType});return u=l.createObjectURL(n),u}));else if(void 0===t.uri)throw new Error(\"THREE.GLTFLoader: Image \"+e+\" is missing URI and bufferView\");const d=Promise.resolve(u).then((function(e){return new Promise((function(t,r){let i=t;!0===n.isImageBitmapLoader&&(i=function(e)"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1549814,
+      "context": "gFilter]||pn,t.minFilter=_v[n.minFilter]||yn,t.wrapS=Sv[n.wrapS]||an,t.wrapT=Sv[n.wrapT]||an,r.associations.set(t,{textures:e}),t})).catch((function(){return console.error(\"THREE.GLTFLoader: Couldn't load texture\",u),null}));return this.textureCache[s]=d,d}assignTexture(e,t,n){const r=this;return this.getDependency(\"texture\",n.index).then((function(i){if(void 0="
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1550076,
+      "context": "nTexture(e,t,n){const r=this;return this.getDependency(\"texture\",n.index).then((function(i){if(void 0===n.texCoord||0==n.texCoord||\"aoMap\"===t&&1==n.texCoord||console.warn(\"THREE.GLTFLoader: Custom UV set \"+n.texCoord+\" for texture \"+t+\" not yet supported.\"),r.extensions[Gy.KHR_TEXTURE_TRANSFORM]){const e=void 0!==n.extensions?n.extensions[Gy.KHR_TEXTURE_TRANSFO"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1550980,
+      "context": "terial:\"+n.uuid;let t=this.cache.get(e);t||(t=new dd,Sa.prototype.copy.call(t,n),t.color.copy(n.color),this.cache.add(e,t)),n=t}if(r||i||o){let e=\"ClonedMaterial:\"+n.uuid+\":\";n.isGLTFSpecularGlossinessMaterial&&(e+=\"specular-glossiness:\"),r&&(e+=\"derivative-tangents:\"),i&&(e+=\"vertex-colors:\"),o&&(e+=\"flat-shading:\");let t=this.cache.get(e);t||(t=n.clone(),i&&(t"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1555284,
+      "context": "v&&(d.geometry=Uv(d.geometry,Gr));else if(c.mode===mv)d=new xd(u,h);else if(c.mode===yv)d=new yd(u,h);else if(c.mode===gv)d=new wd(u,h);else{if(c.mode!==pv)throw new Error(\"THREE.GLTFLoader: Primitive mode unsupported: \"+c.mode);d=new Cd(u,h)}Object.keys(d.geometry.morphAttributes).length>0&&Lv(d,i),d.name=t.createUniqueName(i.name||\"mesh_\"+e),kv(d,i),c.extensio"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1556070,
+      "context": "6):\"orthographic\"===n.type&&(t=new qs(-r.xmag,r.xmag,r.ymag,-r.ymag,r.znear,r.zfar)),n.name&&(t.name=this.createUniqueName(n.name)),kv(t,n),Promise.resolve(t);console.warn(\"THREE.GLTFLoader: Missing camera parameters.\")}loadSkin(e){const t=this.json.skins[e],n={joints:t.joints};return void 0===t.inverseBindMatrices?Promise.resolve(n):this.getDependency(\"accessor"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1557829,
+      "context": "nterpolation&&(t.createInterpolant=function(e){return new(this instanceof _f?fv:dv)(this.times,this.values,this.getValueSize()/3,e)},t.createInterpolant.isInterpolantFactoryMethodGLTFCubicSpline=!0),l.push(t)}}const u=t.name?t.name:\"animation_\"+e;return new Tf(u,void 0,l)}))}createNodeMesh(e){const t=this.json,n=this,r=t.nodes[e];return void 0===r.mesh?null:n.ge"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1560372,
+      "context": "0,o=n.length;e<o;e++){const o=n[e];if(o){r.push(o);const n=new Fo;void 0!==t.inverseBindMatrices&&n.fromArray(t.inverseBindMatrices.array,16*e),i.push(n)}else console.warn('THREE.GLTFLoader: Joint \"%s\" could not be found.',t.joints[e])}e.bind(new id(r,i),e.matrixWorld)})),e}))})).then((function(e){t.add(e);const o=[];if(i.children){const t=i.children;for(let i=0"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1561189,
+      "context": "e,t,n){const r=t.attributes,i=new co;if(void 0===r.POSITION)return;{const e=n.json.accessors[r.POSITION],t=e.min,o=e.max;if(void 0===t||void 0===o)return void console.warn(\"THREE.GLTFLoader: Missing min/max properties for accessor POSITION.\");if(i.set(new so(t[0],t[1],t[2]),new so(o[0],o[1],o[2])),e.normalized){const t=Dv(wv[e.componentType]);i.min.multiplyScala"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1561857,
+      "context": "ath.abs(o[1]),Math.abs(a[1]))),t.setZ(Math.max(Math.abs(o[2]),Math.abs(a[2]))),r.normalized){const e=Dv(wv[r.componentType]);t.multiplyScalar(e)}e.max(t)}else console.warn(\"THREE.GLTFLoader: Missing min/max properties for accessor POSITION.\")}}i.expandByVector(e)}e.boundingBox=i;const a=new Oo;i.getCenter(a.center),a.radius=i.min.distanceTo(i.max)/2,e.boundingSp"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1562906,
+      "context": "rphTargetsRelative=!0,e}))}(e,t.targets,n):e}))}function Uv(e,t){let n=e.getIndex();if(null===n){const t=[],r=e.getAttribute(\"position\");if(void 0===r)return console.error(\"THREE.GLTFLoader.toTrianglesDrawMode(): Undefined position attribute. Processing not possible.\"),e;for(let e=0;e<r.count;e++)t.push(e);e.setIndex(t),n=e.getIndex()}const r=n.count-2,i=[];if(t"
+    },
+    {
+      "source": "page_html",
+      "keyword": "gltf",
+      "index": 1563363,
+      "context": "et e=0;e<r;e++)e%2==0?(i.push(n.getX(e)),i.push(n.getX(e+1)),i.push(n.getX(e+2))):(i.push(n.getX(e+2)),i.push(n.getX(e+1)),i.push(n.getX(e)));i.length/3!==r&&console.error(\"THREE.GLTFLoader.toTrianglesDrawMode(): Unable to generate correct amount of triangles.\");const o=e.clone();return o.setIndex(i),o}const Bv={type:\"change\"},Hv={type:\"start\"},Vv={type:\"end\"};c"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 138676,
+      "context": ".poll-answer-content>.text-block>p,.multiple-choice-question.answered .selected .text-block>p{font-weight:700}.advance-button:hover .text-block p{color:#fff!important}.interactive-model canvas{height:275px!important;cursor:pointer}.interactive-model.hidden{display:none}.text-block h1{margin-top:2rem;font-family:nyt-cheltenham,georgia,times new roman,times,serif;f"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 138740,
+      "context": "wered .selected .text-block>p{font-weight:700}.advance-button:hover .text-block p{color:#fff!important}.interactive-model canvas{height:275px!important;cursor:pointer}.interactive-model.hidden{display:none}.text-block h1{margin-top:2rem;font-family:nyt-cheltenham,georgia,times new roman,times,serif;font-size:30px;line-height:1.2;font-weight:500}@media (max-width:"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 144552,
+      "context": "0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; white-space: nowrap; padding: 0px; width: 1px; position: absolute;\"></div><div class=\"interactive-model \" style=\"position: relative; width: 100%; height: 100%; overflow: hidden;\"><canvas style=\"display: block; width: 600px; height: 275px; touch-action: none;\" width=\"600\" height=\"275"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 145204,
+      "context": ": 50%; width: 50px; height: 50px; overflow: hidden; transform: translateX(-50%) translateY(-50%); display: inline-block; user-select: none; margin: 0px; visibility: visible;\">A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth's.</p></div></div></div><div class=\"multiple-choice-ques"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 306094,
+      "context": "tem in the coming years.\\\\r\\\\n\",\"textStyle\":\"Default\",\"className\":\"\"},\"entities\":[]},\"three_canvas-1637601485764\":{\"id\":\"three_canvas-1637601485764\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, "
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 306145,
+      "context": "t\",\"className\":\"\"},\"entities\":[]},\"three_canvas-1637601485764\":{\"id\":\"three_canvas-1637601485764\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth\\'s.\"},\"en"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 306192,
+      "context": "-1637601485764\":{\"id\":\"three_canvas-1637601485764\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth\\'s.\"},\"entities\":[]},\"three_canvas-1637601605681\":{\"id\":"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 306437,
+      "context": "ge, white) and round, with a radius about 1/5 the size of Earth\\'s.\"},\"entities\":[]},\"three_canvas-1637601605681\":{\"id\":\"three_canvas-1637601605681\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Eris. It is gray and round, with a radius about 1/5 the size o"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 306488,
+      "context": "ize of Earth\\'s.\"},\"entities\":[]},\"three_canvas-1637601605681\":{\"id\":\"three_canvas-1637601605681\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Eris. It is gray and round, with a radius about 1/5 the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 306534,
+      "context": "s-1637601605681\":{\"id\":\"three_canvas-1637601605681\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Eris. It is gray and round, with a radius about 1/5 the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601689295\":{\"id\":\"three_canva"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 306767,
+      "context": " with a radius about 1/5 the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601689295\":{\"id\":\"three_canvas-1637601689295\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Ceres. It\\'s gray with craters, semi-round, with a radius abo"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 306818,
+      "context": "assname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601689295\":{\"id\":\"three_canvas-1637601689295\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Ceres. It\\'s gray with craters, semi-round, with a radius about 1/13th the size of Earth\\'s.\",\"classname\":\"hidde"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 306865,
+      "context": "-1637601689295\":{\"id\":\"three_canvas-1637601689295\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Ceres. It\\'s gray with craters, semi-round, with a radius about 1/13th the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601743612\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 307117,
+      "context": "th a radius about 1/13th the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601743612\":{\"id\":\"three_canvas-1637601743612\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_moon_alone.glb\",\"altText\":\"A 3D model of the earth\\'s moon. It is light gray with craters, round, with a radius about 1/"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 307168,
+      "context": "assname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601743612\":{\"id\":\"three_canvas-1637601743612\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_moon_alone.glb\",\"altText\":\"A 3D model of the earth\\'s moon. It is light gray with craters, round, with a radius about 1/4th the size of Earth\\'s.\",\"classname\":\"hidden\"},\"e"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 307214,
+      "context": "s-1637601743612\":{\"id\":\"three_canvas-1637601743612\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_moon_alone.glb\",\"altText\":\"A 3D model of the earth\\'s moon. It is light gray with craters, round, with a radius about 1/4th the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"accordion-1637690796365\":{\"id\":\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 319837,
+      "context": " a roundness definition.\\\\r\\\\n\",\"textStyle\":\"Default\",\"className\":\"\"},\"entities\":[]},\"three_canvas-1639608693971\":{\"id\":\"three_canvas-1639608693971\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"three_canvas-1639608771444\":{\"id\":\"three_canvas-1639608771"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 319888,
+      "context": "t\",\"className\":\"\"},\"entities\":[]},\"three_canvas-1639608693971\":{\"id\":\"three_canvas-1639608693971\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"three_canvas-1639608771444\":{\"id\":\"three_canvas-1639608771444\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https:/"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 320058,
+      "context": "ure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"three_canvas-1639608771444\":{\"id\":\"three_canvas-1639608771444\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_vesta_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"text-1639609248882\":{\"id\":\"text-1639609248882\",\"type\":\"tex"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 320109,
+      "context": "\"\",\"classname\":\"\"},\"entities\":[]},\"three_canvas-1639608771444\":{\"id\":\"three_canvas-1639608771444\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_vesta_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"text-1639609248882\":{\"id\":\"text-1639609248882\",\"type\":\"text\",\"data\":{\"content\":\"# Perhaps the best answer is "
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 330576,
+      "context": "200\",\"altText\":\"\",\"defaultCrop\":\"\",\"availableCrops\":\"\"},\"entities\":[]},\"text-1641832263917\":{\"id\":\"text-1641832263917\",\"type\":\"text\",\"data\":{\"content\":\"The idea — the heliocentric model of the universe — was not readily accepted. A few decades later, the Catholic Church famously prosecuted Galileo for heresy for believing in heliocentrism.\\\\r\\\\n\\\\r\\\\nGalileo adde"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 942202,
+      "context": "urable:!0,enumerable:!0,value:e},rotation:{configurable:!0,enumerable:!0,value:t},quaternion:{configurable:!0,enumerable:!0,value:n},scale:{configurable:!0,enumerable:!0,value:r},modelViewMatrix:{value:new Fo},normalMatrix:{value:new Wi}}),this.matrix=new Fo,this.matrixWorld=new Fo,this.matrixAutoUpdate=ca.DefaultMatrixAutoUpdate,this.matrixWorldNeedsUpdate=!1,th"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 992413,
+      "context": "ge:xs};class _s extends Sa{constructor(e){super(),this.type=\"ShaderMaterial\",this.defines={},this.uniforms={},this.vertexShader=\"void main() {\\n\\tgl_Position = projectionMatrix * modelViewMatrix * vec4( position, 1.0 );\\n}\",this.fragmentShader=\"void main() {\\n\\tgl_FragColor = vec4( 1.0, 0.0, 0.0, 1.0 );\\n}\",this.linewidth=1,this.wireframe=!1,this.wireframeLinewid"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 999825,
+      "context": " matrix ) {\\n\\n\\t\\t\\t\\t\\treturn normalize( ( matrix * vec4( dir, 0.0 ) ).xyz );\\n\\n\\t\\t\\t\\t}\\n\\n\\t\\t\\t\\tvoid main() {\\n\\n\\t\\t\\t\\t\\tvWorldDirection = transformDirection( position, modelMatrix );\\n\\n\\t\\t\\t\\t\\t#include <begin_vertex>\\n\\t\\t\\t\\t\\t#include <project_vertex>\\n\\n\\t\\t\\t\\t}\\n\\t\\t\\t\",fragmentShader:\"\\n\\n\\t\\t\\t\\tuniform sampler2D tEquirect;\\n\\n\\t\\t\\t\\tvarying"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1022606,
+      "context": "f\\ntransformedNormal = normalMatrix * transformedNormal;\\n#ifdef FLIP_SIDED\\n\\ttransformedNormal = - transformedNormal;\\n#endif\\n#ifdef USE_TANGENT\\n\\tvec3 transformedTangent = ( modelViewMatrix * vec4( objectTangent, 0.0 ) ).xyz;\\n\\t#ifdef FLIP_SIDED\\n\\t\\ttransformedTangent = - transformedTangent;\\n\\t#endif\\n#endif\",displacementmap_pars_vertex:\"#ifdef USE_DISPLA"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1066328,
+      "context": " *= gl_FragColor.a;\\n#endif\",project_vertex:\"vec4 mvPosition = vec4( transformed, 1.0 );\\n#ifdef USE_INSTANCING\\n\\tmvPosition = instanceMatrix * mvPosition;\\n#endif\\nmvPosition = modelViewMatrix * mvPosition;\\ngl_Position = projectionMatrix * mvPosition;\",dithering_fragment:\"#ifdef DITHERING\\n\\tgl_FragColor.rgb = dithering( gl_FragColor.rgb );\\n#endif\",dithering_"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1085017,
+      "context": "n( normal, viewMatrix );\\n\\tvec4 transmission = getIBLVolumeRefraction(\\n\\t\\tn, v, roughnessFactor, material.diffuseColor, material.specularColor, material.specularF90,\\n\\t\\tpos, modelMatrix, viewMatrix, projectionMatrix, ior, thicknessFactor,\\n\\t\\tattenuationColor, attenuationDistance );\\n\\ttotalDiffuse = mix( totalDiffuse, transmission.rgb, transmissionFactor )"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1085738,
+      "context": "if\\n\\t#ifdef USE_THICKNESSMAP\\n\\t\\tuniform sampler2D thicknessMap;\\n\\t#endif\\n\\tuniform vec2 transmissionSamplerSize;\\n\\tuniform sampler2D transmissionSamplerMap;\\n\\tuniform mat4 modelMatrix;\\n\\tuniform mat4 projectionMatrix;\\n\\tvarying vec3 vWorldPosition;\\n\\tvec3 getVolumeTransmissionRay( vec3 n, vec3 v, float thickness, float ior, mat4 modelMatrix ) {\\n\\t\\tvec"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1085900,
+      "context": "\\n\\tuniform mat4 modelMatrix;\\n\\tuniform mat4 projectionMatrix;\\n\\tvarying vec3 vWorldPosition;\\n\\tvec3 getVolumeTransmissionRay( vec3 n, vec3 v, float thickness, float ior, mat4 modelMatrix ) {\\n\\t\\tvec3 refractionVector = refract( - v, normalize( n ), 1.0 / ior );\\n\\t\\tvec3 modelScale;\\n\\t\\tmodelScale.x = length( vec3( modelMatrix[ 0 ].xyz ) );\\n\\t\\tmodelScale."
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1085998,
+      "context": "tvec3 getVolumeTransmissionRay( vec3 n, vec3 v, float thickness, float ior, mat4 modelMatrix ) {\\n\\t\\tvec3 refractionVector = refract( - v, normalize( n ), 1.0 / ior );\\n\\t\\tvec3 modelScale;\\n\\t\\tmodelScale.x = length( vec3( modelMatrix[ 0 ].xyz ) );\\n\\t\\tmodelScale.y = length( vec3( modelMatrix[ 1 ].xyz ) );\\n\\t\\tmodelScale.z = length( vec3( modelMatrix[ 2 ].xyz"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1086015,
+      "context": "ansmissionRay( vec3 n, vec3 v, float thickness, float ior, mat4 modelMatrix ) {\\n\\t\\tvec3 refractionVector = refract( - v, normalize( n ), 1.0 / ior );\\n\\t\\tvec3 modelScale;\\n\\t\\tmodelScale.x = length( vec3( modelMatrix[ 0 ].xyz ) );\\n\\t\\tmodelScale.y = length( vec3( modelMatrix[ 1 ].xyz ) );\\n\\t\\tmodelScale.z = length( vec3( modelMatrix[ 2 ].xyz ) );\\n\\t\\treturn"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1086044,
+      "context": ", float thickness, float ior, mat4 modelMatrix ) {\\n\\t\\tvec3 refractionVector = refract( - v, normalize( n ), 1.0 / ior );\\n\\t\\tvec3 modelScale;\\n\\t\\tmodelScale.x = length( vec3( modelMatrix[ 0 ].xyz ) );\\n\\t\\tmodelScale.y = length( vec3( modelMatrix[ 1 ].xyz ) );\\n\\t\\tmodelScale.z = length( vec3( modelMatrix[ 2 ].xyz ) );\\n\\t\\treturn normalize( refractionVector "
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1086075,
+      "context": "at4 modelMatrix ) {\\n\\t\\tvec3 refractionVector = refract( - v, normalize( n ), 1.0 / ior );\\n\\t\\tvec3 modelScale;\\n\\t\\tmodelScale.x = length( vec3( modelMatrix[ 0 ].xyz ) );\\n\\t\\tmodelScale.y = length( vec3( modelMatrix[ 1 ].xyz ) );\\n\\t\\tmodelScale.z = length( vec3( modelMatrix[ 2 ].xyz ) );\\n\\t\\treturn normalize( refractionVector ) * thickness * modelScale;\\n\\t"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1086104,
+      "context": " refractionVector = refract( - v, normalize( n ), 1.0 / ior );\\n\\t\\tvec3 modelScale;\\n\\t\\tmodelScale.x = length( vec3( modelMatrix[ 0 ].xyz ) );\\n\\t\\tmodelScale.y = length( vec3( modelMatrix[ 1 ].xyz ) );\\n\\t\\tmodelScale.z = length( vec3( modelMatrix[ 2 ].xyz ) );\\n\\t\\treturn normalize( refractionVector ) * thickness * modelScale;\\n\\t}\\n\\tfloat applyIorToRoughnes"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1086135,
+      "context": "v, normalize( n ), 1.0 / ior );\\n\\t\\tvec3 modelScale;\\n\\t\\tmodelScale.x = length( vec3( modelMatrix[ 0 ].xyz ) );\\n\\t\\tmodelScale.y = length( vec3( modelMatrix[ 1 ].xyz ) );\\n\\t\\tmodelScale.z = length( vec3( modelMatrix[ 2 ].xyz ) );\\n\\t\\treturn normalize( refractionVector ) * thickness * modelScale;\\n\\t}\\n\\tfloat applyIorToRoughness( float roughness, float ior )"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1086164,
+      "context": ");\\n\\t\\tvec3 modelScale;\\n\\t\\tmodelScale.x = length( vec3( modelMatrix[ 0 ].xyz ) );\\n\\t\\tmodelScale.y = length( vec3( modelMatrix[ 1 ].xyz ) );\\n\\t\\tmodelScale.z = length( vec3( modelMatrix[ 2 ].xyz ) );\\n\\t\\treturn normalize( refractionVector ) * thickness * modelScale;\\n\\t}\\n\\tfloat applyIorToRoughness( float roughness, float ior ) {\\n\\t\\treturn roughness * cl"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1086246,
+      "context": ");\\n\\t\\tmodelScale.y = length( vec3( modelMatrix[ 1 ].xyz ) );\\n\\t\\tmodelScale.z = length( vec3( modelMatrix[ 2 ].xyz ) );\\n\\t\\treturn normalize( refractionVector ) * thickness * modelScale;\\n\\t}\\n\\tfloat applyIorToRoughness( float roughness, float ior ) {\\n\\t\\treturn roughness * clamp( ior * 2.0 - 2.0, 0.0, 1.0 );\\n\\t}\\n\\tvec4 getTransmissionSample( vec2 fragCoo"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1087368,
+      "context": "ttance * radiance;\\n\\t\\t}\\n\\t}\\n\\tvec4 getIBLVolumeRefraction( vec3 n, vec3 v, float roughness, vec3 diffuseColor, vec3 specularColor, float specularF90,\\n\\t\\tvec3 position, mat4 modelMatrix, mat4 viewMatrix, mat4 projMatrix, float ior, float thickness,\\n\\t\\tvec3 attenuationColor, float attenuationDistance ) {\\n\\t\\tvec3 transmissionRay = getVolumeTransmissionRay("
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1087577,
+      "context": "mat4 projMatrix, float ior, float thickness,\\n\\t\\tvec3 attenuationColor, float attenuationDistance ) {\\n\\t\\tvec3 transmissionRay = getVolumeTransmissionRay( n, v, thickness, ior, modelMatrix );\\n\\t\\tvec3 refractedRayExit = position + transmissionRay;\\n\\t\\tvec4 ndcPos = projMatrix * viewMatrix * vec4( refractedRayExit, 1.0 );\\n\\t\\tvec2 refractionCoords = ndcPos.xy"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1089240,
+      "context": " ( USE_TRANSMISSION )\\n\\tvec4 worldPosition = vec4( transformed, 1.0 );\\n\\t#ifdef USE_INSTANCING\\n\\t\\tworldPosition = instanceMatrix * worldPosition;\\n\\t#endif\\n\\tworldPosition = modelMatrix * worldPosition;\\n#endif\",background_vert:\"varying vec2 vUv;\\nuniform mat3 uvTransform;\\nvoid main() {\\n\\tvUv = ( uvTransform * vec3( uv, 1 ) ).xy;\\n\\tgl_Position = vec4( pos"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1089814,
+      "context": "pping_fragment>\\n\\t#include <encodings_fragment>\\n}\",cube_vert:\"varying vec3 vWorldDirection;\\n#include <common>\\nvoid main() {\\n\\tvWorldDirection = transformDirection( position, modelMatrix );\\n\\t#include <begin_vertex>\\n\\t#include <project_vertex>\\n\\tgl_Position.z = gl_Position.w;\\n}\",cube_frag:\"#include <envmap_common_pars_fragment>\\nuniform float opacity;\\nva"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1093564,
+      "context": ";\\n\\tgl_FragColor = packDepthToRGBA( dist );\\n}\",equirect_vert:\"varying vec3 vWorldDirection;\\n#include <common>\\nvoid main() {\\n\\tvWorldDirection = transformDirection( position, modelMatrix );\\n\\t#include <begin_vertex>\\n\\t#include <project_vertex>\\n}\",equirect_frag:\"uniform sampler2D tEquirect;\\nvarying vec3 vWorldDirection;\\n#include <common>\\nvoid main() {\\n\\"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1119377,
+      "context": "v_pars_vertex>\\n#include <fog_pars_vertex>\\n#include <logdepthbuf_pars_vertex>\\n#include <clipping_planes_pars_vertex>\\nvoid main() {\\n\\t#include <uv_vertex>\\n\\tvec4 mvPosition = modelViewMatrix * vec4( 0.0, 0.0, 0.0, 1.0 );\\n\\tvec2 scale;\\n\\tscale.x = length( vec3( modelMatrix[ 0 ].x, modelMatrix[ 0 ].y, modelMatrix[ 0 ].z ) );\\n\\tscale.y = length( vec3( modelMa"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1119465,
+      "context": " <clipping_planes_pars_vertex>\\nvoid main() {\\n\\t#include <uv_vertex>\\n\\tvec4 mvPosition = modelViewMatrix * vec4( 0.0, 0.0, 0.0, 1.0 );\\n\\tvec2 scale;\\n\\tscale.x = length( vec3( modelMatrix[ 0 ].x, modelMatrix[ 0 ].y, modelMatrix[ 0 ].z ) );\\n\\tscale.y = length( vec3( modelMatrix[ 1 ].x, modelMatrix[ 1 ].y, modelMatrix[ 1 ].z ) );\\n\\t#ifndef USE_SIZEATTENUATION\\"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1119485,
+      "context": "rs_vertex>\\nvoid main() {\\n\\t#include <uv_vertex>\\n\\tvec4 mvPosition = modelViewMatrix * vec4( 0.0, 0.0, 0.0, 1.0 );\\n\\tvec2 scale;\\n\\tscale.x = length( vec3( modelMatrix[ 0 ].x, modelMatrix[ 0 ].y, modelMatrix[ 0 ].z ) );\\n\\tscale.y = length( vec3( modelMatrix[ 1 ].x, modelMatrix[ 1 ].y, modelMatrix[ 1 ].z ) );\\n\\t#ifndef USE_SIZEATTENUATION\\n\\t\\tbool isPerspect"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1119505,
+      "context": "n() {\\n\\t#include <uv_vertex>\\n\\tvec4 mvPosition = modelViewMatrix * vec4( 0.0, 0.0, 0.0, 1.0 );\\n\\tvec2 scale;\\n\\tscale.x = length( vec3( modelMatrix[ 0 ].x, modelMatrix[ 0 ].y, modelMatrix[ 0 ].z ) );\\n\\tscale.y = length( vec3( modelMatrix[ 1 ].x, modelMatrix[ 1 ].y, modelMatrix[ 1 ].z ) );\\n\\t#ifndef USE_SIZEATTENUATION\\n\\t\\tbool isPerspective = isPerspectiveM"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1119556,
+      "context": "modelViewMatrix * vec4( 0.0, 0.0, 0.0, 1.0 );\\n\\tvec2 scale;\\n\\tscale.x = length( vec3( modelMatrix[ 0 ].x, modelMatrix[ 0 ].y, modelMatrix[ 0 ].z ) );\\n\\tscale.y = length( vec3( modelMatrix[ 1 ].x, modelMatrix[ 1 ].y, modelMatrix[ 1 ].z ) );\\n\\t#ifndef USE_SIZEATTENUATION\\n\\t\\tbool isPerspective = isPerspectiveMatrix( projectionMatrix );\\n\\t\\tif ( isPerspective "
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1119576,
+      "context": "c4( 0.0, 0.0, 0.0, 1.0 );\\n\\tvec2 scale;\\n\\tscale.x = length( vec3( modelMatrix[ 0 ].x, modelMatrix[ 0 ].y, modelMatrix[ 0 ].z ) );\\n\\tscale.y = length( vec3( modelMatrix[ 1 ].x, modelMatrix[ 1 ].y, modelMatrix[ 1 ].z ) );\\n\\t#ifndef USE_SIZEATTENUATION\\n\\t\\tbool isPerspective = isPerspectiveMatrix( projectionMatrix );\\n\\t\\tif ( isPerspective ) scale *= - mvPosit"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1119596,
+      "context": ".0 );\\n\\tvec2 scale;\\n\\tscale.x = length( vec3( modelMatrix[ 0 ].x, modelMatrix[ 0 ].y, modelMatrix[ 0 ].z ) );\\n\\tscale.y = length( vec3( modelMatrix[ 1 ].x, modelMatrix[ 1 ].y, modelMatrix[ 1 ].z ) );\\n\\t#ifndef USE_SIZEATTENUATION\\n\\t\\tbool isPerspective = isPerspectiveMatrix( projectionMatrix );\\n\\t\\tif ( isPerspective ) scale *= - mvPosition.z;\\n\\t#endif\\n\\t"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1173667,
+      "context": "SE_SIZEATTENUATION\":\"\",n.logarithmicDepthBuffer?\"#define USE_LOGDEPTHBUF\":\"\",n.logarithmicDepthBuffer&&n.rendererExtensionFragDepth?\"#define USE_LOGDEPTHBUF_EXT\":\"\",\"uniform mat4 modelMatrix;\",\"uniform mat4 modelViewMatrix;\",\"uniform mat4 projectionMatrix;\",\"uniform mat4 viewMatrix;\",\"uniform mat3 normalMatrix;\",\"uniform vec3 cameraPosition;\",\"uniform bool isOrth"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1173695,
+      "context": "arithmicDepthBuffer?\"#define USE_LOGDEPTHBUF\":\"\",n.logarithmicDepthBuffer&&n.rendererExtensionFragDepth?\"#define USE_LOGDEPTHBUF_EXT\":\"\",\"uniform mat4 modelMatrix;\",\"uniform mat4 modelViewMatrix;\",\"uniform mat4 projectionMatrix;\",\"uniform mat4 viewMatrix;\",\"uniform mat3 normalMatrix;\",\"uniform vec3 cameraPosition;\",\"uniform bool isOrthographic;\",\"#ifdef USE_INSTA"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1201177,
+      "context": ",a,s){if(!1===n.visible)return;if(n.layers.test(i.layers)&&(n.isMesh||n.isLine||n.isPoints)&&(n.castShadow||n.receiveShadow&&s===st)&&(!n.frustumCulled||r.intersectsObject(n))){n.modelViewMatrix.multiplyMatrices(o.matrixWorldInverse,n.matrixWorld);const r=t.update(n),i=n.material;if(Array.isArray(i)){const t=r.groups;for(let l=0,u=t.length;l<u;l++){const u=t[l],c"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1254404,
+      "context": "isShaderMaterial&&!0===r.uniformsNeedUpdate&&(Ou.upload(de,g.uniformsList,A,q),r.uniformsNeedUpdate=!1);r.isSpriteMaterial&&P.setValue(de,\"center\",i.center);return P.setValue(de,\"modelViewMatrix\",i.modelViewMatrix),P.setValue(de,\"normalMatrix\",i.normalMatrix),P.setValue(de,\"modelMatrix\",i.matrixWorld),_}(e,t,n,r,i);G.setMaterial(r,a);let l=n.index;const u=n.attri"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1254423,
+      "context": "0===r.uniformsNeedUpdate&&(Ou.upload(de,g.uniformsList,A,q),r.uniformsNeedUpdate=!1);r.isSpriteMaterial&&P.setValue(de,\"center\",i.center);return P.setValue(de,\"modelViewMatrix\",i.modelViewMatrix),P.setValue(de,\"normalMatrix\",i.normalMatrix),P.setValue(de,\"modelMatrix\",i.matrixWorld),_}(e,t,n,r,i);G.setMaterial(r,a);let l=n.index;const u=n.attributes.position;if(n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1254500,
+      "context": "ate=!1);r.isSpriteMaterial&&P.setValue(de,\"center\",i.center);return P.setValue(de,\"modelViewMatrix\",i.modelViewMatrix),P.setValue(de,\"normalMatrix\",i.normalMatrix),P.setValue(de,\"modelMatrix\",i.matrixWorld),_}(e,t,n,r,i);G.setMaterial(r,a);let l=n.index;const u=n.attributes.position;if(null===l){if(void 0===u||0===u.count)return}else if(0===l.count)return;let c,d"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1256796,
+      "context": "i<o;i++){const o=e[i],a=o.object,s=o.geometry,l=null===r?o.material:r,u=o.group;a.layers.test(n.layers)&&Ee(a,t,n,s,l,u)}}function Ee(e,t,n,r,i,o){e.onBeforeRender(m,t,n,r,i,o),e.modelViewMatrix.multiplyMatrices(n.matrixWorldInverse,e.matrixWorld),e.normalMatrix.getNormalMatrix(e.modelViewMatrix),i.onBeforeRender(m,t,n,r,e,o),!0===i.transparent&&i.side===ct?(i.si"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 1256898,
+      "context": ")&&Ee(a,t,n,s,l,u)}}function Ee(e,t,n,r,i,o){e.onBeforeRender(m,t,n,r,i,o),e.modelViewMatrix.multiplyMatrices(n.matrixWorldInverse,e.matrixWorld),e.normalMatrix.getNormalMatrix(e.modelViewMatrix),i.onBeforeRender(m,t,n,r,e,o),!0===i.transparent&&i.side===ct?(i.side=ut,i.needsUpdate=!0,m.renderBufferDirect(n,t,r,i,e,o),i.side=lt,i.needsUpdate=!0,m.renderBufferDire"
+    },
+    {
+      "source": "inline_script_9",
+      "keyword": "caption",
+      "index": 593,
+      "context": "ixteenByNineJumbo1600.png\",\"height\":664,\"width\":1180,\"contentUrl\":\"https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-videoSixteenByNineJumbo1600.png\",\"caption\":\"Pluto and the bright feature informally called its “heart.”\",\"creditText\":\"NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute\"},{\"@context\":\"h"
+    },
+    {
+      "source": "inline_script_9",
+      "keyword": "caption",
+      "index": 1059,
+      "context": "17pluto-color/17pluto-color-superJumbo.png\",\"height\":766,\"width\":1180,\"contentUrl\":\"https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-superJumbo.png\",\"caption\":\"Pluto and the bright feature informally called its “heart.”\",\"creditText\":\"NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute\"}],\"mainEntityOf"
+    },
+    {
+      "source": "inline_script_12",
+      "keyword": "asset",
+      "index": 545,
+      "context": "\"datadog-rum\")?null:e},initialScope:function(e){e.setTags({\"nyt.route\":i});var t=/nyt-a=(.*?)(;|$)/.exec(document.cookie);null!==t&&e.setUser({id:t[1]});try{if(o){var n,r,a=window.asset||{},s=a.eventId,c=void 0===s?\"\":s,u=a.uri,d=void 0===u?\"\":u,f=a.url,p=void 0===f?\"\":f,m=a.sourceType,g=void 0===m?\"\":m,h=a.sourceId,v=void 0===h?\"\":h;c&&e.setTag(\"eventId\",c),d&&e"
+    },
+    {
+      "source": "inline_script_13",
+      "keyword": "asset",
+      "index": 1768,
+      "context": "config.OS.toUpperCase()?\"android\":\"ios\"}),window.DD_RUM.setGlobalContextProperty(\"nyt\",c),window.DD_RUM.startView({name:o}),d&&s(d)&&window.DD_RUM.setUser({id:d}),m){var u=(window.asset||{}).url,f=void 0===u?\"\":u;window.DD_RUM.setGlobalContextProperty(\"url\",f),v&&s(v)&&window.DD_RUM.setUser({id:v})}},u=/nyt-a=(.*?)(;|$)/.exec(document.cookie),d=u?u[1]:null,f=wind"
+    },
+    {
+      "source": "inline_script_14",
+      "keyword": "asset",
+      "index": 2997,
+      "context": "ls={shouldLoadTCF:p,shouldLoadGPP:f,onCmpResolved:function(e){a?e(a):i.addEventListener(\"FIDES_CMP_RESOLVED\",(function(t){e(t.detail)}),{once:!0})}}})('https://static01.nyt.com/vi-assets/static-assets/fides-1182b3743d46b6ae880fe217339d4333.js', 'https://static01.nyt.com/vi-assets/static-assets/fides-gpp-5a027aa4b3607787ee6c96c4967fc45a.js', 'https://static01.nyt."
+    },
+    {
+      "source": "inline_script_14",
+      "keyword": "asset",
+      "index": 3011,
+      "context": "TCF:p,shouldLoadGPP:f,onCmpResolved:function(e){a?e(a):i.addEventListener(\"FIDES_CMP_RESOLVED\",(function(t){e(t.detail)}),{once:!0})}}})('https://static01.nyt.com/vi-assets/static-assets/fides-1182b3743d46b6ae880fe217339d4333.js', 'https://static01.nyt.com/vi-assets/static-assets/fides-gpp-5a027aa4b3607787ee6c96c4967fc45a.js', 'https://static01.nyt.com/vi-assets/"
+    },
+    {
+      "source": "inline_script_14",
+      "keyword": "asset",
+      "index": 3091,
+      "context": "_CMP_RESOLVED\",(function(t){e(t.detail)}),{once:!0})}}})('https://static01.nyt.com/vi-assets/static-assets/fides-1182b3743d46b6ae880fe217339d4333.js', 'https://static01.nyt.com/vi-assets/static-assets/fides-gpp-5a027aa4b3607787ee6c96c4967fc45a.js', 'https://static01.nyt.com/vi-assets/static-assets/iab-gpp-stub-02a14dbfddf7bec445adfaeef0a17830.js', window);\n    (f"
+    },
+    {
+      "source": "inline_script_14",
+      "keyword": "asset",
+      "index": 3105,
+      "context": ",(function(t){e(t.detail)}),{once:!0})}}})('https://static01.nyt.com/vi-assets/static-assets/fides-1182b3743d46b6ae880fe217339d4333.js', 'https://static01.nyt.com/vi-assets/static-assets/fides-gpp-5a027aa4b3607787ee6c96c4967fc45a.js', 'https://static01.nyt.com/vi-assets/static-assets/iab-gpp-stub-02a14dbfddf7bec445adfaeef0a17830.js', window);\n    (function(e){fun"
+    },
+    {
+      "source": "inline_script_14",
+      "keyword": "asset",
+      "index": 3189,
+      "context": "c-assets/fides-1182b3743d46b6ae880fe217339d4333.js', 'https://static01.nyt.com/vi-assets/static-assets/fides-gpp-5a027aa4b3607787ee6c96c4967fc45a.js', 'https://static01.nyt.com/vi-assets/static-assets/iab-gpp-stub-02a14dbfddf7bec445adfaeef0a17830.js', window);\n    (function(e){function t(e){var t=e.layerType;return{event:\"impression\",priority:!0,module:{name:t,la"
+    },
+    {
+      "source": "inline_script_14",
+      "keyword": "asset",
+      "index": 3203,
+      "context": "-1182b3743d46b6ae880fe217339d4333.js', 'https://static01.nyt.com/vi-assets/static-assets/fides-gpp-5a027aa4b3607787ee6c96c4967fc45a.js', 'https://static01.nyt.com/vi-assets/static-assets/iab-gpp-stub-02a14dbfddf7bec445adfaeef0a17830.js', window);\n    (function(e){function t(e){var t=e.layerType;return{event:\"impression\",priority:!0,module:{name:t,label:t,region:\""
+    },
+    {
+      "source": "inline_script_17",
+      "keyword": "position",
+      "index": 2265,
+      "context": "th\":\"/interactive/2022/science/is-pluto-a-planet.html\",\"isProvisionallyLoggedIn\":true,\"routeName\":\"vi-interactive\",\"adReserveHeights\":{\"smallVp\":280,\"largeVp\":280},\"adFormatRulesByPosition\":{},\"fastlyStatsigUsedAssignments\":{\"gates\":{\"storytelling_community_conversations_feature_gate\":false},\"configs\":{},\"layers\":{}},\"etchedEnabled\":false,\"serviceWorkerFile\":\"servic"
+    },
+    {
+      "source": "inline_script_17",
+      "keyword": "layers",
+      "index": 2392,
+      "context": "ights\":{\"smallVp\":280,\"largeVp\":280},\"adFormatRulesByPosition\":{},\"fastlyStatsigUsedAssignments\":{\"gates\":{\"storytelling_community_conversations_feature_gate\":false},\"configs\":{},\"layers\":{}},\"etchedEnabled\":false,\"serviceWorkerFile\":\"service-worker-test-1780956281629.js\"}]); })();;(function () { var _f=function(i,w){window.vi=window.vi||{},window.vi.env=Object.fr"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "glb",
+      "index": 160029,
+      "context": "es\":[]},\"three_canvas-1637601485764\":{\"id\":\"three_canvas-1637601485764\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth\\'s.\"},\"entities\":[]},\"three_canva"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "glb",
+      "index": 160371,
+      "context": "ies\":[]},\"three_canvas-1637601605681\":{\"id\":\"three_canvas-1637601605681\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Eris. It is gray and round, with a radius about 1/5 the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601689"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "glb",
+      "index": 160702,
+      "context": "es\":[]},\"three_canvas-1637601689295\":{\"id\":\"three_canvas-1637601689295\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Ceres. It\\'s gray with craters, semi-round, with a radius about 1/13th the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"thre"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "glb",
+      "index": 161051,
+      "context": "ies\":[]},\"three_canvas-1637601743612\":{\"id\":\"three_canvas-1637601743612\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_moon_alone.glb\",\"altText\":\"A 3D model of the earth\\'s moon. It is light gray with craters, round, with a radius about 1/4th the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"accordion"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "glb",
+      "index": 173772,
+      "context": "es\":[]},\"three_canvas-1639608693971\":{\"id\":\"three_canvas-1639608693971\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"three_canvas-1639608771444\":{\"id\":\"three_canvas-1639608771444\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adve"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "glb",
+      "index": 173993,
+      "context": "es\":[]},\"three_canvas-1639608771444\":{\"id\":\"three_canvas-1639608771444\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_vesta_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"text-1639609248882\":{\"id\":\"text-1639609248882\",\"type\":\"text\",\"data\":{\"content\":\"# Perhaps the best answer is that it depends.\\\\r\\\\n\\\\"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 159952,
+      "context": "tem in the coming years.\\\\r\\\\n\",\"textStyle\":\"Default\",\"className\":\"\"},\"entities\":[]},\"three_canvas-1637601485764\":{\"id\":\"three_canvas-1637601485764\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, "
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 160003,
+      "context": "t\",\"className\":\"\"},\"entities\":[]},\"three_canvas-1637601485764\":{\"id\":\"three_canvas-1637601485764\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth\\'s.\"},\"en"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 160050,
+      "context": "-1637601485764\":{\"id\":\"three_canvas-1637601485764\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth\\'s.\"},\"entities\":[]},\"three_canvas-1637601605681\":{\"id\":"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 160295,
+      "context": "ge, white) and round, with a radius about 1/5 the size of Earth\\'s.\"},\"entities\":[]},\"three_canvas-1637601605681\":{\"id\":\"three_canvas-1637601605681\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Eris. It is gray and round, with a radius about 1/5 the size o"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 160346,
+      "context": "ize of Earth\\'s.\"},\"entities\":[]},\"three_canvas-1637601605681\":{\"id\":\"three_canvas-1637601605681\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Eris. It is gray and round, with a radius about 1/5 the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\""
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 160392,
+      "context": "s-1637601605681\":{\"id\":\"three_canvas-1637601605681\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Eris. It is gray and round, with a radius about 1/5 the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601689295\":{\"id\":\"three_canva"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 160625,
+      "context": " with a radius about 1/5 the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601689295\":{\"id\":\"three_canvas-1637601689295\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Ceres. It\\'s gray with craters, semi-round, with a radius abo"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 160676,
+      "context": "assname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601689295\":{\"id\":\"three_canvas-1637601689295\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Ceres. It\\'s gray with craters, semi-round, with a radius about 1/13th the size of Earth\\'s.\",\"classname\":\"hidde"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 160723,
+      "context": "-1637601689295\":{\"id\":\"three_canvas-1637601689295\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Ceres. It\\'s gray with craters, semi-round, with a radius about 1/13th the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601743612\""
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 160975,
+      "context": "th a radius about 1/13th the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601743612\":{\"id\":\"three_canvas-1637601743612\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_moon_alone.glb\",\"altText\":\"A 3D model of the earth\\'s moon. It is light gray with craters, round, with a radius about 1/"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 161026,
+      "context": "assname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601743612\":{\"id\":\"three_canvas-1637601743612\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_moon_alone.glb\",\"altText\":\"A 3D model of the earth\\'s moon. It is light gray with craters, round, with a radius about 1/4th the size of Earth\\'s.\",\"classname\":\"hidden\"},\"e"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 161072,
+      "context": "s-1637601743612\":{\"id\":\"three_canvas-1637601743612\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_moon_alone.glb\",\"altText\":\"A 3D model of the earth\\'s moon. It is light gray with craters, round, with a radius about 1/4th the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"accordion-1637690796365\":{\"id\":\""
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 173695,
+      "context": " a roundness definition.\\\\r\\\\n\",\"textStyle\":\"Default\",\"className\":\"\"},\"entities\":[]},\"three_canvas-1639608693971\":{\"id\":\"three_canvas-1639608693971\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"three_canvas-1639608771444\":{\"id\":\"three_canvas-1639608771"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 173746,
+      "context": "t\",\"className\":\"\"},\"entities\":[]},\"three_canvas-1639608693971\":{\"id\":\"three_canvas-1639608693971\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"three_canvas-1639608771444\":{\"id\":\"three_canvas-1639608771444\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https:/"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 173916,
+      "context": "ure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"three_canvas-1639608771444\":{\"id\":\"three_canvas-1639608771444\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_vesta_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"text-1639609248882\":{\"id\":\"text-1639609248882\",\"type\":\"tex"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 173967,
+      "context": "\"\",\"classname\":\"\"},\"entities\":[]},\"three_canvas-1639608771444\":{\"id\":\"three_canvas-1639608771444\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_vesta_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"text-1639609248882\":{\"id\":\"text-1639609248882\",\"type\":\"text\",\"data\":{\"content\":\"# Perhaps the best answer is "
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "model",
+      "index": 184434,
+      "context": "200\",\"altText\":\"\",\"defaultCrop\":\"\",\"availableCrops\":\"\"},\"entities\":[]},\"text-1641832263917\":{\"id\":\"text-1641832263917\",\"type\":\"text\",\"data\":{\"content\":\"The idea — the heliocentric model of the universe — was not readily accepted. A few decades later, the Catholic Church famously prosecuted Galileo for heresy for believing in heliocentrism.\\\\r\\\\n\\\\r\\\\nGalileo adde"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 138740,
+      "context": "-1634915222437\",\"step-1639685561687\",\"step-1641834474359\"]},\"step-1634843600030\":{\"id\":\"step-1634843600030\",\"type\":\"step\",\"data\":{\"name\":\"pluto\"},\"entities\":[\"text-1637076079791\",\"three_canvas-1637601485764\",\"multiple_choice_question-1642170103218\"]},\"text-1634843600031\":{\"id\":\"text-1634843600031\",\"type\":\"text\",\"data\":{\"content\":\"Cascade Step 1\",\"textStyle\":\"Defa"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 139059,
+      "context": ":{\"content\":\"Cascade Step 1\",\"textStyle\":\"Default\",\"className\":\"\"},\"entities\":[]},\"step-1634843610900\":{\"id\":\"step-1634843610900\",\"type\":\"step\",\"data\":{\"name\":\"eris\"},\"entities\":[\"three_canvas-1637601605681\",\"text-1639771227313\",\"multiple_choice_question-1634060768177\"]},\"text-1634843610901\":{\"id\":\"text-1634843610901\",\"type\":\"text\",\"data\":{\"content\":\"Cascade Step"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 145248,
+      "context": "ect\":false},\"entities\":[\"text-1634928681601\"]},\"text-1634928681603\":{\"id\":\"text-1634928681603\",\"type\":\"text\",\"data\":{\"content\":\"I have never heard of this place. (Wasn’t Ceres the three-headed dog guarding the gates to the Underworld?)\",\"textStyle\":\"Default\",\"className\":\"\"},\"entities\":[]},\"poll_answer-1634928681602\":{\"id\":\"poll_answer-1634928681602\",\"type\":\"poll_"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 145942,
+      "context": ",\"poll_answer-1634928681602\",\"response-1640185407632\",\"response-1637073549400\"]},\"step-1634928681593\":{\"id\":\"step-1634928681593\",\"type\":\"step\",\"data\":{\"name\":\"ceres\"},\"entities\":[\"three_canvas-1637601689295\",\"image-1634928681594\",\"multiple_choice_question-1634928681596\"]},\"image-1634928732200\":{\"id\":\"image-1634928732200\",\"type\":\"image\",\"data\":{\"scoop_id\":\"1000000"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 147487,
+      "context": "\",\"poll_answer-1634928732206\",\"response-1640185458481\",\"response-1637174592658\"]},\"step-1634928732199\":{\"id\":\"step-1634928732199\",\"type\":\"step\",\"data\":{\"name\":\"moon\"},\"entities\":[\"three_canvas-1637601743612\",\"image-1634928732200\",\"multiple_choice_question-1634928732202\"]},\"response-1637073549400\":{\"id\":\"response-1637073549400\",\"type\":\"response\",\"data\":{\"when\":\"al"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 151501,
+      "context": ":\"text\",\"data\":{\"content\":\"Eris is the reason we’re in this mess to begin with. Discovered in 2005, it’s a world almost the same size as Pluto, orbiting at a distance from the sun three times that of Pluto.\\\\r\\\\n\\\\r\\\\nIf you were following the news back then, when Eris was presumed to be the 10th planet, you never heard it referred to as “Eris,” but you might rem"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 159003,
+      "context": "e, talked him out of that, telling him that if they had another child, he would have to discover another planet.\\\\r\\\\n\\\\r\\\\nDr. Brown’s choice of name, Eris, came later, announced three weeks after the I.A.U. meeting that demoted Pluto. Eris, appropriately enough, is the Greek goddess of strife. \\\\r\\\\n\\\\r\\\\n“It really is just perfect,” Dr. Brown said then.\\\\r\\\\n\""
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 159858,
+      "context": "it was inevitable that many more sizable icy worlds would be discovered in the outer solar system in the coming years.\\\\r\\\\n\",\"textStyle\":\"Default\",\"className\":\"\"},\"entities\":[]},\"three_canvas-1637601485764\":{\"id\":\"three_canvas-1637601485764\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb\",\"altText\""
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 159893,
+      "context": "zable icy worlds would be discovered in the outer solar system in the coming years.\\\\r\\\\n\",\"textStyle\":\"Default\",\"className\":\"\"},\"entities\":[]},\"three_canvas-1637601485764\":{\"id\":\"three_canvas-1637601485764\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Pl"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 159929,
+      "context": " in the outer solar system in the coming years.\\\\r\\\\n\",\"textStyle\":\"Default\",\"className\":\"\"},\"entities\":[]},\"three_canvas-1637601485764\":{\"id\":\"three_canvas-1637601485764\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Pluto. It is multi-colored (black, ora"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 160201,
+      "context": "o_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth\\'s.\"},\"entities\":[]},\"three_canvas-1637601605681\":{\"id\":\"three_canvas-1637601605681\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb\",\"altText\":"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 160236,
+      "context": "of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth\\'s.\"},\"entities\":[]},\"three_canvas-1637601605681\":{\"id\":\"three_canvas-1637601605681\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Eri"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 160272,
+      "context": "ti-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth\\'s.\"},\"entities\":[]},\"three_canvas-1637601605681\":{\"id\":\"three_canvas-1637601605681\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Eris. It is gray and round, with a radi"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 160531,
+      "context": "s/simple_eris_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Eris. It is gray and round, with a radius about 1/5 the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601689295\":{\"id\":\"three_canvas-1637601689295\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\""
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 160566,
+      "context": "\"A 3D model of the dwarf planet Eris. It is gray and round, with a radius about 1/5 the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601689295\":{\"id\":\"three_canvas-1637601689295\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Ce"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 160602,
+      "context": ". It is gray and round, with a radius about 1/5 the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601689295\":{\"id\":\"three_canvas-1637601689295\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Ceres. It\\'s gray with craters, semi-r"
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "three",
+      "index": 160881,
+      "context": ".glb\",\"altText\":\"A 3D model of the dwarf planet Ceres. It\\'s gray with craters, semi-round, with a radius about 1/13th the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601743612\":{\"id\":\"three_canvas-1637601743612\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_moon_alone.glb\",\"altText\":"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 9455,
+      "context": "ic01.nyt.com\\u002Fimages\\u002F2026\\u002F06\\u002F09\\u002Fmultimedia\\u002F03SCI-NASA-MAVEN-kgmq\\u002F03SCI-NASA-MAVEN-kgmq-square640.jpg\"}]},{\"__typename\":\"ImageCrop\",\"name\":\"TWO_BY_THREE\",\"renditions\":[{\"__typename\":\"ImageRendition\",\"name\":\"verticalTwoByThree735\",\"url\":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F06\\u002F09\\u002Fmultimedia\\u002F0"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 9528,
+      "context": "3SCI-NASA-MAVEN-kgmq\\u002F03SCI-NASA-MAVEN-kgmq-square640.jpg\"}]},{\"__typename\":\"ImageCrop\",\"name\":\"TWO_BY_THREE\",\"renditions\":[{\"__typename\":\"ImageRendition\",\"name\":\"verticalTwoByThree735\",\"url\":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F06\\u002F09\\u002Fmultimedia\\u002F03SCI-NASA-MAVEN-kgmq\\u002F03SCI-NASA-MAVEN-kgmq-verticalTwoByThree735.jpg"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 9701,
+      "context": "alTwoByThree735\",\"url\":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F06\\u002F09\\u002Fmultimedia\\u002F03SCI-NASA-MAVEN-kgmq\\u002F03SCI-NASA-MAVEN-kgmq-verticalTwoByThree735.jpg\"}]}],\"id\":\"SW1hZ2U6bnl0Oi8vaW1hZ2UvY2UwZjZlMWQtYjU1Zi01NjAwLWEyMjUtODY5NTdhMzBlZDU1\"}],\"uri\":\"nyt:\\u002F\\u002Farticle\\u002Fcbae740b-5ce0-5120-8f86-8d45bfe1a90a\",\"url\":\"http"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 12826,
+      "context": "om\\u002Fimages\\u002F2026\\u002F05\\u002F26\\u002Fmultimedia\\u002F26trav-august-eclipse-hqtp\\u002F26trav-august-eclipse-hqtp-square640.jpg\"}]},{\"__typename\":\"ImageCrop\",\"name\":\"TWO_BY_THREE\",\"renditions\":[{\"__typename\":\"ImageRendition\",\"name\":\"verticalTwoByThree735\",\"url\":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F05\\u002F26\\u002Fmultimedia\\u002F2"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 12899,
+      "context": "st-eclipse-hqtp\\u002F26trav-august-eclipse-hqtp-square640.jpg\"}]},{\"__typename\":\"ImageCrop\",\"name\":\"TWO_BY_THREE\",\"renditions\":[{\"__typename\":\"ImageRendition\",\"name\":\"verticalTwoByThree735\",\"url\":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F05\\u002F26\\u002Fmultimedia\\u002F26trav-august-eclipse-hqtp\\u002F26trav-august-eclipse-hqtp-verticalTwoByTh"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 13082,
+      "context": "ee735\",\"url\":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F05\\u002F26\\u002Fmultimedia\\u002F26trav-august-eclipse-hqtp\\u002F26trav-august-eclipse-hqtp-verticalTwoByThree735.jpg\"}]}],\"id\":\"SW1hZ2U6bnl0Oi8vaW1hZ2UvMDU1YzQ1OWItZmY0YS01NGZhLTljYTEtOGQyZDIxMTJjNzNj\"}],\"uri\":\"nyt:\\u002F\\u002Farticle\\u002F32dd2920-946d-5736-a270-5ca501d1d72f\",\"url\":\"http"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 14318,
+      "context": ".nyt.com\\u002Fimages\\u002F2026\\u002F05\\u002F22\\u002Fmultimedia\\u002F22SCI-RADIO-ARRAYS-tmcj\\u002F22SCI-RADIO-ARRAYS-tmcj-square640.jpg\"}]},{\"__typename\":\"ImageCrop\",\"name\":\"TWO_BY_THREE\",\"renditions\":[{\"__typename\":\"ImageRendition\",\"name\":\"verticalTwoByThree735\",\"url\":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F05\\u002F22\\u002Fmultimedia\\u002F2"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 14391,
+      "context": "-RADIO-ARRAYS-tmcj\\u002F22SCI-RADIO-ARRAYS-tmcj-square640.jpg\"}]},{\"__typename\":\"ImageCrop\",\"name\":\"TWO_BY_THREE\",\"renditions\":[{\"__typename\":\"ImageRendition\",\"name\":\"verticalTwoByThree735\",\"url\":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F05\\u002F22\\u002Fmultimedia\\u002F22SCI-RADIO-ARRAYS-tmcj\\u002F22SCI-RADIO-ARRAYS-tmcj-verticalTwoByThree735"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 14568,
+      "context": "oByThree735\",\"url\":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F05\\u002F22\\u002Fmultimedia\\u002F22SCI-RADIO-ARRAYS-tmcj\\u002F22SCI-RADIO-ARRAYS-tmcj-verticalTwoByThree735.jpg\"}]}],\"id\":\"SW1hZ2U6bnl0Oi8vaW1hZ2UvNzVjZDc4NGEtZjkyZC01NmM3LWFmZWQtYjYzMzQyYjIxYmNj\"}],\"uri\":\"nyt:\\u002F\\u002Farticle\\u002F00513197-984e-533e-9ed3-b1953c75d675\",\"url\":\"http"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 18105,
+      "context": "ps:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F06\\u002F05\\u002Fscience\\u002F05sci-embryos\\u002F05sci-embryos-square640.jpg\"}]},{\"__typename\":\"ImageCrop\",\"name\":\"TWO_BY_THREE\",\"renditions\":[{\"__typename\":\"ImageRendition\",\"name\":\"verticalTwoByThree735\",\"url\":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F06\\u002F05\\u002Fscience\\u002F05sc"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 18178,
+      "context": "2Fscience\\u002F05sci-embryos\\u002F05sci-embryos-square640.jpg\"}]},{\"__typename\":\"ImageCrop\",\"name\":\"TWO_BY_THREE\",\"renditions\":[{\"__typename\":\"ImageRendition\",\"name\":\"verticalTwoByThree735\",\"url\":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F06\\u002F05\\u002Fscience\\u002F05sci-embryos\\u002F05sci-embryos-verticalTwoByThree735.jpg\"}]}],\"id\":\"SW1hZ2U"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 18332,
+      "context": "ion\",\"name\":\"verticalTwoByThree735\",\"url\":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F06\\u002F05\\u002Fscience\\u002F05sci-embryos\\u002F05sci-embryos-verticalTwoByThree735.jpg\"}]}],\"id\":\"SW1hZ2U6bnl0Oi8vaW1hZ2UvODM5MDA1MzQtNThjMC01ZWM0LWE3YjMtYTkzZWIyMmRmNGM4\"}],\"uri\":\"nyt:\\u002F\\u002Farticle\\u002F3f5a2a03-c3bc-5955-9a10-7142f30bc380\",\"url\":\"http"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 19814,
+      "context": "es\\u002F2026\\u002F05\\u002F29\\u002Fmultimedia\\u002Fsci-missingscientists-stillpromo\\u002Fsci-missingscientists-stillpromo-square640.jpg\"}]},{\"__typename\":\"ImageCrop\",\"name\":\"TWO_BY_THREE\",\"renditions\":[{\"__typename\":\"ImageRendition\",\"name\":\"verticalTwoByThree735\",\"url\":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F05\\u002F29\\u002Fmultimedia\\u002Fs"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 19887,
+      "context": "tillpromo\\u002Fsci-missingscientists-stillpromo-square640.jpg\"}]},{\"__typename\":\"ImageCrop\",\"name\":\"TWO_BY_THREE\",\"renditions\":[{\"__typename\":\"ImageRendition\",\"name\":\"verticalTwoByThree735\",\"url\":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F05\\u002F29\\u002Fmultimedia\\u002Fsci-missingscientists-stillpromo\\u002Fsci-missingscientists-stillpromo-ver"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "three",
+      "index": 20082,
+      "context": ":\"https:\\u002F\\u002Fstatic01.nyt.com\\u002Fimages\\u002F2026\\u002F05\\u002F29\\u002Fmultimedia\\u002Fsci-missingscientists-stillpromo\\u002Fsci-missingscientists-stillpromo-verticalTwoByThree735.jpg\"}]}],\"id\":\"SW1hZ2U6bnl0Oi8vaW1hZ2UvYjcyYmYwODAtMDU0Mi01MGMwLWJlMTUtY2FmNTA4NjE4YmVm\"}],\"uri\":\"nyt:\\u002F\\u002Farticle\\u002F82b6858b-5e37-5701-a016-021467e07043\",\"url\":\"http"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "asset",
+      "index": 7993,
+      "context": "__typename\":\"CommunityCommentsSummary\",\"commentsEnabled\":true,\"id\":\"787910\",\"totalCount\":525,\"uri\":\"nyt:\\u002F\\u002Finteractive\\u002Fb5bb2160-b42e-511b-832f-0ca1a9fe8479\"},\"curatedAssetComments\":null,\"uri\":\"nyt:\\u002F\\u002Finteractive\\u002Fb5bb2160-b42e-511b-832f-0ca1a9fe8479\",\"associatedAssets\":[],\"storylines\":[{\"__typename\":\"AssociatedStoryline\",\"ruleName\":\"sty"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "asset",
+      "index": 8102,
+      "context": "F\\u002Finteractive\\u002Fb5bb2160-b42e-511b-832f-0ca1a9fe8479\"},\"curatedAssetComments\":null,\"uri\":\"nyt:\\u002F\\u002Finteractive\\u002Fb5bb2160-b42e-511b-832f-0ca1a9fe8479\",\"associatedAssets\":[],\"storylines\":[{\"__typename\":\"AssociatedStoryline\",\"ruleName\":\"styln-space\",\"storyline\":{\"__typename\":\"Storyline\",\"displayName\":\"Space\",\"guide\":{\"__typename\":\"StorylineGuide\","
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "asset",
+      "index": 16746,
+      "context": ".nytimes.com\\u002Finteractive\\u002F2022\\u002Fscience\\u002Fis-pluto-a-planet.html\"}],\"text\":\"our knowledge here\"},{\"__typename\":\"TextInline\",\"formats\":[],\"text\":\".\"}]}]}]}}]}]},\"hubAssets\":[],\"primaryAssets\":[],\"tone\":\"NEWS\",\"uri\":\"nyt:\\u002F\\u002Fstoryline\\u002Ff037862a-94cc-41d2-8ea9-3148e86c51a6\",\"url\":\"https:\\u002F\\u002Fwww.nytimes.com\\u002Fstoryline\\u002Ff037"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "asset",
+      "index": 16765,
+      "context": "nteractive\\u002F2022\\u002Fscience\\u002Fis-pluto-a-planet.html\"}],\"text\":\"our knowledge here\"},{\"__typename\":\"TextInline\",\"formats\":[],\"text\":\".\"}]}]}]}}]}]},\"hubAssets\":[],\"primaryAssets\":[],\"tone\":\"NEWS\",\"uri\":\"nyt:\\u002F\\u002Fstoryline\\u002Ff037862a-94cc-41d2-8ea9-3148e86c51a6\",\"url\":\"https:\\u002F\\u002Fwww.nytimes.com\\u002Fstoryline\\u002Ff037862a-94cc-41d2-8ea9"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "asset",
+      "index": 21784,
+      "context": "u002Fdeath-jars-internment-laos.html\"}],\"text\":\"provided a form of communal interment,\"},{\"__typename\":\"TextInline\",\"formats\":[],\"text\":\" archaeologists reported.\"}]}]}]}}]}]},\"hubAssets\":[],\"primaryAssets\":[],\"tone\":\"NEWS\",\"uri\":\"nyt:\\u002F\\u002Fstoryline\\u002F9343ef2d-5c74-4232-a8cb-ef3c9ad013ae\",\"url\":\"https:\\u002F\\u002Fwww.nytimes.com\\u002Fstoryline\\u002F9343"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "asset",
+      "index": 21803,
+      "context": "ernment-laos.html\"}],\"text\":\"provided a form of communal interment,\"},{\"__typename\":\"TextInline\",\"formats\":[],\"text\":\" archaeologists reported.\"}]}]}]}}]}]},\"hubAssets\":[],\"primaryAssets\":[],\"tone\":\"NEWS\",\"uri\":\"nyt:\\u002F\\u002Fstoryline\\u002F9343ef2d-5c74-4232-a8cb-ef3c9ad013ae\",\"url\":\"https:\\u002F\\u002Fwww.nytimes.com\\u002Fstoryline\\u002F9343ef2d-5c74-4232-a8cb"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "asset",
+      "index": 22048,
+      "context": "43ef2d-5c74-4232-a8cb-ef3c9ad013ae\",\"url\":\"https:\\u002F\\u002Fwww.nytimes.com\\u002Fstoryline\\u002F9343ef2d-5c74-4232-a8cb-ef3c9ad013ae\"},\"testName\":\"\"}]}},\"statusCode\":200,\"externalAssets\":undefined};"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "position",
+      "index": 1421,
+      "context": "e\\u002Fis-pluto-a-planet.html\",\"isProvisionallyLoggedIn\":true,\"routeName\":\"vi-interactive\",\"pageVariant\":undefined,\"adReserveHeights\":{\"smallVp\":280,\"largeVp\":280},\"adFormatRulesByPosition\":{\"smallVp\":undefined,\"largeVp\":undefined},\"fastlyStatsigUsedAssignments\":{\"gates\":{\"storytelling_community_conversations_feature_gate\":false},\"configs\":{},\"layers\":{}},\"etchedEna"
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "layers",
+      "index": 1587,
+      "context": "dFormatRulesByPosition\":{\"smallVp\":undefined,\"largeVp\":undefined},\"fastlyStatsigUsedAssignments\":{\"gates\":{\"storytelling_community_conversations_feature_gate\":false},\"configs\":{},\"layers\":{}},\"etchedEnabled\":false,\"serviceWorkerFile\":\"service-worker-test-1780956281629.js\"},\"interactiveConfig\":{\"interactive\":{\"__typename\":\"Interactive\",\"displayProperties\":{\"__typen"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "asset",
+      "index": 141,
+      "context": "\n      setTimeout(function() {\n        var script = document.createElement('script');\n        script.async = true;\n        script.src = '/vi-assets/static-assets/end-mark-6f0172a017e635e07fbcdf5f16886104.js';\n        document.head.appendChild(script);\n      }, 0);\n    "
+    },
+    {
+      "source": "inline_script_37",
+      "keyword": "asset",
+      "index": 1879,
+      "context": "tion(e){var n=e&&e.__esModule?function(){return e.default}:function(){return e};return f.d(n,\"a\",n),n},f.o=function(e,n){return Object.prototype.hasOwnProperty.call(e,n)},f.p=\"/vi-assets/static-assets/\";var u=window.webpackJsonp=window.webpackJsonp||[],l=u.push.bind(u);u.push=n,u=u.slice();for(var i=0;i<u.length;i++)n(u[i]);var d=l;t()}([]);\n//# sourceMappingURL="
+    },
+    {
+      "source": "inline_script_37",
+      "keyword": "asset",
+      "index": 1893,
+      "context": "e&&e.__esModule?function(){return e.default}:function(){return e};return f.d(n,\"a\",n),n},f.o=function(e,n){return Object.prototype.hasOwnProperty.call(e,n)},f.p=\"/vi-assets/static-assets/\";var u=window.webpackJsonp=window.webpackJsonp||[],l=u.push.bind(u);u.push=n,u=u.slice();for(var i=0;i<u.length;i++)n(u[i]);var d=l;t()}([]);\n//# sourceMappingURL=runtime~adslot"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 7642,
+      "context": "onst C=(e,t)=>{const n=((e,t)=>[...e].sort((e,t)=>t[0]-e[0]).find(e=>{let[n]=e;return!Number.isNaN(n)&&n<t}))(e,t);return n?n[1]:null};var k=(e,t,n)=>function(){let{sizes:i=[],truePosition:o,id:s=\"\"}=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{};if(t){if((n.fastFetchSlots||[]).map(e=>{let{id:t}=e;return t}).includes(s))return!1}const r=C(i,window.innerWi"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 13402,
+      "context": "\",crid:V(D,t)}},{bidder:\"rubicon\",params:{accountId:12330,siteId:\"crosswords\"==e?571306:378266,inventory:{invCode:[\"nyt_\".concat(e,\"_\").concat(t)]},zoneId:V(\"crosswords\"==e?N:E,t),position:\"top\"===t?\"atf\":\"btf\"}},{bidder:\"openx\",params:{unit:V(T,t),delDomain:\"nytimes-d.openx.net\",customParams:{invCode:\"nyt_\".concat(e,\"_\").concat(t)}}},{bidder:\"triplelift\",params:{in"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 15266,
+      "context": "(e)},timeout:n})};e().cmd.push(()=>{t.que.push(()=>{t.addAdUnits(function(e,t,n){let i=arguments.length>3&&void 0!==arguments[3]?arguments[3]:{};const{sizeConfig:o,activeBidders:s,positionsToFilter:r=[]}=i,a=G(t),d=O(a)?a:\"default\";return F[a].pos.reduce((t,i,l)=>{var c;if(r.includes(i))return t;const u=F[a].id[l];if(!u)return t;const p={...F[d].size,...null==o||nul"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 17121,
+      "context": "return s.search=new URLSearchParams({...ne(o),...ie(o),...oe(n),...se(o)}).toString(),s.toString()};const ae=(e,t)=>\"nyt_\".concat(e,\"_\").concat(t);function de(e){if(null==e)return{positionsToFilter:[]};if(\"object\"!=typeof e||Array.isArray(e)){const t=Array.isArray(e)?\"array\":typeof e;return console.warn(\"MediaNet overrides must be an object if provided, received:\",t"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 17312,
+      "context": "Filter:[]};if(\"object\"!=typeof e||Array.isArray(e)){const t=Array.isArray(e)?\"array\":typeof e;return console.warn(\"MediaNet overrides must be an object if provided, received:\",t),{positionsToFilter:[]}}const t=e,n=void 0===(i=t.positionsToFilter)?[]:Array.isArray(i)?i.filter(e=>\"string\"==typeof e):(console.warn(\"MediaNet overrides positionsToFilter must be an array "
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 17360,
+      "context": "e)){const t=Array.isArray(e)?\"array\":typeof e;return console.warn(\"MediaNet overrides must be an object if provided, received:\",t),{positionsToFilter:[]}}const t=e,n=void 0===(i=t.positionsToFilter)?[]:Array.isArray(i)?i.filter(e=>\"string\"==typeof e):(console.warn(\"MediaNet overrides positionsToFilter must be an array if provided, received:\",typeof i),[]);var i;cons"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 17465,
+      "context": "f provided, received:\",t),{positionsToFilter:[]}}const t=e,n=void 0===(i=t.positionsToFilter)?[]:Array.isArray(i)?i.filter(e=>\"string\"==typeof e):(console.warn(\"MediaNet overrides positionsToFilter must be an array if provided, received:\",typeof i),[]);var i;const o=function(e){if(void 0===e)return;if(!Array.isArray(e))return void console.warn(\"MediaNet overrides fa"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 17852,
+      "context": "e an array if provided, received:\",typeof e);const t=e.filter(e=>{if(\"object\"!=typeof e||null===e)return!1;const t=e;return\"string\"==typeof t.id&&t.id.length>0&&\"string\"==typeof t.position&&t.position.length>0&&Array.isArray(t.sizes)&&t.sizes.length>0});return 0===t.length&&e.length>0?console.warn(\"MediaNet overrides fastFetchSlots contained no valid slots. Each slo"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 17864,
+      "context": "f provided, received:\",typeof e);const t=e.filter(e=>{if(\"object\"!=typeof e||null===e)return!1;const t=e;return\"string\"==typeof t.id&&t.id.length>0&&\"string\"==typeof t.position&&t.position.length>0&&Array.isArray(t.sizes)&&t.sizes.length>0});return 0===t.length&&e.length>0?console.warn(\"MediaNet overrides fastFetchSlots contained no valid slots. Each slot must have:"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 18067,
+      "context": "y.isArray(t.sizes)&&t.sizes.length>0});return 0===t.length&&e.length>0?console.warn(\"MediaNet overrides fastFetchSlots contained no valid slots. Each slot must have: { id: string, position: string, sizes: [[number, number], ...] }\"):t.length<e.length&&console.warn(\"MediaNet overrides: \".concat(e.length-t.length,\" \")+\"of \".concat(e.length,\" fastFetchSlots were invali"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 18644,
+      "context": "id value:\",e)}}(t.sizeConfig),r=\"string\"==typeof t.customerId?t.customerId:void 0,a=\"boolean\"==typeof t.limitedAds?t.limitedAds:void 0,d=\"string\"==typeof t.src?t.src:void 0;return{positionsToFilter:n,...void 0!==o&&{fastFetchSlots:o},...s&&{sizeConfig:s},...r&&{customerId:r},...void 0!==a&&{limitedAds:a},...d&&{src:d}}}function le(e,t,n){let i=arguments.length>3&&vo"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 18887,
+      "context": "zeConfig:s},...r&&{customerId:r},...void 0!==a&&{limitedAds:a},...d&&{src:d}}}function le(e,t,n){let i=arguments.length>3&&void 0!==arguments[3]?arguments[3]:{};const{sizeConfig:o,positionsToFilter:s=[],fastFetchSlots:r}=de(i),a=window.matchMedia(\"(min-width: 970px)\").matches?\"large\":window.matchMedia(\"(min-width: 728px)\").matches?\"medium\":\"small\",d=null!=r?r:functi"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 19209,
+      "context": "\").matches?\"medium\":\"small\",d=null!=r?r:function(e,t){const n=G(e),i=O(n)?n:\"default\",{id:o,pos:s}=F[n],{size:r}=F[i];return s.reduce((e,n,i)=>{const s=o[i];return s?(e.push({id:s,position:n,sizes:r[t]}),e):e},[])}(t,a);return d.reduce((t,i)=>{var r,d;if(s.includes(i.position))return t;const l=null!==(r=null==o||null===(d=o[i.id])||void 0===d||null===(d=d.size)||voi"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 19297,
+      "context": "d:o,pos:s}=F[n],{size:r}=F[i];return s.reduce((e,n,i)=>{const s=o[i];return s?(e.push({id:s,position:n,sizes:r[t]}),e):e},[])}(t,a);return d.reduce((t,i)=>{var r,d;if(s.includes(i.position))return t;const l=null!==(r=null==o||null===(d=o[i.id])||void 0===d||null===(d=d.size)||void 0===d?void 0:d[a])&&void 0!==r?r:i.sizes,c=K(i.id,n),u={divId:i.id,...n&&{adUnitPath:n"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 19522,
+      "context": "|null===(d=o[i.id])||void 0===d||null===(d=d.size)||void 0===d?void 0:d[a])&&void 0!==r?r:i.sizes,c=K(i.id,n),u={divId:i.id,...n&&{adUnitPath:n},sizes:l,...c,...e&&{invCode:ae(e,i.position)}};return t.push(u),t},[])}const ce=e=>{if(\"string\"!=typeof e||\"\"===e.trim()||!e.includes(\"/\"))return{};const t=e.trim(),n=\"/\"===t[0]?3:2,i=t.split(\"/\").slice(n);return 0===i.leng"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 21423,
+      "context": ");e.innerHTML=\"&nbsp;\",e.className=\"ad adsbox pub_300x250 pub_300x250m pub_728x90 text-ad textAd text_ad ad-server\",e.style.cssText=\"width: 1px !important; height: 1px !important; position: absolute !important; left: -10000px !important; top: -1000px !important;\",document.body.prepend(e);const t=document.getElementsByClassName(\"ad adsbox\")[0];if(!(t&&t instanceof HT"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 25081,
+      "context": "urn e[i]=function(e){return!!(window&&window.adClientUtils&&window.adClientUtils.hasActiveToggle)&&window.adClientUtils.hasActiveToggle(e)}(n),e},{}),{amazon:v,geoedge:M}=U,x=p&&p.positionsToFilter||[],E=w()?x.concat([\"top\"]):x,F=()=>{if(!P)return!1;return!![\"www.nytimes.com\"].includes(window.location.host)&&(window&&window.config&&window.config.AbraConfig&&\"1_Varia"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 25828,
+      "context": "(v&&!d&&m&&!D()),c=!t&&V(S&&m&&!a&&!r&&!D());o.loadScripts({loadAmazon:e,loadPrebid:!1,loadMediaNet:c,setFastFetch:\"art\"===l?b:!w()&&b,section:u,adUnitPath:f,prebidOverrides:{...p,positionsToFilter:E,customerId:P?\"8CUBW31U8\":\"8CU26C87G\",config:window.adClientUtils.getPrebidConsentConfig({tcfApplies:i,gppApplies:n})},amazonOverrides:C,pageType:l,pageViewId:window&&wi"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "asset",
+      "index": 4745,
+      "context": "ser.lucidC3,c4_val:e.User.lucidC4,c5_val:e.User.lucidC5},\"lucidtest\")}else{l({module:{name:\"alice-timing\",context:\"script-load\",label:\"alice-error-user-undefined\"}})}if(void 0!==e.Asset)for(var n in e.Asset){var i=e.Asset[n];if(i)googletag.pubads().setTargeting(n,i);else l({module:{name:\"alice-timing\",context:\"script-load\",label:\"alice-error-\"+n+\"-undefined\"}})}e"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "asset",
+      "index": 4766,
+      "context": "User.lucidC4,c5_val:e.User.lucidC5},\"lucidtest\")}else{l({module:{name:\"alice-timing\",context:\"script-load\",label:\"alice-error-user-undefined\"}})}if(void 0!==e.Asset)for(var n in e.Asset){var i=e.Asset[n];if(i)googletag.pubads().setTargeting(n,i);else l({module:{name:\"alice-timing\",context:\"script-load\",label:\"alice-error-\"+n+\"-undefined\"}})}else l({module:{name:\""
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "asset",
+      "index": 4781,
+      "context": "_val:e.User.lucidC5},\"lucidtest\")}else{l({module:{name:\"alice-timing\",context:\"script-load\",label:\"alice-error-user-undefined\"}})}if(void 0!==e.Asset)for(var n in e.Asset){var i=e.Asset[n];if(i)googletag.pubads().setTargeting(n,i);else l({module:{name:\"alice-timing\",context:\"script-load\",label:\"alice-error-\"+n+\"-undefined\"}})}else l({module:{name:\"alice-timing\",c"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "asset",
+      "index": 5006,
+      "context": "(n,i);else l({module:{name:\"alice-timing\",context:\"script-load\",label:\"alice-error-\"+n+\"-undefined\"}})}else l({module:{name:\"alice-timing\",context:\"script-load\",label:\"alice-error-asset-undefined\"}})})}else{d.responseText.substring(0,40);var t=\"error_\"+d.status+\"_error_\"+a();window.googletag.cmd.push(function(){googletag.pubads().setTargeting(\"als_test_clientside"
+    },
+    {
+      "source": "inline_script_41",
+      "keyword": "asset",
+      "index": 1502,
+      "context": "imeout=120,o.nc&&c.setAttribute(\"nonce\",o.nc),c.src=function(e){return o.p+\"\"+({0:\"vendor\",4:\"vendors~account~byline~capsule~clientSideCapsule~collections~explainer~getstarted~liveAsset~livePane~08509646\",9:\"vendors~audio~byline~capsule~card~cardpanel~clientSideCapsule~home~livePanel~paidpost~slideshow~vide~2ddd9d4c\",12:\"vendors~emailsignup~getstarted~newsletter~"
+    },
+    {
+      "source": "inline_script_41",
+      "keyword": "asset",
+      "index": 1930,
+      "context": "4b12\",15:\"vendors~CardDeck~carddeck~watchfeed~xpnMobileWatchTab\",22:\"vendors~CardDeck~carddeck\",31:\"CardDeck\",53:\"addPromoLottieDarkJSON\",54:\"addPromoLottieLightJSON\",58:\"ask\",59:\"assetReviewBlock\",68:\"audioblock\",76:\"canadaSiteIndexData\",82:\"clientSideCapsule\",85:\"commentsPanel\",92:\"dealbook\",93:\"defaultSiteIndexData\",94:\"desktopLogoNav\",95:\"emailsignup\",99:\"fab"
+    },
+    {
+      "source": "inline_script_41",
+      "keyword": "asset",
+      "index": 5166,
+      "context": "tion(e){var a=e&&e.__esModule?function(){return e.default}:function(){return e};return o.d(a,\"a\",a),a},o.o=function(e,a){return Object.prototype.hasOwnProperty.call(e,a)},o.p=\"/vi-assets/static-assets/\",o.oe=function(e){throw console.error(e),e};var c=window.webpackJsonp=window.webpackJsonp||[],i=c.push.bind(c);c.push=a,c=c.slice();for(var f=0;f<c.length;f++)a(c["
+    },
+    {
+      "source": "inline_script_41",
+      "keyword": "asset",
+      "index": 5180,
+      "context": "e&&e.__esModule?function(){return e.default}:function(){return e};return o.d(a,\"a\",a),a},o.o=function(e,a){return Object.prototype.hasOwnProperty.call(e,a)},o.p=\"/vi-assets/static-assets/\",o.oe=function(e){throw console.error(e),e};var c=window.webpackJsonp=window.webpackJsonp||[],i=c.push.bind(c);c.push=a,c=c.slice();for(var f=0;f<c.length;f++)a(c[f]);var l=i;d("
+    },
+    {
+      "source": "inline_script_41",
+      "keyword": "slide",
+      "index": 1616,
+      "context": "ne~capsule~clientSideCapsule~collections~explainer~getstarted~liveAsset~livePane~08509646\",9:\"vendors~audio~byline~capsule~card~cardpanel~clientSideCapsule~home~livePanel~paidpost~slideshow~vide~2ddd9d4c\",12:\"vendors~emailsignup~getstarted~newsletter~newsletters~newsletterssubscriberonly~recirculation~stats~~f7024b12\",15:\"vendors~CardDeck~carddeck~watchfeed~xpnMo"
+    },
+    {
+      "source": "inline_script_41",
+      "keyword": "slide",
+      "index": 2395,
+      "context": "derlivebriefingvi\",121:\"internationalSiteIndexData\",123:\"lens\",130:\"nestedNav\",141:\"opinion\",146:\"producernotes\",149:\"recirculation\",151:\"reviewheader\",157:\"siteIndexContent\",160:\"slideshowinline\",168:\"the-athletic\",171:\"upshot\",176:\"vendors~audioblock\",183:\"vendors~headerfullbleedhorizontal\",184:\"vendors~headerfullbleedvertical\",185:\"vendors~headerlivebriefingvi"
+    },
+    {
+      "source": "inline_script_41",
+      "keyword": "slide",
+      "index": 2622,
+      "context": "\",176:\"vendors~audioblock\",183:\"vendors~headerfullbleedhorizontal\",184:\"vendors~headerfullbleedvertical\",185:\"vendors~headerlivebriefingvi\",192:\"vendors~reviewheader\",194:\"vendors~slideshowinline\",198:\"vendors~viToolbar\",199:\"vendors~videoblock\",202:\"viToolbar\",204:\"videoblock\",209:\"world-cup-2019\"}[e]||e)+\"-\"+{0:\"9916e8df8eecbd757328\",4:\"46015a1ac417f9086553\",9:"
+    },
+    {
+      "source": "inline_script_41",
+      "keyword": "slides",
+      "index": 1616,
+      "context": "ne~capsule~clientSideCapsule~collections~explainer~getstarted~liveAsset~livePane~08509646\",9:\"vendors~audio~byline~capsule~card~cardpanel~clientSideCapsule~home~livePanel~paidpost~slideshow~vide~2ddd9d4c\",12:\"vendors~emailsignup~getstarted~newsletter~newsletters~newsletterssubscriberonly~recirculation~stats~~f7024b12\",15:\"vendors~CardDeck~carddeck~watchfeed~xpnMob"
+    },
+    {
+      "source": "inline_script_41",
+      "keyword": "slides",
+      "index": 2395,
+      "context": "derlivebriefingvi\",121:\"internationalSiteIndexData\",123:\"lens\",130:\"nestedNav\",141:\"opinion\",146:\"producernotes\",149:\"recirculation\",151:\"reviewheader\",157:\"siteIndexContent\",160:\"slideshowinline\",168:\"the-athletic\",171:\"upshot\",176:\"vendors~audioblock\",183:\"vendors~headerfullbleedhorizontal\",184:\"vendors~headerfullbleedvertical\",185:\"vendors~headerlivebriefingvi\""
+    },
+    {
+      "source": "inline_script_41",
+      "keyword": "slides",
+      "index": 2622,
+      "context": "\",176:\"vendors~audioblock\",183:\"vendors~headerfullbleedhorizontal\",184:\"vendors~headerfullbleedvertical\",185:\"vendors~headerlivebriefingvi\",192:\"vendors~reviewheader\",194:\"vendors~slideshowinline\",198:\"vendors~viToolbar\",199:\"vendors~videoblock\",202:\"viToolbar\",204:\"videoblock\",209:\"world-cup-2019\"}[e]||e)+\"-\"+{0:\"9916e8df8eecbd757328\",4:\"46015a1ac417f9086553\",9:\""
+    },
+    {
+      "source": "inline_script_51",
+      "keyword": "asset",
+      "index": 6682,
+      "context": "ubscription_event\",gtm:google_tag_manager[\"rm\"][\"2703797\"](38)},c=function(e,k,l,f){e&&k&&(typeof l!==\"undefined\"||typeof f!==\"undefined\")&&(e[k]=typeof l!==\"undefined\"?l:f)};c(b,\"assetUrl\",google_tag_manager[\"rm\"][\"2703797\"](39));c(b,\"bundleType\",a.bundle_type);c(b,\"date\",a.purchase_date);c(b,\"eventName\",a.event_name);c(b,\"oc\",a.offer_chain_id);c(b,\"price\",a.pri"
+    },
+    {
+      "source": "inline_script_51",
+      "keyword": "slide",
+      "index": 5482,
+      "context": "_et(\"send\",{subject:\"interaction\",gtm:google_tag_manager[\"rm\"][\"2703797\"](35),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};d.slideshow=function(a){var b={};a.slideshow&&(typeof nyt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"2"
+    },
+    {
+      "source": "inline_script_51",
+      "keyword": "slide",
+      "index": 5515,
+      "context": ",gtm:google_tag_manager[\"rm\"][\"2703797\"](35),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};d.slideshow=function(a){var b={};a.slideshow&&(typeof nyt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"2703797\"](36),nyt_et(\"send\",b)),da"
+    },
+    {
+      "source": "inline_script_51",
+      "keyword": "slide",
+      "index": 5557,
+      "context": "5),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};d.slideshow=function(a){var b={};a.slideshow&&(typeof nyt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"2703797\"](36),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};d.getData"
+    },
+    {
+      "source": "inline_script_51",
+      "keyword": "slide",
+      "index": 5598,
+      "context": "ll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};d.slideshow=function(a){var b={};a.slideshow&&(typeof nyt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"2703797\"](36),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};d.getData=function(a){return(a=\ngoogle_tag_manager"
+    },
+    {
+      "source": "inline_script_51",
+      "keyword": "slide",
+      "index": 5714,
+      "context": "nyt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"2703797\"](36),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};d.getData=function(a){return(a=\ngoogle_tag_manager[google_tag_manager[\"rm\"][\"2703797\"](37)].dataLayer.get(a))?typeof a!==\"object\"?a:JSON.parse(JSON.stringify(a)):\"\"};"
+    },
+    {
+      "source": "inline_script_51",
+      "keyword": "slides",
+      "index": 5482,
+      "context": "_et(\"send\",{subject:\"interaction\",gtm:google_tag_manager[\"rm\"][\"2703797\"](35),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};d.slideshow=function(a){var b={};a.slideshow&&(typeof nyt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"27"
+    },
+    {
+      "source": "inline_script_51",
+      "keyword": "slides",
+      "index": 5515,
+      "context": ",gtm:google_tag_manager[\"rm\"][\"2703797\"](35),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};d.slideshow=function(a){var b={};a.slideshow&&(typeof nyt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"2703797\"](36),nyt_et(\"send\",b)),dat"
+    },
+    {
+      "source": "inline_script_51",
+      "keyword": "slides",
+      "index": 5557,
+      "context": "5),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};d.slideshow=function(a){var b={};a.slideshow&&(typeof nyt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"2703797\"](36),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};d.getData="
+    },
+    {
+      "source": "inline_script_51",
+      "keyword": "slides",
+      "index": 5598,
+      "context": "ll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};d.slideshow=function(a){var b={};a.slideshow&&(typeof nyt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"2703797\"](36),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};d.getData=function(a){return(a=\ngoogle_tag_manager["
+    },
+    {
+      "source": "inline_script_51",
+      "keyword": "slides",
+      "index": 5714,
+      "context": "nyt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"2703797\"](36),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};d.getData=function(a){return(a=\ngoogle_tag_manager[google_tag_manager[\"rm\"][\"2703797\"](37)].dataLayer.get(a))?typeof a!==\"object\"?a:JSON.parse(JSON.stringify(a)):\"\"};d"
+    },
+    {
+      "source": "inline_script_64",
+      "keyword": "asset",
+      "index": 187,
+      "context": "on(){window.nyt_et&&nyt_et(\"soon\",{subject:\"page_update\",jsonKidd:google_tag_manager[\"rm\"][\"2703797\"](232),canonicalUrl:(document.querySelector(\"link[rel\\x3dcanonical]\")||{}).href,assetId:(document.querySelector(\"meta[name\\x3darticleid]\")||{}).content,nyt_uri:(document.querySelector(\"meta[name\\x3dnyt_uri]\")||{}).content,url:location.href,referrer:\"\",client_tz_off"
+    }
+  ],
+  "downloaded_text_matches": [
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 306145,
+      "context": "t\",\"className\":\"\"},\"entities\":[]},\"three_canvas-1637601485764\":{\"id\":\"three_canvas-1637601485764\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Pluto. It is multi-colored (black, orange, white) and round, with a radius about 1/5 the size of Earth\\'s.\"},\"ent"
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 306488,
+      "context": "ize of Earth\\'s.\"},\"entities\":[]},\"three_canvas-1637601605681\":{\"id\":\"three_canvas-1637601605681\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Eris. It is gray and round, with a radius about 1/5 the size of Earth\\'s.\",\"classname\":\"hidden\"},\"entities\":[]},\"t"
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 306818,
+      "context": "assname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601689295\":{\"id\":\"three_canvas-1637601689295\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"A 3D model of the dwarf planet Ceres. It\\'s gray with craters, semi-round, with a radius about 1/13th the size of Earth\\'s.\",\"classname\":\"hidden"
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 307168,
+      "context": "assname\":\"hidden\"},\"entities\":[]},\"three_canvas-1637601743612\":{\"id\":\"three_canvas-1637601743612\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_moon_alone.glb\",\"altText\":\"A 3D model of the earth\\'s moon. It is light gray with craters, round, with a radius about 1/4th the size of Earth\\'s.\",\"classname\":\"hidden\"},\"en"
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 319888,
+      "context": "t\",\"className\":\"\"},\"entities\":[]},\"three_canvas-1639608693971\":{\"id\":\"three_canvas-1639608693971\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"three_canvas-1639608771444\":{\"id\":\"three_canvas-1639608771444\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://"
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 320109,
+      "context": "\"\",\"classname\":\"\"},\"entities\":[]},\"three_canvas-1639608771444\":{\"id\":\"three_canvas-1639608771444\",\"type\":\"three_canvas\",\"data\":{\"model\":\"https://int.nyt.com/assets/adventure/pluto_models/simple_vesta_alone.glb\",\"altText\":\"\",\"classname\":\"\"},\"entities\":[]},\"text-1639609248882\":{\"id\":\"text-1639609248882\",\"type\":\"text\",\"data\":{\"content\":\"# Perhaps the best answer is t"
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 1085998,
+      "context": "tvec3 getVolumeTransmissionRay( vec3 n, vec3 v, float thickness, float ior, mat4 modelMatrix ) {\\n\\t\\tvec3 refractionVector = refract( - v, normalize( n ), 1.0 / ior );\\n\\t\\tvec3 modelScale;\\n\\t\\tmodelScale.x = length( vec3( modelMatrix[ 0 ].xyz ) );\\n\\t\\tmodelScale.y = length( vec3( modelMatrix[ 1 ].xyz ) );\\n\\t\\tmodelScale.z = length( vec3( modelMatrix[ 2 ].xyz "
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 1086015,
+      "context": "ansmissionRay( vec3 n, vec3 v, float thickness, float ior, mat4 modelMatrix ) {\\n\\t\\tvec3 refractionVector = refract( - v, normalize( n ), 1.0 / ior );\\n\\t\\tvec3 modelScale;\\n\\t\\tmodelScale.x = length( vec3( modelMatrix[ 0 ].xyz ) );\\n\\t\\tmodelScale.y = length( vec3( modelMatrix[ 1 ].xyz ) );\\n\\t\\tmodelScale.z = length( vec3( modelMatrix[ 2 ].xyz ) );\\n\\t\\treturn "
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 1086075,
+      "context": "at4 modelMatrix ) {\\n\\t\\tvec3 refractionVector = refract( - v, normalize( n ), 1.0 / ior );\\n\\t\\tvec3 modelScale;\\n\\t\\tmodelScale.x = length( vec3( modelMatrix[ 0 ].xyz ) );\\n\\t\\tmodelScale.y = length( vec3( modelMatrix[ 1 ].xyz ) );\\n\\t\\tmodelScale.z = length( vec3( modelMatrix[ 2 ].xyz ) );\\n\\t\\treturn normalize( refractionVector ) * thickness * modelScale;\\n\\t}"
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 1086135,
+      "context": "v, normalize( n ), 1.0 / ior );\\n\\t\\tvec3 modelScale;\\n\\t\\tmodelScale.x = length( vec3( modelMatrix[ 0 ].xyz ) );\\n\\t\\tmodelScale.y = length( vec3( modelMatrix[ 1 ].xyz ) );\\n\\t\\tmodelScale.z = length( vec3( modelMatrix[ 2 ].xyz ) );\\n\\t\\treturn normalize( refractionVector ) * thickness * modelScale;\\n\\t}\\n\\tfloat applyIorToRoughness( float roughness, float ior ) "
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 1086246,
+      "context": ");\\n\\t\\tmodelScale.y = length( vec3( modelMatrix[ 1 ].xyz ) );\\n\\t\\tmodelScale.z = length( vec3( modelMatrix[ 2 ].xyz ) );\\n\\t\\treturn normalize( refractionVector ) * thickness * modelScale;\\n\\t}\\n\\tfloat applyIorToRoughness( float roughness, float ior ) {\\n\\t\\treturn roughness * clamp( ior * 2.0 - 2.0, 0.0, 1.0 );\\n\\t}\\n\\tvec4 getTransmissionSample( vec2 fragCoor"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 1734038,
+      "context": "e~capsule~clientSideCapsule~collections~explainer~getstarted~liveAsset~livePane~08509646\",9:\"vendors~audio~byline~capsule~card~cardpanel~clientSideCapsule~home~livePanel~paidpost~slideshow~vide~2ddd9d4c\",12:\"vendors~emailsignup~getstarted~newsletter~newsletters~newsletterssubscriberonly~recirculation~stats~~f7024b12\",15:\"vendors~CardDeck~carddeck~watchfeed~xpnMobi"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 1734817,
+      "context": "erlivebriefingvi\",121:\"internationalSiteIndexData\",123:\"lens\",130:\"nestedNav\",141:\"opinion\",146:\"producernotes\",149:\"recirculation\",151:\"reviewheader\",157:\"siteIndexContent\",160:\"slideshowinline\",168:\"the-athletic\",171:\"upshot\",176:\"vendors~audioblock\",183:\"vendors~headerfullbleedhorizontal\",184:\"vendors~headerfullbleedvertical\",185:\"vendors~headerlivebriefingvi\","
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 1735044,
+      "context": ",176:\"vendors~audioblock\",183:\"vendors~headerfullbleedhorizontal\",184:\"vendors~headerfullbleedvertical\",185:\"vendors~headerlivebriefingvi\",192:\"vendors~reviewheader\",194:\"vendors~slideshowinline\",198:\"vendors~viToolbar\",199:\"vendors~videoblock\",202:\"viToolbar\",204:\"videoblock\",209:\"world-cup-2019\"}[e]||e)+\"-\"+{0:\"9916e8df8eecbd757328\",4:\"46015a1ac417f9086553\",9:\"b"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 1774476,
+      "context": "et(\"send\",{subject:\"interaction\",gtm:google_tag_manager[\"rm\"][\"2703797\"](35),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};d.slideshow=function(a){var b={};a.slideshow&&(typeof nyt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"270"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 1774509,
+      "context": "gtm:google_tag_manager[\"rm\"][\"2703797\"](35),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};d.slideshow=function(a){var b={};a.slideshow&&(typeof nyt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"2703797\"](36),nyt_et(\"send\",b)),data"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 1774551,
+      "context": "),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};d.slideshow=function(a){var b={};a.slideshow&&(typeof nyt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"2703797\"](36),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};d.getData=f"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 1774592,
+      "context": "l\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};d.slideshow=function(a){var b={};a.slideshow&&(typeof nyt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"2703797\"](36),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};d.getData=function(a){return(a=\ngoogle_tag_manager[g"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 1774708,
+      "context": "yt_et==\"function\"&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"2703797\"](36),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};d.getData=function(a){return(a=\ngoogle_tag_manager[google_tag_manager[\"rm\"][\"2703797\"](37)].dataLayer.get(a))?typeof a!==\"object\"?a:JSON.parse(JSON.stringify(a)):\"\"};d."
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 4155,
+      "context": "ixteenByNineJumbo1600.png\",\"height\":664,\"width\":1180,\"contentUrl\":\"https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-videoSixteenByNineJumbo1600.png\",\"caption\":\"Pluto and the bright feature informally called its “heart.”\",\"creditText\":\"NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute\"},{\"@context\":\"h"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 4621,
+      "context": "17pluto-color/17pluto-color-superJumbo.png\",\"height\":766,\"width\":1180,\"contentUrl\":\"https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-superJumbo.png\",\"caption\":\"Pluto and the bright feature informally called its “heart.”\",\"creditText\":\"NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute\"}],\"mainEntityOf"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 26035,
+      "context": "ertiary,#EBEBEB);min-height:46px;}.css-1kdjl9i{background-color:var(--color-background-tertiary,#EBEBEB);width:100%;padding-bottom:100%;}.css-wfzhmp{min-width:95px;}.css-wfzhmp figcaption{display:none;}.css-wfzhmp figcaption section{font-size:0.625rem;text-transform:none;}.css-wfzhmp img{width:95px;height:95px;}.css-wfzhmp figure{padding-bottom:0;margin:0;width:95p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 26072,
+      "context": "s-1kdjl9i{background-color:var(--color-background-tertiary,#EBEBEB);width:100%;padding-bottom:100%;}.css-wfzhmp{min-width:95px;}.css-wfzhmp figcaption{display:none;}.css-wfzhmp figcaption section{font-size:0.625rem;text-transform:none;}.css-wfzhmp img{width:95px;height:95px;}.css-wfzhmp figure{padding-bottom:0;margin:0;width:95px;height:95px;}@media (min-width:740p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 26388,
+      "context": "in:0;width:95px;height:95px;}@media (min-width:740px){.css-wfzhmp{min-width:85px;}.css-wfzhmp img{width:85px;height:100%;}.css-wfzhmp figure{width:100%;height:100%;}.css-wfzhmp figcaption section{padding-bottom:4px;}}.css-1b90zgj{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-flex-direction:row;-ms-flex-direction:row;flex-directio"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 31459,
+      "context": "bottom:0.25rem;}.css-nu2ty .css-1b90zgj .css-wfzhmp img{width:100%;height:100%;}.css-nu2ty .css-1b90zgj .css-wfzhmp figure{padding-bottom:0;}.css-nu2ty .css-1b90zgj .css-wfzhmp figcaption{display:none;}.css-nu2ty .css-1b90zgj .css-wfzhmp figcaption section{padding-bottom:4px;}}.css-nu2ty:nth-child(n + 4){display:none;}@media (min-width:740px){.css-nu2ty:nth-child(n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 31520,
+      "context": ":100%;height:100%;}.css-nu2ty .css-1b90zgj .css-wfzhmp figure{padding-bottom:0;}.css-nu2ty .css-1b90zgj .css-wfzhmp figcaption{display:none;}.css-nu2ty .css-1b90zgj .css-wfzhmp figcaption section{padding-bottom:4px;}}.css-nu2ty:nth-child(n + 4){display:none;}@media (min-width:740px){.css-nu2ty:nth-child(n + 5){display:none;}.css-nu2ty:nth-child(-n + 4){display:list"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 33031,
+      "context": "tom:0.25rem;}.css-cyighg .css-1b90zgj .css-wfzhmp img{width:100%;height:100%;}.css-cyighg .css-1b90zgj .css-wfzhmp figure{padding-bottom:0;}.css-cyighg .css-1b90zgj .css-wfzhmp figcaption{display:none;}.css-cyighg .css-1b90zgj .css-wfzhmp figcaption section{padding-bottom:4px;}}.css-cyighg:nth-child(n + 4){display:none;}@media (min-width:740px){.css-cyighg:nth-chil"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 33093,
+      "context": "0%;height:100%;}.css-cyighg .css-1b90zgj .css-wfzhmp figure{padding-bottom:0;}.css-cyighg .css-1b90zgj .css-wfzhmp figcaption{display:none;}.css-cyighg .css-1b90zgj .css-wfzhmp figcaption section{padding-bottom:4px;}}.css-cyighg:nth-child(n + 4){display:none;}@media (min-width:740px){.css-cyighg:nth-child(n + 3){display:none;}.css-cyighg:nth-child(-n + 2){display:l"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 115173,
+      "context": ".quiz p{margin:0 0 1rem}.quiz a{text-decoration:none;color:#326891}.quiz a:hover{text-decoration:underline;outline:0}.quiz em{font-style:italic}.quiz strong{font-weight:700}.quiz .caption,.quiz figcaption{color:#666;font-weight:400;font-style:normal;font-family:nyt-cheltenham-sh,georgia,times new roman,times,serif}.quiz .credit{color:#999;display:inline-block;font-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 115190,
+      "context": "0 1rem}.quiz a{text-decoration:none;color:#326891}.quiz a:hover{text-decoration:underline;outline:0}.quiz em{font-style:italic}.quiz strong{font-weight:700}.quiz .caption,.quiz figcaption{color:#666;font-weight:400;font-style:normal;font-family:nyt-cheltenham-sh,georgia,times new roman,times,serif}.quiz .credit{color:#999;display:inline-block;font-size:.75rem}.fade"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 115661,
+      "context": "m:1px solid #000;width:100px}.cascade,.one-at-a-time,.quiz{margin-top:30px}.cascade .media img,.one-at-a-time .media img,.quiz .media img{width:100%;display:block}.cascade .media .caption,.cascade .media figcaption,.one-at-a-time .media .caption,.one-at-a-time .media figcaption,.quiz .media .caption,.quiz .media figcaption{margin-top:.5em;font-size:.85rem;line-heig"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 115688,
+      "context": "x}.cascade,.one-at-a-time,.quiz{margin-top:30px}.cascade .media img,.one-at-a-time .media img,.quiz .media img{width:100%;display:block}.cascade .media .caption,.cascade .media figcaption,.one-at-a-time .media .caption,.one-at-a-time .media figcaption,.quiz .media .caption,.quiz .media figcaption{margin-top:.5em;font-size:.85rem;line-height:1.15rem}.cascade h2,.one"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 115719,
+      "context": "{margin-top:30px}.cascade .media img,.one-at-a-time .media img,.quiz .media img{width:100%;display:block}.cascade .media .caption,.cascade .media figcaption,.one-at-a-time .media .caption,.one-at-a-time .media figcaption,.quiz .media .caption,.quiz .media figcaption{margin-top:.5em;font-size:.85rem;line-height:1.15rem}.cascade h2,.one-at-a-time h2,.quiz h2{font-siz"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 115752,
+      "context": "img,.one-at-a-time .media img,.quiz .media img{width:100%;display:block}.cascade .media .caption,.cascade .media figcaption,.one-at-a-time .media .caption,.one-at-a-time .media figcaption,.quiz .media .caption,.quiz .media figcaption{margin-top:.5em;font-size:.85rem;line-height:1.15rem}.cascade h2,.one-at-a-time h2,.quiz h2{font-size:24px;margin-top:2em;margin-bott"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 115774,
+      "context": "dia img,.quiz .media img{width:100%;display:block}.cascade .media .caption,.cascade .media figcaption,.one-at-a-time .media .caption,.one-at-a-time .media figcaption,.quiz .media .caption,.quiz .media figcaption{margin-top:.5em;font-size:.85rem;line-height:1.15rem}.cascade h2,.one-at-a-time h2,.quiz h2{font-size:24px;margin-top:2em;margin-bottom:1em}.cascade p,.one"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 115798,
+      "context": "{width:100%;display:block}.cascade .media .caption,.cascade .media figcaption,.one-at-a-time .media .caption,.one-at-a-time .media figcaption,.quiz .media .caption,.quiz .media figcaption{margin-top:.5em;font-size:.85rem;line-height:1.15rem}.cascade h2,.one-at-a-time h2,.quiz h2{font-size:24px;margin-top:2em;margin-bottom:1em}.cascade p,.one-at-a-time p,.quiz p{fon"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 261075,
+      "context": ".nyt.com/data/godzown/2021-10-12-pluto-adventure-production-analytics/stats.json\"}}')},function(e){e.exports=JSON.parse('{\"100000006685784\":{\"credit\":\"NASA/EPA, via Shutterstock\",\"caption\":\"\",\"slug_name\":\"28now-pluto1\",\"host\":\"https://static01.nyt.com/\",\"crops\":[{\"type\":\"articleLarge\",\"width\":600,\"height\":415,\"content\":\"images/2019/08/28/science/28now-pluto1/merlin"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 262523,
+      "context": ",\"width\":640,\"height\":640,\"content\":\"images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-square640.jpg\"}]},\"100000008024797\":{\"credit\":\"\",\"caption\":\"A photo taken by the Hubble Space Telescope of Eris and its moon Dysnomia.\",\"slug_name\":\"adventureImage-image-1634223763408\",\"host\":\"https://static01.nyt.com/\",\"crops\":[{\"type\":"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 264054,
+      "context": "width\":640,\"height\":640,\"content\":\"images/2021/10/14/adventureImage-image-1634223763408/adventureImage-image-1634223763408-square640-v2.jpg\"}]},\"100000003545536\":{\"credit\":\"NASA\",\"caption\":\"NASA’s Dawn spacecraft took this photo of Ceres from a distance of 29,000 miles.\",\"slug_name\":\"03FLOATER\",\"host\":\"https://static01.nyt.com/\",\"crops\":[{\"type\":\"articleLarge\",\"wid"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 265167,
+      "context": "ages/2015/03/03/science/03FLOATER/03FLOATER-thumbLarge.jpg\"}]},\"100000004771621\":{\"credit\":\"NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute\",\"caption\":\"Pluto and the bright feature informally called its “heart.”\",\"slug_name\":\"17pluto-color\",\"host\":\"https://static01.nyt.com/\",\"crops\":[{\"type\":\"thumbStandard\",\"width\":75,\"height\":"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 266380,
+      "context": "},{\"type\":\"master315\",\"width\":315,\"height\":204,\"content\":\"images/2016/11/17/science/17pluto-color/17pluto-color-master315.png\"}]},\"100000008089220\":{\"credit\":\"Christopher Michel\",\"caption\":\"Michael E. Brown, discoverer of Eris.\",\"slug_name\":\"PLUTO-interactive-brown\",\"host\":\"https://static01.nyt.com/\",\"crops\":[{\"type\":\"articleLarge\",\"width\":600,\"height\":800,\"content"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 267741,
+      "context": "0\",\"width\":640,\"height\":640,\"content\":\"images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-square640.jpg\"}]},\"100000008028898\":{\"credit\":\"Bill Ingalls/NASA\",\"caption\":\"Hal Levison agrees with the current classification of eight planets in the solar system.\",\"slug_name\":\"PLUTO-interactive-levison\",\"host\":\"https://static01.nyt.com/\",\"crops\":[{\"t"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 269210,
+      "context": "dth\":640,\"height\":640,\"content\":\"images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-square640-v3.jpg\"}]},\"100000008089037\":{\"credit\":\"Joel Kowsky/NASA\",\"caption\":\"New Horizons principal investigator Alan Stern of the Southwest Research Institute (SwRI), Boulder, CO, speaks during an overview of the New Horizons Mission, Monday, Dec. 31, 2"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 270825,
+      "context": "quare640\",\"width\":640,\"height\":640,\"content\":\"images/2021/11/22/science/PLLUTO-interactive-stern/PLLUTO-interactive-stern-square640-v2.jpg\"}]},\"100000008089200\":{\"credit\":\"Alamy\",\"caption\":\"Nicolaus Copernicus, rendered by the Polish painter Jan Matejko in 1873.\",\"slug_name\":\"PLUTO-interactive-copernicus\",\"host\":\"https://static01.nyt.com/\",\"crops\":[{\"type\":\"article"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 272330,
+      "context": "nt\":\"images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-square640.jpg\"}]},\"100000008089214\":{\"credit\":\"Marco Santana/Orlando Sentinel, via Alamy\",\"caption\":\"Phil Metzger argues for a “geophysical” definition of planet that would include all bodies large enough to be pulled into almost round shapes by gravity.\",\"slug_name\":\"PLUTO-int"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 273842,
+      "context": "idth\":640,\"height\":640,\"content\":\"images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-square640.jpg\"}]},\"100000008123091\":{\"credit\":\"The New York Times\",\"caption\":\"Size comparisons of several bodies in the solar system. All except Vesta, the second largest asteroid, would be considered planets under a definition proposed by a group of plan"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 275178,
+      "context": "ages/2021/12/15/science/pluto-comparison/pluto-comparison-thumbLarge-v7.jpg\"}]},\"100000008139136\":{\"credit\":\"An artist’s impression of Planet Nine. Image credit: Tom Ruen / ESO.\",\"caption\":\"This artistic rendering shows the distant view from Planet Nine back towards the sun.\",\"slug_name\":\"pluto-planetnine\",\"host\":\"https://static01.nyt.com/\",\"crops\":[{\"type\":\"articl"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 276350,
+      "context": "ge\",\"width\":150,\"height\":150,\"content\":\"images/2021/12/29/science/pluto-planetnine/pluto-planetnine-thumbLarge-v2.jpg\"}]},\"100000008089064\":{\"credit\":\"Bettmann, via Getty Images\",\"caption\":\"Clyde Tombaugh discovered Pluto in 1930.\",\"slug_name\":\"PLUTO-interactive-tombaugh\",\"host\":\"https://static01.nyt.com/\",\"crops\":[{\"type\":\"articleLarge\",\"width\":600,\"height\":786,\"c"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 277780,
+      "context": "t\":640,\"content\":\"images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-square640.jpg\"}]},\"100000008089021\":{\"credit\":\"Martin Meissner/Associated Press\",\"caption\":\"The full moon.\",\"slug_name\":\"PLUTO-interactive-moon\",\"host\":\"https://static01.nyt.com/\",\"crops\":[{\"type\":\"articleLarge\",\"width\":600,\"height\":400,\"content\":\"images/2021/11/22/sci"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 279365,
+      "context": "/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-square640.jpg\"}]},\"100000008089000\":{\"credit\":\"NASA/JPL-Caltech/UCLA/MPS/DLR/IDA\",\"caption\":\"NASA’s Dawn spacecraft took this picture of Ceres in April 2015.\",\"slug_name\":\"PLUTO-interactive-ceres\",\"host\":\"https://static01.nyt.com/\",\"crops\":[{\"type\":\"articleLarge\",\"width"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 280786,
+      "context": "ent\":\"images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-square640.jpg\"}]},\"100000007636211\":{\"credit\":\"Mariana Suarez/Agence France-Presse — Getty Images\",\"caption\":\"You can’t see it here, but it has a tail.\",\"slug_name\":\"04SCI-MOONBEAM-promo\",\"host\":\"https://static01.nyt.com/\",\"crops\":[{\"type\":\"articleLarge\",\"width\":600,\"height\":400,\"conten"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 416818,
+      "context": "observed;n&&t.observed!==n&&w.unobserve(this.imgRef.current,this.onObserve)}},{key:\"render\",value:function(){var e=this.props,t=e.id,n=e.lazy,r=e.className,i=e.figureClassName,a=e.caption,s=e.credit,l=e.src,u=e.crops,c=e.defaultCrop,d=e.srcHost,h=e.test,p=e.altText,m=l||this.cropSrc(u,c,d),g=this.srcset(u,d);if(!m)return null;!n||this.state.observed||!w.browerSuppo"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 417107,
+      "context": "),g=this.srcset(u,d);if(!m)return null;!n||this.state.observed||!w.browerSupportsObserver&&!0!==h||(m=x,g=\"\");var y={src:m,srcSet:g,className:r},v=a||s?f.default.createElement(\"figcaption\",{className:\"caption\"},a?f.default.createElement(\"span\",{className:\"caption-text\",\"aria-hidden\":\"true\"},a):null,\" \",s?f.default.createElement(\"span\",{className:\"credit\"},s):null):"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 417128,
+      "context": "if(!m)return null;!n||this.state.observed||!w.browerSupportsObserver&&!0!==h||(m=x,g=\"\");var y={src:m,srcSet:g,className:r},v=a||s?f.default.createElement(\"figcaption\",{className:\"caption\"},a?f.default.createElement(\"span\",{className:\"caption-text\",\"aria-hidden\":\"true\"},a):null,\" \",s?f.default.createElement(\"span\",{className:\"credit\"},s):null):null;return f.default"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 417183,
+      "context": "portsObserver&&!0!==h||(m=x,g=\"\");var y={src:m,srcSet:g,className:r},v=a||s?f.default.createElement(\"figcaption\",{className:\"caption\"},a?f.default.createElement(\"span\",{className:\"caption-text\",\"aria-hidden\":\"true\"},a):null,\" \",s?f.default.createElement(\"span\",{className:\"credit\"},s):null):null;return f.default.createElement(\"figure\",{key:t,className:i+\" media\"},f."
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 417586,
+      "context": "ault)({},y,{alt:p||a||\" \",ref:this.imgRef})),v)}}]),n}(f.Component);t.default=E,(0,h.default)(E,\"defaultProps\",{className:\"\",figureClassName:\"\",srcHost:\"https://static01.nyt.com/\",caption:!1,credit:!1,src:\"\",lazy:!0,defaultCrop:\"\",crops:[],altText:null}),(0,h.default)(E,\"mapStateToProps\",(function(e,t){var n=t.id,r=t.altText,i=new g.default(e).getEntity(n),o=v(v({}"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 697005,
+      "context": "\\\\n+(?=\\\\1?(?:(?:- *){3,}|(?:_ *){3,}|(?:\\\\* *){3,})(?:\\\\n+|$))\").replace(\"def\",\"\\\\n+(?=\"+n.def.source+\")\").getRegex(),n._tag=\"address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h[1-6]|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|meta|n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 697077,
+      "context": "e(\"def\",\"\\\\n+(?=\"+n.def.source+\")\").getRegex(),n._tag=\"address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h[1-6]|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|meta|nav|noframes|ol|optgroup|option|p|param|section|source|summary|table|tbod"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 733981,
+      "context": "n?z({},r||{},n):r).apply(void 0,f)},g}}}(K).bind();[\"a\",\"abbr\",\"address\",\"area\",\"article\",\"aside\",\"audio\",\"b\",\"base\",\"bdi\",\"bdo\",\"big\",\"blockquote\",\"body\",\"br\",\"button\",\"canvas\",\"caption\",\"cite\",\"code\",\"col\",\"colgroup\",\"data\",\"datalist\",\"dd\",\"del\",\"details\",\"dfn\",\"dialog\",\"div\",\"dl\",\"dt\",\"em\",\"embed\",\"fieldset\",\"figcaption\",\"figure\",\"footer\",\"form\",\"h1\",\"h2\",\"h3\",\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 734119,
+      "context": "ockquote\",\"body\",\"br\",\"button\",\"canvas\",\"caption\",\"cite\",\"code\",\"col\",\"colgroup\",\"data\",\"datalist\",\"dd\",\"del\",\"details\",\"dfn\",\"dialog\",\"div\",\"dl\",\"dt\",\"em\",\"embed\",\"fieldset\",\"figcaption\",\"figure\",\"footer\",\"form\",\"h1\",\"h2\",\"h3\",\"h4\",\"h5\",\"h6\",\"head\",\"header\",\"hgroup\",\"hr\",\"html\",\"i\",\"iframe\",\"img\",\"input\",\"ins\",\"kbd\",\"keygen\",\"label\",\"legend\",\"li\",\"link\",\"main\",\"ma"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1578988,
+      "context": "))}},image:{component:te.a,mapDataToProps:function(e){var t=e.altText,n=e.scoop_id,r=e.defaultCrop,i=void 0===r?\"master315\":r,o=e.availableCrops,a=void 0===o?\"\":o,s=Je[n]||{},l=s.caption,u=s.credit,c=s.host,d=(Je[n]||{}).crops||[];return n&&d?{lazy:!0,defaultCrop:i,crops:Qv(new Set([].concat(Qv(a.split(\",\").map((function(e){return e.trim()})).filter((function(e){re"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1579377,
+      "context": "r315\",\"master495\",\"articleLarge\",\"jumbo\",\"superJumbo\",\"square640\"]))).map((function(e){return d.find((function(t){return t.type===e}))})).filter((function(e){return void 0!==e})),caption:t||l,credit:u,srcHost:c,altText:t}:null}},multiple_choice_question:{component:re.a,mapDataToProps:function(e){return nb(nb({},e),{},{isReanswerable:!0,withCounter:!1})}},multiple_s"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1611160,
+      "context": " src=\"https://static01.nyt.com/images/2026/06/02/comp-64537-cover/comp-64537-cover-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"></figcaption></div></figure></div></div></li><li class=\"css-v85wwp\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-147"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1611193,
+      "context": "ages/2026/06/02/comp-64537-cover/comp-64537-cover-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"></figcaption></div></figure></div></div></li><li class=\"css-v85wwp\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-1471hob\" href=\"/2026/06/08/science/d"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1611985,
+      "context": "/static01.nyt.com/images/2026/06/08/multimedia/08int-mpox-1-vbfg/08int-mpox-1-vbfg-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Victoire Douniama for The New York Times</p></figcaption></div></figure></div></div></li><div class=\"css-j12qcv\"><div id=\"pp_morein-wrappe"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1612084,
+      "context": "ality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Victoire Douniama for The New York Times</p></figcaption></div></figure></div></div></li><div class=\"css-j12qcv\"><div id=\"pp_morein-wrapper\" class=\"css-1hb6gdb\"><div id=\"pp_morein-slug\" class=\"css-1hyfx7x\"><p>Advertisement</p></div><a hr"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1614116,
+      "context": "t.com/images/2026/05/29/multimedia/00sci-laos-jars-01-wczh/00sci-laos-jars-01-wczh-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Daniel Baker</p></figcaption></div></figure></div></div></li><li class=\"css-v85wwp\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><di"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1614187,
+      "context": "ars-01-wczh-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Daniel Baker</p></figcaption></div></figure></div></div></li><li class=\"css-v85wwp\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-1471hob\" href=\"/2026/06/02/science/m"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1615134,
+      "context": "05/29/multimedia/sci-missingscientists-stillpromo/sci-missingscientists-stillpromo-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Rebecca Noble for The New York Times</p></figcaption></div></figure></div></div></li><li class=\"css-v85wwp\"><div class=\"css-1b90zgj\" data-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1615229,
+      "context": "g?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Rebecca Noble for The New York Times</p></figcaption></div></figure></div></div></li><li class=\"css-v85wwp\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-1471hob\" href=\"/2026/06/05/science/n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1616074,
+      "context": "/05/multimedia/05SCI-SCREWWORM-EXPLAINER-01-zhqt/05SCI-SCREWWORM-EXPLAINER-01-zhqt-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Daniel Becerril/Reuters</p></figcaption></div></figure></div></div></li></ul></section><section aria-labelledby=\"editors-picks-section\" da"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1616156,
+      "context": "-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Daniel Becerril/Reuters</p></figcaption></div></figure></div></div></li></ul></section><section aria-labelledby=\"editors-picks-section\" data-testid=\"recirc-package\"><div class=\"css-16ss0j3\"><h3 id=\"editors-picks-section\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1617526,
+      "context": "6/05/21/t-magazine/27tmag-studio-supple-slide-VWJV/27tmag-studio-supple-slide-VWJV-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Marcus Quigley</p></figcaption></div></figure></div></div></li><li class=\"css-v85wwp\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1617599,
+      "context": "lide-VWJV-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Marcus Quigley</p></figcaption></div></figure></div></div></li><li class=\"css-v85wwp\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-1471hob\" href=\"/2026/06/02/arts/musi"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1618333,
+      "context": "tic01.nyt.com/images/2026/06/02/multimedia/02amplifier-nl-thmj/02amplifier-nl-thmj-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">John Sotomayor/The New York Times</p></figcaption></div></figure></div></div></li><li class=\"css-v85wwp\"><div class=\"css-1b90zgj\" data-tes"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1618425,
+      "context": ".jpg?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">John Sotomayor/The New York Times</p></figcaption></div></figure></div></div></li><li class=\"css-v85wwp\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-1471hob\" href=\"/2026/06/03/travel/li"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1619219,
+      "context": "tatic01.nyt.com/images/2026/05/28/multimedia/00trav-lisbon-mzbk/00trav-lisbon-mzbk-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"></figcaption></div></figure></div></div></li></ul></section></div><div class=\"css-1l5zhgp\"><section aria-labelledby=\"trending-in-the-times-section\" data-testid="
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1619252,
+      "context": "/multimedia/00trav-lisbon-mzbk/00trav-lisbon-mzbk-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale\" style=\"opacity: 1;\"></div></div><figcaption class=\"css-1jrkbnf\"></figcaption></div></figure></div></div></li></ul></section></div><div class=\"css-1l5zhgp\"><section aria-labelledby=\"trending-in-the-times-section\" data-testid=\"recirc-rightrail\"><div class=\"cs"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1620258,
+      "context": "c01.nyt.com/images/2026/05/29/multimedia/29bass-raman-alert-copy/29bass-raman-alert-copy-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">The New York Times</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"recirc-ite"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1620335,
+      "context": "-alert-copy-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">The New York Times</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-1471hob\" href=\"/2026/06/08/nyregion/"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1621004,
+      "context": "ps://static01.nyt.com/images/2026/06/08/multimedia/08met-bus-shooting/08met-bus-shooting-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Angelina Katsanis/Reuters</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"rec"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1621088,
+      "context": "ting-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Angelina Katsanis/Reuters</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-1471hob\" href=\"/2026/06/05/realestat"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1621733,
+      "context": "ing=\"lazy\" src=\"https://static01.nyt.com/images/2026/06/05/realestate/05WYG31/05WYG31-square640-v2.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Courtesy of Lionard Luxury Real Estate</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" dat"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1621830,
+      "context": "2.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Courtesy of Lionard Luxury Real Estate</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-1471hob\" href=\"/2026/06/07/movies/ea"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1622706,
+      "context": "026/06/07/multimedia/07cul-earthwindfire-review-2-ckwl/07cul-earthwindfire-review-2-ckwl-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">HBO</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1622768,
+      "context": "arthwindfire-review-2-ckwl-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">HBO</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-1471hob\" href=\"/2026/06/08/travel/wh"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1623570,
+      "context": "://static01.nyt.com/images/2026/06/03/multimedia/00trav-croatia-bthl/00trav-croatia-bthl-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Goran Afarek/Alamy</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"recirc-ite"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1623647,
+      "context": "roatia-bthl-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Goran Afarek/Alamy</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-1471hob\" href=\"/2026/06/05/well/ada-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1624550,
+      "context": "tatic01.nyt.com/images/2026/06/05/well/05WELL-DIABETES-SCUFFLE1/05WELL-DIABETES-SCUFFLE1-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">AP Images</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div c"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1624618,
+      "context": "LL-DIABETES-SCUFFLE1-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">AP Images</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-1471hob\" href=\"/2026/06/08/opinion/p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1625275,
+      "context": "ing=\"lazy\" src=\"https://static01.nyt.com/images/2026/06/09/opinion/08zakharov/08zakharov-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Igor Ivanko/Agence France-Presse — Getty Images</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b9"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1625381,
+      "context": "lity=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Igor Ivanko/Agence France-Presse — Getty Images</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-1471hob\" href=\"/2026/06/08/nyregion/"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1626168,
+      "context": "1.nyt.com/images/2026/06/08/multimedia/08met-penn-station1-wbkt/08met-penn-station1-wbkt-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Todd Heisler/The New York Times</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testi"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1626258,
+      "context": "quare640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Todd Heisler/The New York Times</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-1471hob\" href=\"/2026/06/06/magazine/"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1626977,
+      "context": "1.nyt.com/images/2026/06/14/magazine/14mag-ethicist-onlineonly/14mag-ethicist-onlineonly-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Illustration by Tomi Um</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"recir"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1627059,
+      "context": "neonly-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Illustration by Tomi Um</p></figcaption></div></figure></div></div></li><li class=\"css-clpw3u\"><div class=\"css-1b90zgj\" data-testid=\"recirc-item\"><div class=\"css-y6eupr\"><a class=\"css-1471hob\" href=\"/2026/06/07/books/rev"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1627872,
+      "context": "1.nyt.com/images/2026/06/07/multimedia/07tbr-eggers-review-lwkq/07tbr-eggers-review-lwkq-square640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Poppy Lynch for The New York Times</p></figcaption></div></figure></div></div></li></ul></section></div></section></div><div id=\"bottom-wr"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 1627965,
+      "context": "re640.jpg?quality=75&amp;auto=webp&amp;disable=upscale&amp;width=350\"></div></div><figcaption class=\"css-1jrkbnf\"><p class=\"css-wgya1w\">Poppy Lynch for The New York Times</p></figcaption></div></figure></div></div></li></ul></section></div></section></div><div id=\"bottom-wrapper\" class=\"css-1f8x2hx\"><div id=\"bottom-slug\" class=\"css-1ev7j75\"><p>Advertisement</p></di"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 16374,
+      "context": "p6fy 1ho5u4o t8x4fj a7htku ojhyzr zack8m n7z2yi 5w5dak 9pzq6k\">.css-1dv1kvn{border:0;-webkit-clip:rect(0 0 0 0);clip:rect(0 0 0 0);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;}.css-kgn7zc{border:0;-webkit-clip:rect(0 0 0 0);clip:rect(0 0 0 0);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;border-radius:3"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 16519,
+      "context": "gin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;}.css-kgn7zc{border:0;-webkit-clip:rect(0 0 0 0);clip:rect(0 0 0 0);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;border-radius:3px;cursor:pointer;font-family:nyt-franklin,helvetica,arial,sans-serif;-webkit-transition:ease 0.6s;transition:ease 0.6s;white-space:nowrap;vertic"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 20396,
+      "context": "order-color:#ccc;}.NYTApp .css-1sm67ns{display:none;}.css-vxcmzt{display:-webkit-inline-box;display:-webkit-inline-flex;display:-ms-inline-flexbox;display:inline-flex;}.css-79elbk{position:relative;}.css-1eeh360{height:auto;width:auto;border-radius:30px;}.css-1eeh360:focus{outline:none;box-shadow:0 0 4px 1px rgb(0 95 204);}@supports selector(:focus-visible){.css-1ee"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 22409,
+      "context": "h:350px){.css-19yhb3c{margin-right:6px;}}.css-19yhb3c:last-of-type{margin-right:0;}.css-1nurhyi{height:auto;width:auto;border-radius:100%;background-color:transparent;}.css-777zgl{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;-webkit-clip:rect(0 0 0 0);clip:rect(0 0 0 0);overflow:hidden;text-align:center;}.css-777zgl:focus-visible{background-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 26581,
+      "context": "on{padding-bottom:4px;}}.css-1b90zgj{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-flex-direction:row;-ms-flex-direction:row;flex-direction:row;position:relative;}@media (min-width:740px){.css-1b90zgj{-webkit-flex-direction:row;-ms-flex-direction:row;flex-direction:row;gap:6px;}}.css-s2htvn{margin-top:45px;margin-left:auto;margin-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 28005,
+      "context": "r:inherit;}.css-6bc26k a:hover{-webkit-text-decoration:none;text-decoration:none;}.css-6bc26k a::after{content:'›';font-weight:500;font-size:1.125rem;margin-left:4px;color:inherit;position:relative;bottom:-0.5px;}@media (min-width:740px){.css-6bc26k a:hover{-webkit-text-decoration:underline;text-decoration:underline;}.css-6bc26k a::after{content:none;}}.css-1gs2su1{"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 34235,
+      "context": "px solid var(--color-stroke-quaternary,#DFDFDF);border-top:1px solid var(--color-stroke-quaternary,#DFDFDF);margin:2rem auto;padding-bottom:30px;padding-top:12px;text-align:center;position:relative;margin-top:1rem;min-height:280px;}@media (min-width:740px){.css-17cqri7{margin:3rem auto;}}@media print{.css-17cqri7{display:none;}}@media (min-width:740px){.css-17cqri7{"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 34737,
+      "context": ":-webkit-flex;display:-ms-flexbox;display:flex;-webkit-box-pack:space-around;-webkit-justify-content:space-around;-ms-flex-pack:space-around;justify-content:space-around;left:10px;position:absolute;}@media print{.css-1ch6mhx{display:none;}}.css-1npft71{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-box-pack:space-around;-webkit-jus"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 35007,
+      "context": "ox;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-box-pack:space-around;-webkit-justify-content:space-around;-ms-flex-pack:space-around;justify-content:space-around;position:absolute;right:10px;top:8px;}@media (min-width:1024px){.css-1npft71{top:4px;}}@media print{.css-1npft71{display:none;}}.css-1n5umza{width:100%;margin:0 auto;height:auto;max-width:"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 39238,
+      "context": "ojku{-webkit-box-pack:start;-webkit-justify-content:flex-start;-ms-flex-pack:start;justify-content:flex-start;}}.css-1obgmli{color:#999;display:inline;margin-right:12px;width:100%;position:relative;}.css-1obgmli > a,.css-1obgmli > button{-webkit-text-decoration:none;text-decoration:none;}.css-1obgmli > a:focus,.css-1obgmli > button:focus{display:inline-block;outline"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 44086,
+      "context": "zq6k .e6idgb70{margin-left:0;margin-right:0;width:100%;max-width:100%;}}.css-9pzq6k .e1h9rw200{text-wrap:pretty;margin-bottom:20px;}@media (min-width:740px){.css-9pzq6k .e1h9rw200{position:relative;}}.css-9pzq6k .ezdmqqa0{margin-bottom:3px;}@media (min-width:600px){.css-9pzq6k .ezdmqqa0{margin-bottom:0;}}.css-9pzq6k .e1wiw3jv0{color:var(--color-content-secondary,#36"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 54011,
+      "context": "th\":\"/interactive/2022/science/is-pluto-a-planet.html\",\"isProvisionallyLoggedIn\":true,\"routeName\":\"vi-interactive\",\"adReserveHeights\":{\"smallVp\":280,\"largeVp\":280},\"adFormatRulesByPosition\":{},\"fastlyStatsigUsedAssignments\":{\"gates\":{\"storytelling_community_conversations_feature_gate\":false},\"configs\":{},\"layers\":{}},\"etchedEnabled\":false,\"serviceWorkerFile\":\"servic"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 95619,
+      "context": ".lf-progress:focus::-ms-fill-lower {\n  background: #ccc;\n}\n.lf-progress:focus::-ms-fill-upper {\n  background: #ccc;\n}\n.lf-player-container :focus {\n  outline: 0;\n}\n.lf-popover {\n  position: relative;\n}\n\n.lf-popover-content {\n  display: inline-block;\n  position: absolute;\n  opacity: 1;\n  visibility: visible;\n  transform: translate(0, -10px);\n  box-shadow: 0 2px 5px 0"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 95691,
+      "context": "focus::-ms-fill-upper {\n  background: #ccc;\n}\n.lf-player-container :focus {\n  outline: 0;\n}\n.lf-popover {\n  position: relative;\n}\n\n.lf-popover-content {\n  display: inline-block;\n  position: absolute;\n  opacity: 1;\n  visibility: visible;\n  transform: translate(0, -10px);\n  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.26);\n  transition: all 0.3s cubic-bezier(0.75, -0.02, 0"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 96187,
+      "context": "-container {\n  display: flex;\n  align-items: center;\n}\n.lf-player-btn {\n  cursor: pointer;\n  fill: #999;\n  width: 14px;\n}\n\n.lf-player-btn.active {\n  fill: #555;\n}\n\n.lf-popover {\n  position: relative;\n}\n\n.lf-popover-content {\n  display: inline-block;\n  position: absolute;\n  background-color: #ffffff;\n  opacity: 1;\n\n  transform: translate(0, -10px);\n  box-shadow: 0 2p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 96259,
+      "context": "  cursor: pointer;\n  fill: #999;\n  width: 14px;\n}\n\n.lf-player-btn.active {\n  fill: #555;\n}\n\n.lf-popover {\n  position: relative;\n}\n\n.lf-popover-content {\n  display: inline-block;\n  position: absolute;\n  background-color: #ffffff;\n  opacity: 1;\n\n  transform: translate(0, -10px);\n  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.26);\n  transition: all 0.3s cubic-bezier(0.75, -"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 96599,
+      "context": "ll 0.3s cubic-bezier(0.75, -0.02, 0.2, 0.97);\n  padding: 10px;\n}\n\n.lf-popover-content.hidden {\n  opacity: 0;\n  visibility: hidden;\n  transform: translate(0, 0px);\n}\n\n.lf-arrow {\n  position: absolute;\n  z-index: -1;\n  content: '';\n  bottom: -9px;\n  border-style: solid;\n  border-width: 10px 10px 0px 10px;\n}\n\n.lf-left-align,\n.lf-left-align .lfarrow {\n  left: 0;\n  right"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 118499,
+      "context": "em}.breadcrumb-button{font-family:nyt-franklin;font-size:14px;height:26px;width:26px;border-radius:50%;text-align:center;cursor:pointer;background-color:#eee;box-sizing:border-box;position:relative}.breadcrumb-button--active{background-color:#c6cfdf}.breadcrumb-button--correct.breadcrumb-button--complete{background-color:#267c30}.breadcrumb-button--partial-correct.b"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 119052,
+      "context": "e69;color:#fff}.breadcrumbs-button--no-index{width:12px;height:12px}.breadcrumbs-button--no-index.breadcrumb-button--active{background-color:#a6b4ce}.breadcrumb-button__inner-text{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}.breadcrumb-button--disabled{cursor:default}.breadcrumb-wrapper.narrow{display:flex;flex-direction:row;gap:4px;justify-con"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 119497,
+      "context": "eadcrumb-button{font-family:nyt-franklin,Arial,helvetica,sans-serif;font-size:14px;height:4px;width:100%;border-radius:unset;text-align:center;cursor:pointer;box-sizing:border-box;position:relative;background-size:200% 100%!important;background-position:100%}.breadcrumb-wrapper.narrow .breadcrumb-button:first-of-type{border-radius:3px 0 0 3px!important}.breadcrumb-w"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 119562,
+      "context": "if;font-size:14px;height:4px;width:100%;border-radius:unset;text-align:center;cursor:pointer;box-sizing:border-box;position:relative;background-size:200% 100%!important;background-position:100%}.breadcrumb-wrapper.narrow .breadcrumb-button:first-of-type{border-radius:3px 0 0 3px!important}.breadcrumb-wrapper.narrow .breadcrumb-button:last-of-type{border-radius:0 3px"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 121403,
+      "context": "n,Arial,helvetica,sans-serif;font-size:12px;color:#656565}.audio .track-progress .elapsed:after{content:\"/\";padding:0 3px}.audio-control-button{outline:none;width:35px;height:35px;position:relative;box-sizing:border-box;border:none;padding:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;margin:0 0 0 calc(50% - 17.5px)}.audio-button-spinner{z"
+    }
+  ],
+  "json_candidates": [],
+  "notes": [
+    "These are candidates for research review, not a guaranteed complete story schema."
+  ]
+}

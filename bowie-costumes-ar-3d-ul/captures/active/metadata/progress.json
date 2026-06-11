@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-09T02:19:23.983Z",
+  "phase": "done",
+  "elapsed_ms": 17175,
+  "elapsed": "0m 17s",
+  "discovered": 41,
+  "queued": 0,
+  "active": 0,
+  "processed": 41,
+  "downloaded": 32,
+  "failed": 8,
+  "skipped": 114,
+  "skipped_by_robots": 1,
+  "skipped_by_limits": 0,
+  "skipped_by_relevance": 113,
+  "bytes_downloaded": 19016356,
+  "bytes_downloaded_human": "18.1 MB",
+  "max_depth": 3,
+  "max_candidates": 2000,
+  "output_root": "/Users/lutao/Desktop/web2vr_4/bowie-costumes-ar-3d-ul_20260609T021906Z"
+}

@@ -1,0 +1,469 @@
+{
+  "id": "methane-satellite-launch-global-warming-webxr",
+  "title": "Tracking an Invisible Climate Menace From 360 Miles Above",
+  "sourceUrl": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+  "sourceTitle": "How MethaneSAT Will Track an Invisible Climate Menace From Space - The New York Times",
+  "assetRoot": "/methane-satellite-launch-global-warming/captures/active",
+  "colors": {
+    "methane": "#7be495",
+    "scan": "#f3d86b",
+    "downlink": "#58b8ff",
+    "warning": "#ff8b55",
+    "atmosphere": "#9af2ff",
+    "neutral": "#f7f1e5"
+  },
+  "assets": {
+    "satelliteModel": "models/methaneSAT_VRspec-7fb414f05a0c.glb",
+    "earthTexture": "textures/epic_1b_20240227022435_crop-f779f03ea6dc.png",
+    "heroImage": "textures/2024-02-20-methanesat-3d-index-videoSixteenByNine3000-abd63ec6e3b4.jpg",
+    "socialImage": "textures/2024-02-20-methanesat-3d-index-facebookJumbo-a6909fcbff1a.jpg"
+  },
+  "assetRoles": [
+    "MethaneSAT GLB: primary model for the first five threebird beats, then the orbiting satellite for body beats.",
+    "NASA EPIC Earth image: texture for the globe, preserving the source story's Earth-from-space framing.",
+    "NYT index stills: retained as captured assets and available for fallback/reference imagery.",
+    "Threebird annotation metadata: preserves the original scroll-driven intro narration and component labels.",
+    "Source metadata JSON: used to preserve the story title, URL and captured asset provenance."
+  ],
+  "modelNodes": [
+    "mSat_reduced_uni_body_reduced",
+    "mSat_reduced_uni_bus_reduced",
+    "mSat_reduced_uni_spectros_reduced",
+    "mSat_reduced_uni_wings_skin7",
+    "methaneSAT-ray"
+  ],
+  "sites": {
+    "texas": {
+      "id": "texas",
+      "name": "Texas oil and gas sites",
+      "lat": 31.7,
+      "lon": -102.1,
+      "role": "The story opens with E.D.F. research across Texas finding methane leaks faster than company disclosures."
+    },
+    "permian": {
+      "id": "permian",
+      "name": "Permian Basin",
+      "lat": 31.9,
+      "lon": -103.4,
+      "role": "Representative oil and gas basin used for the leak-finding beat."
+    },
+    "gulf": {
+      "id": "gulf",
+      "name": "Persian Gulf production",
+      "lat": 25.4,
+      "lon": 51.2,
+      "role": "Illustrative global oil and gas production region within MethaneSAT's intended coverage."
+    },
+    "northSea": {
+      "id": "northSea",
+      "name": "North Sea platforms",
+      "lat": 57.4,
+      "lon": 2.2,
+      "role": "Illustrative offshore oil and gas source region."
+    },
+    "nigeria": {
+      "id": "nigeria",
+      "name": "Niger Delta",
+      "lat": 5.2,
+      "lon": 6.5,
+      "role": "Illustrative oil and gas source region for global methane accountability."
+    },
+    "turkmenistan": {
+      "id": "turkmenistan",
+      "name": "Central Asia gas fields",
+      "lat": 39.1,
+      "lon": 58.5,
+      "role": "Illustrative gas field region used to show broad global scanning."
+    },
+    "alberta": {
+      "id": "alberta",
+      "name": "Western Canada production",
+      "lat": 55,
+      "lon": -114,
+      "role": "Illustrative North American production region for methane monitoring."
+    },
+    "landfill": {
+      "id": "landfill",
+      "name": "Landfills and agriculture",
+      "lat": 40,
+      "lon": -88,
+      "role": "Secondary methane sources mentioned in the article but outside the oil and gas focus of the mission."
+    }
+  },
+  "beats": [
+    {
+      "id": "beat-00-headline-slide",
+      "sourceKind": "threebird-annotation",
+      "sourceId": "headline-slide",
+      "section": "Threebird Intro",
+      "title": "Tracking an Invisible Climate Menace From 360 Miles Above",
+      "verbatimText": "Tracking an Invisible Climate Menace From 360 Miles Above\n\nBy Malika Khurana and Hiroko Tabuchi\nMarch 3, 2024",
+      "focusSites": [
+        "texas",
+        "gulf",
+        "northSea",
+        "nigeria",
+        "turkmenistan",
+        "alberta"
+      ],
+      "targetSite": "texas",
+      "visualMode": "model-overview",
+      "sceneMode": "model-title",
+      "modelFocus": "whole-satellite",
+      "componentLabels": [
+        {
+          "id": "gas-sensor-housing",
+          "text": "Gas sensor housing",
+          "nodeName": "mSat_reduced_uni_body_reduced",
+          "role": "Original threebird marker naming the sensor housing on the satellite body."
+        }
+      ],
+      "readerAction": "Start with the large MethaneSAT model; no locomotion required.",
+      "transition": "fade-in",
+      "orbitProgress": 0.02,
+      "dataFacts": [
+        "This beat is sourced from the threebird headline slide, which drives the original 3D intro.",
+        "The MethaneSAT GLB is the canonical satellite asset for the adaptation.",
+        "The model is staged large before the story moves into orbit and global context."
+      ]
+    },
+    {
+      "id": "beat-01-first-slide-eye-in-the-sky",
+      "sourceKind": "threebird-annotation",
+      "sourceId": "first-slide",
+      "section": "Threebird Intro",
+      "title": "A new eye in the sky",
+      "verbatimText": "There’s a new eye in the sky that’s designed to detect emissions of methane, an invisible yet potent gas that is dangerously heating the world.",
+      "focusSites": [
+        "texas",
+        "gulf",
+        "northSea",
+        "nigeria",
+        "turkmenistan",
+        "alberta"
+      ],
+      "targetSite": "texas",
+      "visualMode": "model-eye",
+      "sceneMode": "model-eye",
+      "modelFocus": "whole-satellite",
+      "componentLabels": [
+        {
+          "id": "gas-sensor-housing",
+          "text": "Gas sensor housing",
+          "nodeName": "mSat_reduced_uni_body_reduced",
+          "role": "Original marker showing that the 3D model is an instrument, not decorative spacecraft art."
+        }
+      ],
+      "readerAction": "Use the full model as the visual focus for the invisible-gas premise.",
+      "transition": "same-focus-intensify",
+      "orbitProgress": 0.08,
+      "dataFacts": [
+        "The first threebird text introduces methane as invisible, potent and dangerously warming the world.",
+        "This is main narrative copy, not caption or supporting text.",
+        "The large model preserves the original scroll-driven 3D reveal."
+      ]
+    },
+    {
+      "id": "beat-02-slide-2-infrared-sensor",
+      "sourceKind": "threebird-annotation",
+      "sourceId": "slide-2",
+      "section": "Threebird Intro",
+      "title": "High-resolution infrared sensing",
+      "verbatimText": "MethaneSAT will sweep the globe using a high-resolution infrared sensor to detect and track methane leaks from oil and gas sites worldwide.",
+      "focusSites": [
+        "texas"
+      ],
+      "targetSite": "texas",
+      "visualMode": "sensor-beam",
+      "sceneMode": "model-infrared",
+      "modelFocus": "infrared-sensor",
+      "componentLabels": [
+        {
+          "id": "infrared-sensor",
+          "text": "Infrared sensor",
+          "nodeName": "methaneSAT-ray",
+          "role": "Original marker tied to the sensor beam and the highlighted infrared-sensor narration."
+        }
+      ],
+      "readerAction": "Follow the scan beam from the model toward the Earth surface.",
+      "transition": "same-focus-intensify",
+      "orbitProgress": 0.16,
+      "dataFacts": [
+        "The original slide highlights the words high-resolution infrared sensor.",
+        "The GLB includes a named methaneSAT-ray mesh that can stand in for the scan path.",
+        "This beat connects model anatomy to the global leak-detection claim."
+      ]
+    },
+    {
+      "id": "beat-03-slide-3-spectrometer",
+      "sourceKind": "threebird-annotation",
+      "sourceId": "slide-3",
+      "section": "Threebird Intro",
+      "title": "The spectrometer reads reflected light",
+      "verbatimText": "Its spectrometer uses light reflected from the planet’s surface to calculate the amount of methane in the atmosphere.",
+      "focusSites": [
+        "texas"
+      ],
+      "targetSite": "texas",
+      "visualMode": "spectrometer",
+      "sceneMode": "model-spectrometer",
+      "modelFocus": "spectrometer",
+      "componentLabels": [
+        {
+          "id": "spectrometer",
+          "text": "Spectrometer",
+          "nodeName": "mSat_reduced_uni_spectros_reduced",
+          "role": "Original marker and highlighted term explaining how reflected light becomes methane measurement."
+        }
+      ],
+      "readerAction": "Hold the model close while the spectrometer label anchors the measurement explanation.",
+      "transition": "same-focus-intensify",
+      "orbitProgress": 0.24,
+      "dataFacts": [
+        "The original slide highlights the word spectrometer.",
+        "The GLB exposes a named spectrometer node for direct component labeling.",
+        "This beat preserves the causal link between reflected light and methane calculation."
+      ]
+    },
+    {
+      "id": "beat-04-slide-4-public-data",
+      "sourceKind": "threebird-annotation",
+      "sourceId": "slide-4",
+      "section": "Threebird Intro",
+      "title": "The data is beamed down and made public",
+      "verbatimText": "The data it gathers will be beamed down to Earth and made public, delivering a more complete picture of where methane emissions are coming from and who’s responsible.",
+      "focusSites": [
+        "texas",
+        "gulf",
+        "northSea",
+        "nigeria",
+        "turkmenistan",
+        "alberta"
+      ],
+      "targetSite": "northSea",
+      "visualMode": "downlink",
+      "sceneMode": "model-downlink",
+      "modelFocus": "data-downlink",
+      "componentLabels": [
+        {
+          "id": "infrared-sensor",
+          "text": "Infrared sensor",
+          "nodeName": "methaneSAT-ray",
+          "role": "Sensor output becomes the public emissions picture described by the slide."
+        },
+        {
+          "id": "spectrometer",
+          "text": "Spectrometer",
+          "nodeName": "mSat_reduced_uni_spectros_reduced",
+          "role": "The spectrometer reading is the measurement source for the downlinked data."
+        }
+      ],
+      "readerAction": "Watch the scan line become the public-data downlink.",
+      "transition": "same-focus-intensify",
+      "orbitProgress": 0.32,
+      "dataFacts": [
+        "The fourth threebird slide turns instrument sensing into public accountability.",
+        "This is the bridge from the 3D intro to the article body about leaks and responsibility.",
+        "The adaptation shows both the scan path and the blue data downlink."
+      ]
+    },
+    {
+      "id": "beat-05-texas-leaks-become-global-question",
+      "sourceKind": "article-body",
+      "sourceParagraphs": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "section": "Origin",
+      "title": "Texas leaks become a global question",
+      "verbatimText": "Six years ago, scientists at the nonprofit Environmental Defense Fund were wrapping up a major research project to measure methane leaks from oil and gas sites across Texas. Everywhere they looked — using planes, drones, ground measurements and even handheld devices — they found that gas was leaking at a far faster clip than the companies had disclosed.\n\nWhat if that was happening around the world?\n\nThe scientists knew there was only one way to understand the bigger picture: Build a satellite to track methane at a global scale, something the group had never done before. As far as they could tell, no nonprofit had — only governments or private ventures.\n\n“Everybody thought it was crazy,” said Steven Hamburg, the E.D.F.’s chief scientist, who led the project. “I thought it was crazy, to be honest.”\n\nOver the following months, E.D.F. assembled a team of about 70 scientists and engineers from academia, commercial aerospace and defense industries. And it raised about $88 million from philanthropic donors, a shoestring budget given the scope of the project.\n\nThe satellite was launched into space Monday on a Space X transporter rocket.",
+      "focusSites": [
+        "texas",
+        "permian"
+      ],
+      "targetSite": "texas",
+      "visualMode": "leak-discovery",
+      "sceneMode": "orbit-leak-discovery",
+      "modelFocus": "orbiting-satellite",
+      "componentLabels": [],
+      "readerAction": "Watch the local plume widen into the global orbit path.",
+      "transition": "ease-rotation",
+      "orbitProgress": 0.42,
+      "dataFacts": [
+        "E.D.F. began from field research across Texas oil and gas sites.",
+        "The project grew into a satellite effort after the team asked whether similar leaks were happening worldwide.",
+        "The article describes about 70 scientists and engineers and about $88 million raised."
+      ]
+    },
+    {
+      "id": "beat-06-why-methane-matters",
+      "sourceKind": "article-body",
+      "sourceParagraphs": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "section": "Climate Risk",
+      "title": "Why an invisible gas is a climate threat",
+      "verbatimText": "Methane, a colorless and odorless gas, is the main ingredient in natural gas, which is burned in power plants and factories around the world, as well as in homes (think: gas stoves). Gas is far cleaner to burn than coal, but it has a big problem: It’s notoriously leaky. It seeps from oil and gas drill sites. It escapes from pipelines that carry the gas where it needs to go. And some operators simply release it into the air instead of investing in the infrastructure to capture all of it.\n\nWhen methane escapes into the atmosphere, it acts as a heavy blanket in the sky, trapping the sun’s heat and warming the world. And in its first 20 years in the atmosphere, methane captures more than 80 times as much heat as does carbon dioxide, the main greenhouse gas. (Luckily, methane doesn’t stay in the atmosphere for as long as carbon dioxide.)\n\nScientists estimate that human-caused methane emissions are responsible for up to 30 percent of the global warming being experienced today.\n\nFiguring out where methane emissions are happening, how big they are and who’s responsible has been a challenge. A lot of drill sites are unmanned. Some companies don’t invest enough in leak-detection technology. Or they don’t welcome inspectors taking measurements.",
+      "focusSites": [
+        "texas",
+        "gulf",
+        "northSea",
+        "nigeria",
+        "turkmenistan",
+        "alberta",
+        "landfill"
+      ],
+      "targetSite": "gulf",
+      "visualMode": "heat-blanket",
+      "sceneMode": "orbit-heat-blanket",
+      "modelFocus": "orbiting-satellite",
+      "componentLabels": [],
+      "readerAction": "Use the plume markers as anchors while the atmosphere shell intensifies.",
+      "transition": "fade-dissolve",
+      "orbitProgress": 0.5,
+      "dataFacts": [
+        "The story explains methane as colorless, odorless and leak-prone.",
+        "It notes methane traps more than 80 times as much heat as carbon dioxide in its first 20 years.",
+        "The article says human-caused methane emissions are responsible for up to 30 percent of current warming."
+      ]
+    },
+    {
+      "id": "beat-07-how-the-spectrometer-sees",
+      "sourceKind": "article-body",
+      "sourceParagraphs": [
+        15,
+        16
+      ],
+      "section": "Instrument",
+      "title": "How reflected light becomes a methane reading",
+      "verbatimText": "The washing-machine-sized satellite carries precision instruments, including a spectrometer that uses light reflected from Earth’s surface to identify and calculate the amount of methane in that slice of the atmosphere.\n\nSeveral satellites already monitor methane, but either they scan wider areas at lower resolutions, or they pinpoint specific targets without broader context. MethaneSAT’s capabilities sit somewhere in the middle. (Some commercial ventures also detect methane, but their data is proprietary.)",
+      "focusSites": [
+        "texas"
+      ],
+      "targetSite": "texas",
+      "visualMode": "sensor-beam",
+      "sceneMode": "orbit-sensor-beam",
+      "modelFocus": "orbiting-satellite",
+      "componentLabels": [],
+      "readerAction": "Follow the scan line from the satellite to the Earth-facing target.",
+      "transition": "same-focus-intensify",
+      "orbitProgress": 0.58,
+      "dataFacts": [
+        "The washing-machine-sized satellite carries precision instruments.",
+        "The spectrometer uses light reflected from Earth's surface to calculate methane in a slice of atmosphere.",
+        "The article contrasts MethaneSAT's middle-ground approach with satellites that are wider and lower resolution or narrower and target-specific."
+      ]
+    },
+    {
+      "id": "beat-08-bifocals-wide-and-specific",
+      "sourceKind": "article-body",
+      "sourceParagraphs": [
+        17,
+        18,
+        20
+      ],
+      "section": "Coverage",
+      "title": "Bifocals for smaller leaks and superemitters",
+      "verbatimText": "MethaneSAT can detect changes in gas concentrations as small as three parts per billion in the atmosphere, according to E.D.F. scientists, allowing it to pick up on smaller emissions sources than other satellites. But it also has wide sweep — with a field of view of about 125 miles by 125 miles — allowing it to detect larger emitters, sometimes called “superemitters,” where other satellites might not be looking.\n\n“It allows us to basically put on a pair of bifocals so we can see things both in the small scale, and the wider scale,” Dr. Hamburg said. The new satellite is also designed to track releases over time, to see whether they’re increasing or decreasing, and by how much.\n\nAll told, MethaneSAT aims to “see” about 80 to 90 percent of global oil and gas production as it does its daily 15 rotations around the Earth, E.D.F. scientists said. That should cover a significant chunk of human-caused methane emissions. (Other big sources of methane release are landfills and cow burps .)",
+      "focusSites": [
+        "texas",
+        "gulf",
+        "northSea",
+        "nigeria",
+        "turkmenistan",
+        "alberta"
+      ],
+      "targetSite": "turkmenistan",
+      "visualMode": "wide-scan",
+      "sceneMode": "orbit-wide-scan",
+      "modelFocus": "orbiting-satellite",
+      "componentLabels": [],
+      "readerAction": "Compare the wide field-of-view footprint with the individual plume markers.",
+      "transition": "ease-rotation",
+      "orbitProgress": 0.66,
+      "dataFacts": [
+        "MethaneSAT can detect changes as small as three parts per billion, according to E.D.F. scientists.",
+        "The field of view is about 125 miles by 125 miles.",
+        "The mission aims to see about 80 to 90 percent of global oil and gas production during daily 15 rotations."
+      ]
+    },
+    {
+      "id": "beat-09-public-data-and-accountability",
+      "sourceKind": "article-body",
+      "sourceParagraphs": [
+        19,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "section": "Accountability",
+      "title": "Public data turns detection into pressure",
+      "verbatimText": "Scientists back on Earth will analyze that data using cloud-computing and A.I. technology developed by Google, a mission partner, and make the data publicly available through Google’s Earth Engine platform.\n\nE.D.F. will make MethaneSAT’s data freely available early next year, allowing oil and gas companies or environmental regulators to find and fix leaks faster, E.D.F. scientists said. They also hope to enable a wider group of elected officials, investors, gas buyers and the public to more readily understand who is responsible for leaks in order to hold them accountable.\n\n“It's a big step in a useful direction,” said Drew Shindell, an earth-science professor at Duke University who wasn’t involved with MethaneSAT. He said he expected the project to “be the gold standard for the use of remote-sensing data to trigger agency and industry action on leaks.”\n\nThe big question, he said, is whether oil and gas producers will be compelled to act. \"There's no guarantee that this information leads to a change in behavior,\" he said.\n\nThe satellite launch coincides with efforts around the world to better regulate methane. New European Union rules, for example, impose methane-emissions limits on oil and gas imports, exerting pressure on major producers abroad. Regulations adopted by the Biden administration last year will for the first time require oil and gas producers in the United States to detect and fix methane leaks. At last year’s global climate talks, a coalition of 50 oil and gas companies pledged to reduce their methane emissions between 80 to 90 percent by the end of the decade.\n\nThe good news is that leaks of methane from oil and gas infrastructure should be relatively inexpensive to fix. And in theory, capturing that methane instead of letting it escape could pay for itself by allowing companies to sell more gas. Some companies have already started using other satellite data to better track their methane releases.",
+      "focusSites": [
+        "texas",
+        "gulf",
+        "northSea",
+        "nigeria",
+        "turkmenistan",
+        "alberta"
+      ],
+      "targetSite": "northSea",
+      "visualMode": "downlink",
+      "sceneMode": "orbit-downlink",
+      "modelFocus": "orbiting-satellite",
+      "componentLabels": [],
+      "readerAction": "Open Data to see how the beat connects sensor readings to public accountability.",
+      "transition": "fade-dissolve",
+      "orbitProgress": 0.78,
+      "dataFacts": [
+        "The article says Google cloud-computing and A.I. technology will support analysis.",
+        "Data is intended for Google Earth Engine and public access.",
+        "The accountability question is whether producers and regulators act on the leak information."
+      ]
+    },
+    {
+      "id": "beat-10-north-star-emissions-down",
+      "sourceKind": "article-body",
+      "sourceParagraphs": [
+        27,
+        28,
+        29
+      ],
+      "section": "Outcome",
+      "title": "The measure of success is emissions going down",
+      "verbatimText": "More challenging is tackling emissions from landfills or from agriculture, specifically livestock, though some scientists are trying to do that by tweaking cows’ diets . Methane also seeps from natural sources, like flooded wetlands, but the majority of methane emissions today come from human activity .\n\nA concerted effort to rein in methane from fossil fuels, agriculture and landfills could reduce methane emissions by up to 57 percent by 2030, helping to slow the rate of warming by as much as 30 percent, scientists have estimated. One of MethaneSAT’s main goals is to help bring about that change.\n\n“Our only measure of success is: Do the emissions go down? That’s our North Star,” Dr. Hamburg said.",
+      "focusSites": [
+        "texas",
+        "gulf",
+        "northSea",
+        "nigeria",
+        "turkmenistan",
+        "alberta",
+        "landfill"
+      ],
+      "targetSite": "landfill",
+      "visualMode": "reduction",
+      "sceneMode": "orbit-reduction",
+      "modelFocus": "orbiting-satellite",
+      "componentLabels": [],
+      "readerAction": "End on the reduced-plume view, with the same source regions still visible.",
+      "transition": "same-focus-intensify",
+      "orbitProgress": 0.88,
+      "dataFacts": [
+        "The article distinguishes oil and gas leaks from harder methane sources such as agriculture and landfills.",
+        "It reports estimates that a concerted methane effort could reduce methane emissions by up to 57 percent by 2030.",
+        "Dr. Hamburg frames success as whether emissions go down."
+      ]
+    }
+  ],
+  "generatedAt": "2026-06-11T02:16:51.759Z"
+}

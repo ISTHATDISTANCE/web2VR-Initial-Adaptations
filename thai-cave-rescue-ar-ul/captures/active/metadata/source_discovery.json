@@ -1,0 +1,506 @@
+{
+  "input_file": "/Users/lutao/Desktop/web2vr_4/nyt_asset_discovery_thai-cave-rescue-ar-ul.json",
+  "output_root": "/Users/lutao/Desktop/web2vr_4/thai-cave-rescue-ar-ul_20260609T021209Z",
+  "story_url": "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html",
+  "filter_profile": "adaptation",
+  "story_prefixes": [],
+  "timestamp": "2026-06-09T02:12:16.127Z",
+  "collector_tool": "nyt-console-collector",
+  "collector_version": "1.0.0",
+  "candidates": [
+    {
+      "url": "https://static01.nyt.com/images/2018/07/20/world/thailand-cave-augmented-reality-ar/thailand-cave-augmented-reality-ar-facebookJumbo.jpg?year=2018&h=550&w=1050&s=0402cd9c2956421a3adae96c873aa93a87b97fbf964aeacd3696f797119138bc&k=ZQJBKqZ0VN",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.175Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/07/20/world/thailand-cave-augmented-reality-ar/thailand-cave-augmented-reality-ar-superJumbo.jpg",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.175Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/07/20/world/thailand-cave-augmented-reality-ar/thailand-cave-augmented-reality-ar-videoSixteenByNineJumbo1600.jpg",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.175Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/07/20/world/thailand-cave-augmented-reality-ar/thailand-cave-augmented-reality-ar-videoSixteenByNineJumbo1600.jpg?year=2018&h=900&w=1600&s=96c67830fcf3b4bce305c5d8657eda524ef1aba4bdd48e6d2c8f0ee51123e6ec&k=ZQJBKqZ0VN&tw=1",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.175Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/8187bec72148607c4fa3bbbe64070185fbebdd8a/ar-cover.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/8187bec72148607c4fa3bbbe64070185fbebdd8a/desktop-cover.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "css"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/8187bec72148607c4fa3bbbe64070185fbebdd8a/map111.png",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/8187bec72148607c4fa3bbbe64070185fbebdd8a/map19.png",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/8187bec72148607c4fa3bbbe64070185fbebdd8a/map281.png",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/8187bec72148607c4fa3bbbe64070185fbebdd8a/map311.png",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/8187bec72148607c4fa3bbbe64070185fbebdd8a/mobile-cover.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.179Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/8187bec72148607c4fa3bbbe64070185fbebdd8a/mountain-300.png",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.175Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/8187bec72148607c4fa3bbbe64070185fbebdd8a/mountain-460.png",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/8187bec72148607c4fa3bbbe64070185fbebdd8a/mountain-540.png",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.175Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/assets/fb/models/cutaways_simple_v10.glb",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/assets/fb/models/diver_4.glb",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/assets/img/map111.png",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/assets/img/map201.png",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/assets/img/map281.png",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/assets/img/map311.png",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/07/13/thai-cave-ar/assets/ui/dn_arrow.png",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "css"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://www.nytimes.com/adx/bin/adxrun.html?jsonp=processAdx&page=www.nytimes.com%2Finteractive%2Fyr%2Fmo%2Fday%2Fworld%2Fasia%2Fthai-cave-rescue-ar-ul.html&positions=Inv1%2CInv2%2CInv3%2Cab1%2Cab2%2Cab3%2Cprop1%2Cprop2%2CAnchor%2CBar1%2CADX_CLIENTSIDE&autoconfirm=0&v=3&cpp=0&attributes=nyt5&keywords=Thailand%2CRescues%2CAugmented+Reality+(Computers)%2CCaves+and+Caverns&secureClientside=1",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.174Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/07/21/world/asia/cutaways_simple_v10.glb",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.176Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/07/21/world/asia/diver_4.glb",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.176Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.175Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html?nytapp=true&forceFallbackMode=true&mode=webgl",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:12:09.175Z"
+    }
+  ],
+  "notes": [
+    "Collected from the browser page context without reading cookies, localStorage, sessionStorage, credentials, or private browser state.",
+    "Run NYTAssetCollector.export() again after scrolling if the story lazy-loads more assets."
+  ]
+}

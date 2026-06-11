@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Migration WebXR Adaptation</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23f2d06b'/%3E%3Cpath d='M3 9c3-4 7-4 10-1' fill='none' stroke='%2315110c' stroke-width='2'/%3E%3C/svg%3E" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/node_modules/three/build/three.module.js",
+          "three/examples/jsm/": "/node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" crossorigin src="/global-migration/dist-webxr-adaptation/assets/index-CCu0dkoq.js"></script>
+    <link rel="stylesheet" crossorigin href="/global-migration/dist-webxr-adaptation/assets/index-NjoIP8Lu.css">
+  </head>
+  <body>
+    <main id="app">
+      <div id="scene" aria-label="WebXR globe visualization"></div>
+      <section id="hud" aria-live="polite">
+        <div class="story-meta">
+          <span id="sectionLabel"></span>
+          <span id="beatCounter"></span>
+        </div>
+        <h1 id="beatTitle"></h1>
+        <div id="beatText"></div>
+        <div id="pageCounter"></div>
+        <div class="controls" aria-label="Story controls">
+          <button id="backButton" type="button">Back</button>
+          <button id="replayButton" type="button">Replay beat</button>
+          <button id="pauseButton" type="button">Pause motion</button>
+          <button id="dataButton" type="button">Explore current data</button>
+          <button id="nextButton" type="button">Next</button>
+        </div>
+      </section>
+      <aside id="dataDrawer" aria-label="Current beat data"></aside>
+      <div id="loading">Loading migration story...</div>
+    </main>
+
+  </body>
+</html>

@@ -1,0 +1,1 @@
+export const env={"PUBLIC_BIRDKIT_PROJECT_SLUG":"2024-03-08-fb-migration","PUBLIC_CLIENT_GOOGLE_API_KEY":"","PUBLIC_PROJECT_TEMPLATE":"@newsdev/template-freebird","PUBLIC_BIRDKIT_CSS_SCOPED_CLASS":"g-2024-03-08-fb-migration"}

@@ -1,0 +1,1841 @@
+[
+  {
+    "url": "https://5290727.fls.doubleclick.net/activityi;src=5290727;type=allpa0;cat=nyti-0;rcb=19;ord=1;num=7280851920956;npa=0;auiddc=1303834539.1773410816;u17=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html;u5=;u18=sub;uaa=arm;uab=64;uafvl=Chromium%3B148.0.7778.216%7CGoogle%2520Chrome%3B148.0.7778.216%7CNot%252FA)Brand%3B99.0.0.0;uamb=0;uam=;uap=macOS;uapv=26.5.1;uaw=0;pscdl=noapi;frm=0;gpp=DBABLA~BVQqAAAAAABo.QA;gpp_sid=7;_tu=KJA;gtm=45fe6621v9181657669z872703797za20gzb72703797zd72703797xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tag_exp=0~115938466~115938469~118131810~118228215~119027224~119064971;epver=2;dc_random=1780584870_wvAQ_dskVG3a7rqoU3SKPTz59M-VFZfSTA;_dc_test=1;~oref=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html?",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 889,
+    "encodedBodySize": 589,
+    "decodedBodySize": 1064,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html&caller_id=nyt-vi&jkcb=1780584869744&referrer=&sourceApp=nyt-vi",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://a1.nyt.com/analytics/comscore-streaming.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 18717,
+    "decodedBodySize": 105675,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/comscore/i"
+  },
+  {
+    "url": "https://a1.nyt.com/analytics/show-ads.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 65,
+    "decodedBodySize": 45,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[/?&_.-])(gpt|pubads|adslot|apstag|aps_csm|show-ads|grumi|partnerpixels|tqsmartpixel|gtm|rum|err_rep|uwt)([/?&_.=-]|$)/i"
+  },
+  {
+    "url": "https://ad.doubleclick.net/activity;src=5290727;type=allpa0;cat=nyti-0;rcb=19;ord=1;num=7280851920956;npa=0;auiddc=1303834539.1773410816;u17=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html;u5=;u18=sub;uaa=arm;uab=64;uafvl=Chromium%3B148.0.7778.216%7CGoogle%2520Chrome%3B148.0.7778.216%7CNot%252FA)Brand%3B99.0.0.0;uamb=0;uam=;uap=macOS;uapv=26.5.1;uaw=0;pscdl=noapi;frm=0;gpp=DBABLA~BVQqAAAAAABo.QA;gpp_sid=7;_tu=KJA;gtm=45fe6621v9181657669z872703797za20gzb72703797zd72703797xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tag_exp=0~115938466~115938469~118131810~118228215~119027224~119064971;epver=2;dc_random=1780584870_wvAQ_dskVG3a7rqoU3SKPTz59M-VFZfSTA;~oref=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html?",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 342,
+    "encodedBodySize": 42,
+    "decodedBodySize": 42,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=163427&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/pubmatic/i"
+  },
+  {
+    "url": "https://c.amazon-adsystem.com/aax2/apstag.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/amazon-adsystem/i"
+  },
+  {
+    "url": "https://c.amazon-adsystem.com/bao-csm/aps-comm/aps_csm.js",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/amazon-adsystem/i"
+  },
+  {
+    "url": "https://cdn.brandmetrics.com/scripts/bundle/65568.js?sid=4486dfe2-780e-4dfa-a60a-2a948887658f&toploc=www.nytimes.com",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/brandmetrics/i"
+  },
+  {
+    "url": "https://cdn.brandmetrics.com/tag/85a1ebf79602421aa1c2c2f24d32cb6c/nyt.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/brandmetrics/i"
+  },
+  {
+    "url": "https://collector.brandmetrics.com/c.js?siteid=4486dfe2-780e-4dfa-a60a-2a948887658f&toploc=www.nytimes.com&ms=-%3Bdecb7d4e8a55445a8ad0da8d7970cb34%3B138557005939%3A7268221600%2C34%3Bdecb7d4e8a55445a8ad0da8d7970cb34%2C34%7C&rnd=6409947",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/brandmetrics/i"
+  },
+  {
+    "url": "https://dd.nytimes.com/tags.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://eus.rubiconproject.com/usync.html?gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088370&size_id=2&alt_size_ids=55%2C57&p_pos=atf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=77RB3V9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cVRYNkYlMkZ6YjFhVll1QmRLMmY4MzNnJTNEJTNE%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgRRcgeUI6laTHRM9WBgYAfZxqZIPejO5b322mNx32jnazeXmgoZV6qRxdUv2DTPgmzYH3Va8ufEsWqr1BniKIRSPQphzGJRrwu9_98TwsXvQ8s3Dk03dVaqQ_DomNnAOyVuqvq7Sn5ocgpy_Cz70e0vQ54snCUOabvGL8z3KRS8u2fBFUAUz4yFRIGUD_WmULEiiwVdV5ACV-xNW-ysQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html&tg_i.section=opinion&tg_i.documentLang=en&tg_i.invCode=nyt_opinion_top&tg_i.adUnitCode=Top_supply&tg_i.divId=top&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fopinion&tg_i.tref=0&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fopinion%2Ftop&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=4a4f1f77-db14-4c31-9e23-d11a3c53fecf&l_pb_bid_id=829149ee55aefb8&p_screen_res=1512x982&rp_secure=1&x_imp.ext.tid=615e05de-d0af-45ac-933d-fdc61ff3d9d7&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fopinion%2Ftop&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.7585598648846389",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=77RB3V9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cVRYNkYlMkZ6YjFhVll1QmRLMmY4MzNnJTNEJTNE%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgRRcgeUI6laTHRM9WBgYAfZxqZIPejO5b322mNx32jnazeXmgoZV6qRxdUv2DTPgmzYH3Va8ufEsWqr1BniKIRSPQphzGJRrwu9_98TwsXvQ8s3Dk03dVaqQ_DomNnAOyVuqvq7Sn5ocgpy_Cz70e0vQ54snCUOabvGL8z3KRS8u2fBFUAUz4yFRIGUD_WmULEiiwVdV5ACV-xNW-ysQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html&tg_i.section=opinion&tg_i.documentLang=en&tg_i.invCode=nyt_opinion_mid1&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid1&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fopinion&tg_i.tref=0&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fopinion%2Fmid1&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=4a4f1f77-db14-4c31-9e23-d11a3c53fecf&l_pb_bid_id=9945ec3a54ec6c8&p_screen_res=1512x982&rp_secure=1&x_imp.ext.tid=01f74693-aab2-4467-a801-c3dbb1131d82&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fopinion%2Fmid1&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.9191770820829075",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=77RB3V9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cVRYNkYlMkZ6YjFhVll1QmRLMmY4MzNnJTNEJTNE%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgRRcgeUI6laTHRM9WBgYAfZxqZIPejO5b322mNx32jnazeXmgoZV6qRxdUv2DTPgmzYH3Va8ufEsWqr1BniKIRSPQphzGJRrwu9_98TwsXvQ8s3Dk03dVaqQ_DomNnAOyVuqvq7Sn5ocgpy_Cz70e0vQ54snCUOabvGL8z3KRS8u2fBFUAUz4yFRIGUD_WmULEiiwVdV5ACV-xNW-ysQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html&tg_i.section=opinion&tg_i.documentLang=en&tg_i.invCode=nyt_opinion_mid2&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid2&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fopinion&tg_i.tref=0&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fopinion%2Fmid2&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=4a4f1f77-db14-4c31-9e23-d11a3c53fecf&l_pb_bid_id=1063e1400f4e915&p_screen_res=1512x982&rp_secure=1&x_imp.ext.tid=669a2d60-a931-4a39-ac12-faf23a9cc664&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fopinion%2Fmid2&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.6425819973765828",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088374&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=77RB3V9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cVRYNkYlMkZ6YjFhVll1QmRLMmY4MzNnJTNEJTNE%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgRRcgeUI6laTHRM9WBgYAfZxqZIPejO5b322mNx32jnazeXmgoZV6qRxdUv2DTPgmzYH3Va8ufEsWqr1BniKIRSPQphzGJRrwu9_98TwsXvQ8s3Dk03dVaqQ_DomNnAOyVuqvq7Sn5ocgpy_Cz70e0vQ54snCUOabvGL8z3KRS8u2fBFUAUz4yFRIGUD_WmULEiiwVdV5ACV-xNW-ysQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html&tg_i.section=opinion&tg_i.documentLang=en&tg_i.invCode=nyt_opinion_bottom&tg_i.adUnitCode=Bottom_supply&tg_i.divId=bottom&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fopinion&tg_i.tref=0&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fopinion%2Fbottom&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=4a4f1f77-db14-4c31-9e23-d11a3c53fecf&l_pb_bid_id=112cf1e6d31e65e&p_screen_res=1512x982&rp_secure=1&x_imp.ext.tid=39887f00-41a4-4255-8e22-810a737f4d61&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fopinion%2Fbottom&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.234845341681861",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://g1.nyt.com/fonts/css/web-fonts.c851560786173ad206e1f76c1901be7e096e8f8b.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 0,
+    "encodedBodySize": 6360,
+    "decodedBodySize": 55303,
+    "asset_type": "style",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://int.nyt.com/data/videotape/finished/2025/04/1744641106/adjusted-color-whiteglobe2-640w.mp4",
+    "source_type": "network_request",
+    "initiatorType": "video",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "video",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://js-sec.indexww.com/um/ixmatch.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://pay.google.com/gp/p/js/pay.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/\\/pay|pay-/i"
+  },
+  {
+    "url": "https://platform.iteratehq.com/loader.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/survey-prod|iteratehq/i"
+  },
+  {
+    "url": "https://platform.iteratehq.com/match-prod-bc547e1a55b71c8b82fa.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/survey-prod|iteratehq/i"
+  },
+  {
+    "url": "https://rumcdn.geoedge.be/b3960cc6-bfd2-4adc-910c-6e917e8a6a0e/grumi-ip.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/geoedge/i"
+  },
+  {
+    "url": "https://samizdat-graphql.nytimes.com/graphql/v2?operationName=RecirculationQuery&variables=%7B%22assetUri%22%3A%22nyt%3A%2F%2Finteractive%2F25644917-0082-5d38-b17a-78436634cbb8%22%2C%22deviceType%22%3A%22MOBILE%22%2C%22ids%22%3A%5B%22nyt%3A%2F%2Flegacycollection%2Fdadd4177-c938-5311-b6c7-5a0fa318ab49%22%2C%22nyt%3A%2F%2Flegacycollection%2F73270afc-df41-5c95-97ca-355a06f306c3%22%2C%22nyt%3A%2F%2Flegacycollection%2F47981b2e-2cb0-5274-935a-b516d14c5520%22%5D%2C%22originalReferrer%22%3Anull%2C%22referrer%22%3A%22https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html%22%2C%22reorderSurface%22%3A%22eos-reordering%22%2C%22sectionName%22%3A%22opinion%22%2C%22url%22%3A%22https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2025%2F04%2F17%2Fopinion%2Fglobal-migration-facebook-data.html%22%2C%22compId%22%3A%22end-of-story%22%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%2253f0ada8a3077c42ad7f2c72eb1a42368d5964d178eb2ed75a9e10ef7ddc9dae%22%7D%7D",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 52386,
+    "encodedBodySize": 52086,
+    "decodedBodySize": 287305,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/recirculation/i"
+  },
+  {
+    "url": "https://sb.scorecardresearch.com/cs/3005403/beacon.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/scorecardresearch/i"
+  },
+  {
+    "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202605290101/pubads_impl.js?cb=31098925",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 193018,
+    "decodedBodySize": 614883,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 35388,
+    "decodedBodySize": 112920,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://static.chartbeat.com/js/chartbeat_video.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/chartbeat/i"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-facebookJumbo-v2.jpg?year=2025&h=550&w=1050&s=a1480aedf33b7d8463f2636b034b0e8877977005d0236dbc45200dfbbfc18570&k=ZQJBKqZ0VN",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-googleFourByThree-v2.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-mediumSquareAt3X-v2.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-videoSixteenByNine3000-v2.jpg?year=2025&h=1687&w=3000&s=2785b6a2d2f39b5fcaaab37f556581086f934d60b844af25c60d0f3838749a8e&k=ZQJBKqZ0VN&tw=1",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-videoSixteenByNineJumbo1600-v2.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/vi-assets/static-assets/fides-gpp-5a027aa4b3607787ee6c96c4967fc45a.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 64768,
+    "decodedBodySize": 274639,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/fides|iab-gpp|purr/i"
+  },
+  {
+    "url": "https://static01.nyt.com/vi-assets/static-assets/iab-gpp-stub-02a14dbfddf7bec445adfaeef0a17830.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 1366,
+    "decodedBodySize": 3834,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/fides|iab-gpp|purr/i"
+  },
+  {
+    "url": "https://static01.nyt.com/video-static/vhs3/vhs-plugin-nyt-analytics-285e2420f5279747d547.min.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 5823,
+    "decodedBodySize": 27162,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/video-static\\/vhs|vhs\\.min|video-player/i"
+  },
+  {
+    "url": "https://static01.nyt.com/video-static/vhs3/vhs.min.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 144665,
+    "decodedBodySize": 653282,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/video-static\\/vhs|vhs\\.min|video-player/i"
+  },
+  {
+    "url": "https://static01.nyt.com/video/static-timesvideo/img/video-default-16by9-310x174.png",
+    "source_type": "network_request",
+    "initiatorType": "video",
+    "transferSize": 0,
+    "encodedBodySize": 4150,
+    "decodedBodySize": 4150,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/video-default/i"
+  },
+  {
+    "url": "https://static01.nytimes.com/__data.json",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "data",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/_big_assets/all.csv",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "data",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/env.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/freebird/Svelte/preprocess.js",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/_page.CfgRNeA1.css",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/4.CfgRNeA1.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 300,
+    "encodedBodySize": 1570,
+    "decodedBodySize": 6349,
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.B-iKcjpj.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 300,
+    "encodedBodySize": 680,
+    "decodedBodySize": 1916,
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.B41GPeSD.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 300,
+    "encodedBodySize": 523,
+    "decodedBodySize": 1337,
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.Bbw5YXSV.css",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.BKKPBSbi.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 300,
+    "encodedBodySize": 98,
+    "decodedBodySize": 83,
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.BtpjBdES.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 300,
+    "encodedBodySize": 147409,
+    "decodedBodySize": 226847,
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.COj1MjGo.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 300,
+    "encodedBodySize": 313,
+    "decodedBodySize": 759,
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.CQ6jc93R.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 300,
+    "encodedBodySize": 247,
+    "decodedBodySize": 387,
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.DCVpu505.css",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.DoCYvcLb.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 300,
+    "encodedBodySize": 4743,
+    "decodedBodySize": 27428,
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.DwMvrgkR.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 300,
+    "encodedBodySize": 853,
+    "decodedBodySize": 3199,
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.iAItVDZ8.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 300,
+    "encodedBodySize": 1732,
+    "decodedBodySize": 6994,
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/world.K37dL5T-.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 300,
+    "encodedBodySize": 114,
+    "decodedBodySize": 104,
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/$%7BO%7D/_assets/_app/version.json",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "data",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/app.html",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/ChevronDown.J4Ua_rbL.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 734,
+    "decodedBodySize": 1312,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/dsv.XhNTmijJ.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 1154,
+    "decodedBodySize": 2450,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.2tJVeTtm.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.B2z52PhD.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.B68IfM9s.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.BND_9ZDn.js",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 300,
+    "encodedBodySize": 66193,
+    "decodedBodySize": 225475,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.BpoyUPpC.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.BWdTrwI7.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 4245,
+    "decodedBodySize": 10174,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.Cc5ffzxY.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 2229,
+    "decodedBodySize": 5815,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.CgCAH3Ar.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 2384,
+    "decodedBodySize": 5552,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.CkoGrDkc.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.Dc1LhpKy.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 185,
+    "decodedBodySize": 214,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.DMgr-XJd.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 4846,
+    "decodedBodySize": 11868,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.URqns744.js",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 300,
+    "encodedBodySize": 2333,
+    "decodedBodySize": 4695,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/preload-helper.BQ24v_F8.js",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 300,
+    "encodedBodySize": 563,
+    "decodedBodySize": 908,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/preprocess.45OTQqXJ.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 1080,
+    "decodedBodySize": 2683,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/scheduler.CWxVNxnO.js",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 300,
+    "encodedBodySize": 4183,
+    "decodedBodySize": 10547,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/singletons.D2q5qJjW.js",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 300,
+    "encodedBodySize": 1747,
+    "decodedBodySize": 3386,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/stores.z2AnB-DS.js",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 300,
+    "encodedBodySize": 172,
+    "decodedBodySize": 238,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/transform.CdOiP0Oe.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 14421,
+    "decodedBodySize": 41560,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/world.L3ycZvZ6.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 46131,
+    "decodedBodySize": 159454,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/entry/.html__data.json",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "data",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/entry/app.DdxjCDGz.js",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 300,
+    "encodedBodySize": 2291,
+    "decodedBodySize": 6380,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/entry/start.CBCJ6vFp.js",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 300,
+    "encodedBodySize": 11185,
+    "decodedBodySize": 28039,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/0.B7ntNkJe.js",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 300,
+    "encodedBodySize": 391,
+    "decodedBodySize": 595,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/1.B2shDvFA.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 496,
+    "decodedBodySize": 784,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/2.Cfrcog9l.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/3.Cfrcog9l.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/4.qc2f0zMV.js",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 300,
+    "encodedBodySize": 6572,
+    "decodedBodySize": 25426,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/5.Cfrcog9l.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/6.Cfrcog9l.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/7.Cfrcog9l.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/demos.csv",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 300,
+    "encodedBodySize": 6309,
+    "decodedBodySize": 20605,
+    "asset_type": "data",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/hand.svg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 792,
+    "decodedBodySize": 1983,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/data/country-data-2.json",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "data",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/data/country-data.json",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 300,
+    "encodedBodySize": 4091,
+    "decodedBodySize": 9668,
+    "asset_type": "data",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/data/data-years.bin",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 300,
+    "encodedBodySize": 385548,
+    "decodedBodySize": 651065,
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/fonts/NYTFranklinBold.json",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 300,
+    "encodedBodySize": 4802,
+    "decodedBodySize": 37652,
+    "asset_type": "data",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/fonts/NYTFranklinBold.png",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 300,
+    "encodedBodySize": 94998,
+    "decodedBodySize": 94998,
+    "asset_type": "texture",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/fonts/NYTFranklinSemibold.json",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 300,
+    "encodedBodySize": 4777,
+    "decodedBodySize": 37718,
+    "asset_type": "data",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/fonts/NYTFranklinSemibold.png",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 300,
+    "encodedBodySize": 93529,
+    "decodedBodySize": 93529,
+    "asset_type": "texture",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/gltf/earth.glb",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 300,
+    "encodedBodySize": 10080022,
+    "decodedBodySize": 10583652,
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/images/matcap-cream.jpg",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 12147,
+    "decodedBodySize": 12147,
+    "asset_type": "texture",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/images/matcap-reflection.jpg",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 7708,
+    "decodedBodySize": 7708,
+    "asset_type": "texture",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/images/matcap-toplight.jpg",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 11876,
+    "decodedBodySize": 11876,
+    "asset_type": "texture",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/images/particles-7-rgb.png",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 300,
+    "encodedBodySize": 64871,
+    "decodedBodySize": 64871,
+    "asset_type": "texture",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/statsig/config/client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb.json?k=client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb&st=js-on-device-eval-client&sv=3.32.3&t=1780584869748&sid=2f20eb5a-3328-419b-b638-cc7e178b0555",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 25711,
+    "encodedBodySize": 25411,
+    "decodedBodySize": 115939,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/statsig/config/client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb.json?k=client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb&st=js-on-device-eval-client&sv=3.32.3&t=1780584869757&sid=2f20eb5a-3328-419b-b638-cc7e178b0555",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 25711,
+    "encodedBodySize": 25411,
+    "decodedBodySize": 115939,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/statsig/config/client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb.json?k=client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb&st=js-on-device-eval-client&sv=3.32.3&t=1780584871091&sid=2f20eb5a-3328-419b-b638-cc7e178b0555",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 25711,
+    "encodedBodySize": 25411,
+    "decodedBodySize": 115939,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/statsig/config/client-BasfMtnVqHD0fEI7mV1O7VkykGye1bute6nczoac1oS.json?k=client-BasfMtnVqHD0fEI7mV1O7VkykGye1bute6nczoac1oS&st=js-on-device-eval-client&sv=3.32.3&t=1780584869743&sid=a3ae0020-2086-4148-bc33-8bc9d2d68ccd",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 27674,
+    "encodedBodySize": 27374,
+    "decodedBodySize": 182803,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://warp.media.net/js/tags/clientag.js?cid=8CU26C87G&dn=www.nytimes.com&ysection=opinion&version=1",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 197590,
+    "decodedBodySize": 606917,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/media\\.net/i"
+  },
+  {
+    "url": "https://www.datadoghq-browser-agent.com/us1/v7/datadog-rum.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 58384,
+    "decodedBodySize": 177786,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/datadog/i"
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N5P6T9S&gtm=4e6621",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/googletagmanager\\.com/i"
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/googletagmanager\\.com/i"
+  },
+  {
+    "url": "https://www.nytimes.com/2025/03/11/opinion/dubai-migration-trump.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data-interactive-tool.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/u002F/u002Fwww.nytimes.com/u002Finteractive/u002F2025/u002F04/u002F17/u002Fopinion/u002Fglobal-migration-facebook-data.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/u002Finteractive/u002F2025/u002F04/u002F17/u002Fopinion/u002Fglobal-migration-facebook-data.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/adslot-f6606e0e0b97640f5944.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 8421,
+    "decodedBodySize": 24169,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[/?&_.-])(gpt|pubads|adslot|apstag|aps_csm|show-ads|grumi|partnerpixels|tqsmartpixel|gtm|rum|err_rep|uwt)([/?&_.=-]|$)/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/commentsPanel-f454a418cf026fa68e84.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 51633,
+    "decodedBodySize": 166268,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/\\/comments/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/cssModulesStyles-9aeb43e3a4fc53209eb0.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 19062,
+    "decodedBodySize": 58731,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/cssModulesStyles-9c9f0d72219961858d2f.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 0,
+    "encodedBodySize": 58780,
+    "decodedBodySize": 394351,
+    "asset_type": "style",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/end-mark-6f0172a017e635e07fbcdf5f16886104.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 238,
+    "decodedBodySize": 412,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/fabActual-37f7ef14b3baf193011e.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 3922,
+    "decodedBodySize": 9327,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/global-bf55b3b62e74478ad488922130f07a8e.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 0,
+    "encodedBodySize": 2263,
+    "decodedBodySize": 6216,
+    "asset_type": "style",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/icon-round-check-3956dbc1462b6016408ccc84ed47834f.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 0,
+    "encodedBodySize": 394,
+    "decodedBodySize": 689,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/icon-share-linkedin-circle-715d54e585670aa92bdf4f9cf80391c1.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 0,
+    "encodedBodySize": 325,
+    "decodedBodySize": 641,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/icon-share-reddit-6c91e2e5d338258b7625396240941c86.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 0,
+    "encodedBodySize": 534,
+    "decodedBodySize": 1024,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/icon-share-telegram-17x17-000-9afdb6f69206e132723eda5087310d35.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 0,
+    "encodedBodySize": 426,
+    "decodedBodySize": 684,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/icon-share-x-a72248fae71ca758cc2b335915271894.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 0,
+    "encodedBodySize": 238,
+    "decodedBodySize": 313,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/icon-whatsapp-17x17-000-eb3ac0d36c11bd5a497046cb82515de2.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 0,
+    "encodedBodySize": 645,
+    "decodedBodySize": 1162,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/interactive-856c9672907079205783.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 794783,
+    "decodedBodySize": 2996348,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/recirculation-dc2ea34a20027f07f839.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 62839,
+    "encodedBodySize": 62539,
+    "decodedBodySize": 206517,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/recirculation/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/start-mark-8040d5b093282be791c41a2c38676ddb.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 235,
+    "decodedBodySize": 403,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/vendor-9916e8df8eecbd757328.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 23375,
+    "decodedBodySize": 83212,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/vendor-interactive-56cacd750d3d9d7b9214.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 444617,
+    "decodedBodySize": 1522889,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/vendors~account~byline~capsule~clientSideCapsule~collections~explainer~getstarted~liveAsset~livePane~08509646-46015a1ac417f9086553.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 6104,
+    "encodedBodySize": 5804,
+    "decodedBodySize": 21785,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/vendors~emailsignup~getstarted~newsletter~newsletters~newsletterssubscriberonly~recirculation~stats~~f7024b12-82fee36943bdc260f4e6.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 6730,
+    "encodedBodySize": 6430,
+    "decodedBodySize": 20411,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  }
+]

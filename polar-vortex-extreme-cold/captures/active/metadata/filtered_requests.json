@@ -1,0 +1,945 @@
+[
+  {
+    "url": "https://5290727.fls.doubleclick.net/activityi;src=5290727;type=allpa0;cat=nyti-0;rcb=14;ord=1;num=1298946981891;npa=0;auiddc=1303834539.1773410816;u17=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2019%2F01%2F30%2Fscience%2Fpolar-vortex-extreme-cold.html;uaa=arm;uab=64;uafvl=Chromium%3B148.0.7778.216%7CGoogle%2520Chrome%3B148.0.7778.216%7CNot%252FA)Brand%3B99.0.0.0;uamb=0;uam=;uap=macOS;uapv=26.5.1;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe6641v9181657669z877453004za20gzb77453004zd77453004xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tag_exp=0~115616985~115938466~115938468~118131810;epver=2;dc_random=1781101839_ij25RrvB-OGzEUNHdmh83lbu3U1EOKRHLg;_dc_test=1;~oref=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2019%2F01%2F30%2Fscience%2Fpolar-vortex-extreme-cold.html?",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 858,
+    "encodedBodySize": 558,
+    "decodedBodySize": 985,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://a.nytimes.com/svc/nyt/data-layer?caller_id=nyt-v5-jkjs&assetUrl=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2019%2F01%2F30%2Fscience%2Fpolar-vortex-extreme-cold.html&jkcb=1781101838651",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://a1.nyt.com/analytics/json-kidd.min.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 42867,
+    "decodedBodySize": 178016,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://a3013110282.cdn.optimizely.com/client_storage/a3013110282.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ad.doubleclick.net/activity;src=5290727;type=allpa0;cat=nyti-0;rcb=14;ord=1;num=1298946981891;npa=0;auiddc=1303834539.1773410816;u17=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2019%2F01%2F30%2Fscience%2Fpolar-vortex-extreme-cold.html;uaa=arm;uab=64;uafvl=Chromium%3B148.0.7778.216%7CGoogle%2520Chrome%3B148.0.7778.216%7CNot%252FA)Brand%3B99.0.0.0;uamb=0;uam=;uap=macOS;uapv=26.5.1;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe6641v9181657669z877453004za20gzb77453004zd77453004xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tag_exp=0~115616985~115938466~115938468~118131810;epver=2;dc_random=1781101839_ij25RrvB-OGzEUNHdmh83lbu3U1EOKRHLg;~oref=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2019%2F01%2F30%2Fscience%2Fpolar-vortex-extreme-cold.html?",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 342,
+    "encodedBodySize": 42,
+    "decodedBodySize": 42,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://c.amazon-adsystem.com/aax2/apstag.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/amazon-adsystem/i"
+  },
+  {
+    "url": "https://c.amazon-adsystem.com/bao-csm/aps-comm/aps_csm.js",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/amazon-adsystem/i"
+  },
+  {
+    "url": "https://cdn.optimizely.com/public/3013110282/s/article_prod.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 124637,
+    "decodedBodySize": 428549,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://contextual.media.net/bidexchange.js?cid=8CU2553YN&https=1",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/media\\.net/i"
+  },
+  {
+    "url": "https://ef60515ae2eda6dc5a7a7ccac647a793.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 3421,
+    "encodedBodySize": 3121,
+    "decodedBodySize": 7404,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ep2.adtrafficquality.google/sodar/sodar2/254/runner.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://messaging-notifications.api.nytimes.com/svc/message/v1/list/global.json?_=1781101838317",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://messaging-notifications.api.nytimes.com/svc/message/v1/me/notifications.json?_=1781101838316",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://sb.scorecardresearch.com/beacon.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/scorecardresearch/i"
+  },
+  {
+    "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202606050101/pubads_impl.js?cb=31098995",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 193458,
+    "decodedBodySize": 616571,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 35623,
+    "encodedBodySize": 35323,
+    "decodedBodySize": 112245,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://static.chartbeat.com/js/chartbeat.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/chartbeat/i"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2019/01/29/science/polar-vortex-image-promo/polar-vortex-image-promo-facebookJumbo-v3.jpg?year=2019&h=550&w=1050&s=c2ded76fb4b6d8de47962201c493efe63ecbbdd78b70f34c2fa3babde80dfa21&k=ZQJBKqZ0VN",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2019/01/29/science/polar-vortex-image-promo/polar-vortex-image-promo-superJumbo-v3.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2019/01/29/science/polar-vortex-image-promo/polar-vortex-image-promo-videoSixteenByNine3000-v3.jpg?year=2019&h=1689&w=3000&s=09779b1cb8f1f80b4fa15f0ae4b7830b336eef20d112c4db03d4f4c0db5d609f&k=ZQJBKqZ0VN&tw=1",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2019/01/29/science/polar-vortex-image-promo/polar-vortex-image-promo-videoSixteenByNineJumbo1600-v3.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2019/01/29/us/29polarrortex-hp-promo/29polarrortex-hp-promo-mediumThreeByTwo225.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 8214,
+    "decodedBodySize": 8214,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2019/01/30/us/30coldhardfacts/30coldhardfacts-mediumThreeByTwo225-v2.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 21066,
+    "decodedBodySize": 21066,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2019/01/30/us/30coldweathertips1/merlin_149947227_41b50d1b-6c83-48e6-a028-8b10c7df45f4-mediumThreeByTwo225.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 17903,
+    "decodedBodySize": 17903,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2019/01/30/us/30homelesscold-print/merlin_149947149_17371290-56e3-4b61-93ab-53bd5ca42523-mediumThreeByTwo225.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 19448,
+    "decodedBodySize": 19448,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2019/01/31/us/31cold04/merlin_149982444_7a155299-84be-4d2a-aff5-8db1a182bbd0-mediumThreeByTwo225.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 9160,
+    "decodedBodySize": 9160,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/js/mtr.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 166,
+    "decodedBodySize": 172,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/a07028487d1f04614959bcb65dab767321ee2bce/build.js",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 300,
+    "encodedBodySize": 376352,
+    "decodedBodySize": 1760916,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/a07028487d1f04614959bcb65dab767321ee2bce/vortex_cover_d1.jpg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 300,
+    "encodedBodySize": 1130732,
+    "decodedBodySize": 1130732,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/a07028487d1f04614959bcb65dab767321ee2bce/vortex_cover_m1.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/assets/fb/models/vortex_190129_d.glb",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 300,
+    "encodedBodySize": 1041880,
+    "decodedBodySize": 1041880,
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "model_asset_extension"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/assets/img/temp-key.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 1657,
+    "decodedBodySize": 1657,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/assets/img/wind-key.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 1748,
+    "decodedBodySize": 1748,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/assets/ui/dn_arrow.png",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/services/json/sectionfronts/index.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 6404,
+    "encodedBodySize": 6104,
+    "decodedBodySize": 28647,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/services/json/taxonomy/v2/flat.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 7088,
+    "decodedBodySize": 32677,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://typeface.nyt.com/css/zam5nzz.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 0,
+    "encodedBodySize": 400,
+    "decodedBodySize": 4662,
+    "asset_type": "style",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://typeface.nyt.com/zam5nzz.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 290,
+    "decodedBodySize": 506,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.google-analytics.com/ga.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-WF9QCL2&gtm_auth=28ykelszAvyta5q5YGRVOg&gtm_preview=env-53&gtm_cookies_win=x",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/googletagmanager\\.com/i"
+  },
+  {
+    "url": "https://www.nytimes.com/2019/01/18/climate/polar-vortex-2019.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/2019/01/28/us/polar-vortex-cold-weather.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/2019/01/29/us/homeless-midwest-polar-vortex.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/2019/01/29/us/polar-vortex-extreme-cold-weather.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/2019/01/30/us/cold-weather-tips.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/2019/01/30/us/extreme-cold-weather.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/adx/bin/adxrun.html?jsonp=processAdx&page=www.nytimes.com%2Finteractive%2Fyr%2Fmo%2Fday%2Fscience%2Fpolar-vortex-extreme-cold.html&positions=Inv1%2CInv2%2CInv3%2Cab1%2Cab2%2Cab3%2Cprop1%2Cprop2%2CAnchor%2CBar1%2CADX_CLIENTSIDE&autoconfirm=0&v=3&cpp=0&attributes=nyt5&keywords=Weather&secureClientside=1",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 69462,
+    "encodedBodySize": 69162,
+    "decodedBodySize": 69162,
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2019/01/30/science/vortex_190129_d.glb",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2019/01/30/science/vortex_190129_m.glb",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20181222-stratosphere.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 300,
+    "encodedBodySize": 152,
+    "decodedBodySize": 185,
+    "asset_type": "data",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20181222-stratosphere.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 197637,
+    "decodedBodySize": 197637,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20190103-stratosphere.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 479,
+    "encodedBodySize": 179,
+    "decodedBodySize": 228,
+    "asset_type": "data",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20190103-stratosphere.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 199411,
+    "encodedBodySize": 199111,
+    "decodedBodySize": 199111,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20190129-troposphere.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 455,
+    "encodedBodySize": 155,
+    "decodedBodySize": 188,
+    "asset_type": "data",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20190129-troposphere.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 590199,
+    "encodedBodySize": 589899,
+    "decodedBodySize": 589899,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/base-20181222-stratosphere.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 1418015,
+    "decodedBodySize": 1418015,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/base-20190103-stratosphere.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 1401648,
+    "decodedBodySize": 1401648,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/base-20190129-troposphere.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 2964925,
+    "decodedBodySize": 2964925,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/base-default.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 573988,
+    "decodedBodySize": 573988,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/wind-ramp-4.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 1214,
+    "decodedBodySize": 1214,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://www.nytimes.com/svc/comscore/pvc.html",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 327,
+    "encodedBodySize": 27,
+    "decodedBodySize": 27,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/comscore/i"
+  },
+  {
+    "url": "https://www.nytimes.com/svc/web-products/userinfo-v3.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 455,
+    "encodedBodySize": 155,
+    "decodedBodySize": 155,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/20190823-143533-mbipe/css/styles.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 0,
+    "encodedBodySize": 86907,
+    "decodedBodySize": 515219,
+    "asset_type": "style",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-163x30.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 0,
+    "encodedBodySize": 2330,
+    "decodedBodySize": 2330,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-white-163x30.svg",
+    "source_type": "network_request",
+    "initiatorType": "image",
+    "transferSize": 0,
+    "encodedBodySize": 3444,
+    "decodedBodySize": 9247,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/js/foundation/lib/underscore/1.6.0.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 12814,
+    "decodedBodySize": 45471,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/js/foundation/main.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 67487,
+    "decodedBodySize": 206439,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/js/framework.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 19669,
+    "decodedBodySize": 64086,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/js/interactive/main.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 114821,
+    "decodedBodySize": 480474,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/latest/images/sprite/sprite-no-repeat.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 0,
+    "encodedBodySize": 52239,
+    "decodedBodySize": 208761,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  }
+]

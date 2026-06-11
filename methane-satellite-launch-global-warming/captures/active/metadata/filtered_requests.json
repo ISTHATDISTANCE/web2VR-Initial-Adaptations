@@ -1,0 +1,2082 @@
+[
+  {
+    "url": "https://5290727.fls.doubleclick.net/activityi;src=5290727;type=allpa0;cat=nyti-0;rcb=11;ord=1;num=1072480077348;npa=0;auiddc=1303834539.1773410816;u17=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html;u5=;u18=sub;uaa=arm;uab=64;uafvl=Chromium%3B148.0.7778.216%7CGoogle%2520Chrome%3B148.0.7778.216%7CNot%252FA)Brand%3B99.0.0.0;uamb=0;uam=;uap=macOS;uapv=26.5.1;uaw=0;pscdl=noapi;frm=0;gpp=DBABLA~BVQqAAAAAABo.QA;gpp_sid=7;_tu=KJA;gtm=45fe6631v9181657669z872703797za20gzb72703797zd72703797xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tag_exp=0~115938465~115938468~118131810~118228214~119027222;epver=2;dc_random=1780931572_IfYUB9siW45QvzwSPPF3b2qBZiIYFxi-BA;_dc_test=1;~oref=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html?",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 887,
+    "encodedBodySize": 587,
+    "decodedBodySize": 1072,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&caller_id=nyt-vi&jkcb=1780931571905&referrer=&sourceApp=nyt-vi",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://a1.nyt.com/analytics/comscore-streaming.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 19017,
+    "encodedBodySize": 18717,
+    "decodedBodySize": 105675,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/comscore/i"
+  },
+  {
+    "url": "https://a1.nyt.com/analytics/show-ads.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 365,
+    "encodedBodySize": 65,
+    "decodedBodySize": 45,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[/?&_.-])(gpt|pubads|adslot|apstag|aps_csm|show-ads|grumi|partnerpixels|tqsmartpixel|gtm|rum|err_rep|uwt)([/?&_.=-]|$)/i"
+  },
+  {
+    "url": "https://a868ececb6c692658a779fb8d682d1fd.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 3421,
+    "encodedBodySize": 3121,
+    "decodedBodySize": 7404,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ad.doubleclick.net/activity;src=5290727;type=allpa0;cat=nyti-0;rcb=11;ord=1;num=1072480077348;npa=0;auiddc=1303834539.1773410816;u17=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html;u5=;u18=sub;uaa=arm;uab=64;uafvl=Chromium%3B148.0.7778.216%7CGoogle%2520Chrome%3B148.0.7778.216%7CNot%252FA)Brand%3B99.0.0.0;uamb=0;uam=;uap=macOS;uapv=26.5.1;uaw=0;pscdl=noapi;frm=0;gpp=DBABLA~BVQqAAAAAABo.QA;gpp_sid=7;_tu=KJA;gtm=45fe6631v9181657669z872703797za20gzb72703797zd72703797xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tag_exp=0~115938465~115938468~118131810~118228214~119027222;epver=2;dc_random=1780931572_IfYUB9siW45QvzwSPPF3b2qBZiIYFxi-BA;~oref=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html?",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 342,
+    "encodedBodySize": 42,
+    "decodedBodySize": 42,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=163427&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/pubmatic/i"
+  },
+  {
+    "url": "https://cdn.brandmetrics.com/scripts/bundle/65568.js?sid=4486dfe2-780e-4dfa-a60a-2a948887658f&toploc=www.nytimes.com",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/brandmetrics/i"
+  },
+  {
+    "url": "https://cdn.brandmetrics.com/tag/85a1ebf79602421aa1c2c2f24d32cb6c/nyt.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/brandmetrics/i"
+  },
+  {
+    "url": "https://collector.brandmetrics.com/c.js?siteid=4486dfe2-780e-4dfa-a60a-2a948887658f&toploc=www.nytimes.com&ms=-%3Bdecb7d4e8a55445a8ad0da8d7970cb34%3B138557005939%3A7268221600%2C34%3Bdecb7d4e8a55445a8ad0da8d7970cb34%2C34%7C&rnd=1305091",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/brandmetrics/i"
+  },
+  {
+    "url": "https://dd.nytimes.com/tags.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ep2.adtrafficquality.google/sodar/sodar2/254/runner.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://eus.rubiconproject.com/usync.html?gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088370&size_id=2&alt_size_ids=55%2C57&p_pos=atf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.section=climate&tg_i.documentLang=en&tg_i.invCode=nyt_climate_top&tg_i.adUnitCode=Top_supply&tg_i.divId=top&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=0&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate%2Ftop&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=3b269294-d194-4ad2-b7e0-6bc528f77c51&l_pb_bid_id=28caf3ea64e03da8&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=718642bb-06ff-4b12-9872-68ab54264452&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate%2Ftop&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.04381161876324513",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=0&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=b0338ae2-8447-452b-bc74-82a1a1ff2630&l_pb_bid_id=86b8b42b5d0d69b8&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=c7df362c-e35e-4b63-a95b-f2dca237acf6&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.5749222826219006",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=13e2d47c-8127-4b5e-a51d-8cea3dfc4207&l_pb_bid_id=23937e07a38da4098&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=85ed81bf-7a78-4e32-ad5d-f43a8e9bd115&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.12398246377168198",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=3d6cc8d4-40f6-4670-8d83-e6d6cd29d5d1&l_pb_bid_id=120804d68823aa45&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=1da5a64e-2107-421a-8df3-c2ddcc74487e&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.18181114338295346",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=503db91f-f30c-4235-ae3e-02849b56f658&l_pb_bid_id=397e3e1a76d5d054&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=460f805c-ef43-4d34-8b01-fa263b55cd6d&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.985873990345635",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=5220258b-14c9-4abb-a108-b1cac66252cb&l_pb_bid_id=164728b4117d50e3&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=df3ddc1e-952a-4e35-92c1-f835e70045b9&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.9844821558485579",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=55536ed7-cc5d-44bb-9d3b-06867ddcac73&l_pb_bid_id=122f60340accac038&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=5c460401-881f-4930-a493-a680a4181740&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.15710651753250449",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=6bc17e13-0326-4d11-9649-536cb7f6aaf5&l_pb_bid_id=212c9012d20b3bbf8&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=efde680b-21a8-484e-ab36-4ce3661ecde3&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.3700775569445872",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=95aa4a36-562a-4151-a62e-b2389b7ee624&l_pb_bid_id=17687ba9f53dc5b9&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=610bd97b-a501-4425-92f3-ac07301fe155&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.3852903330118078",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=97b28f8b-128d-4fbc-bcee-c9b86e28274a&l_pb_bid_id=422f054aa0ebdb0d8&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=4fac7355-ceef-4648-b20e-bb10b46f7a84&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.42838902364194476",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=a11ac9ef-c37b-4d99-8ec0-ace6c139b8c3&l_pb_bid_id=43021d93332842df8&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=071aedbf-d7de-41fa-adec-cecdd75bc18f&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.5448872925818319",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=a76d760b-eb1e-4262-9b57-da746b3b7397&l_pb_bid_id=316087a76ad5fea1&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=0ed07781-5084-4a11-877a-dc538b75fc9b&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.24097547781895656",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=b961ab2b-645e-4fce-8376-7f4af0c114db&l_pb_bid_id=339eec412b5aa79b&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=e5385cd8-fd2e-40a3-ba93-b9bafeee2d9d&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.21825029828390574",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=d193a323-7314-4b00-b2bb-f18483226d65&l_pb_bid_id=35909a5d39fa98728&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=0a2f7cc5-1dd4-4b8b-b334-96868ac54a3a&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.9215233336512403",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=df061744-b6af-45a6-947b-80f7fbd00e3e&l_pb_bid_id=292650911d5f23fe8&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=da4afe89-0fbb-457c-b280-1e4f8cc2da52&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.8275398040435029",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=e2f14d96-a803-4581-ad99-0a0ea6cd5ad8&l_pb_bid_id=2722cd4d068a958c8&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=4892139d-f675-4755-a4c9-f2b43c781ab6&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.39852689378741435",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=eb9e506e-d2ba-42eb-973b-b153b8fdc69f&l_pb_bid_id=25368f1743269fd68&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=1385e2d9-eb8a-4ce2-a1f1-66b361edc88d&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.20620228708883648",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=1&tk_flint=pbjs_lite_v9.45.0&x_source.tid=08eb1885-3ef2-424e-bf1f-1d71442e5749&l_pb_bid_id=49708870cb8ae7c5&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=807df975-b1d4-44fb-a72a-f790658b4b9a&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.9193561183104225",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=1&tk_flint=pbjs_lite_v9.45.0&x_source.tid=0fc6681a-88d0-40fe-8b19-138d9cd56a9d&l_pb_bid_id=4741df9764bb648c&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=4e668987-fe0d-42cd-b645-82bc9fa638dc&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.27689396727473026",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=1&tk_flint=pbjs_lite_v9.45.0&x_source.tid=412e3902-127e-44af-9ea4-7cbf233b1128&l_pb_bid_id=77298517cefd7ae18&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=70c46f96-5911-405d-9694-c77b93fbd547&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.8909461644915384",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=1&tk_flint=pbjs_lite_v9.45.0&x_source.tid=520108e8-83cb-4e55-b26c-ff52e8813183&l_pb_bid_id=7287c6fe62ebcfb4&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=e8370db9-f15d-4f86-b806-ff875cd0ff04&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.43366334504084236",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=1&tk_flint=pbjs_lite_v9.45.0&x_source.tid=6b7ab480-ef82-4b79-bb7a-f30f6c33d3ba&l_pb_bid_id=6867cfbfca88c7178&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=2c49da53-6a32-4981-b396-d0c10cf4c283&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.2132102242011783",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=1&tk_flint=pbjs_lite_v9.45.0&x_source.tid=97a7b452-cd5d-499a-9087-4ece8c9dbe0e&l_pb_bid_id=71041a6f46d058da&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=c010c629-714e-49c7-8ace-738cb24164ca&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.30205744206555085",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=1&tk_flint=pbjs_lite_v9.45.0&x_source.tid=9a67b473-77c7-4e57-87b9-8986e35ceb14&l_pb_bid_id=7529750cc170e7c08&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=5d8afb96-20c5-49ab-ba7f-4bd983f8bc2b&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.7980969413905552",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=1&tk_flint=pbjs_lite_v9.45.0&x_source.tid=cfd63c95-064a-45e7-a5a3-2d564e01cb46&l_pb_bid_id=505ab642879cbc29&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=426b3dc1-ff67-4e40-ba41-234c1c39a35c&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.9498483571565238",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=1&tk_flint=pbjs_lite_v9.45.0&x_source.tid=dd1fc0fc-bcfb-45b2-97b6-96819cd008af&l_pb_bid_id=56995a1abe6c28a18&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=d89f2dff-a1c3-44d9-b10f-e9d93fe406ca&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.5244220197551468",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=1&tk_flint=pbjs_lite_v9.45.0&x_source.tid=e1d7c46e-5ea9-406f-af6c-d080bb2eb983&l_pb_bid_id=656681ca8ce9c0148&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=091b3c6f-be6f-420f-a137-26cc54336788&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.5978163693205854",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=1&tk_flint=pbjs_lite_v9.45.0&x_source.tid=e3947bb4-7dd4-4818-8b80-14d54b3ac2be&l_pb_bid_id=5467da4567ef9eb98&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=02934855-f191-4878-8a14-4810b5962542&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.4393592833227207",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=1&tk_flint=pbjs_lite_v9.45.0&x_source.tid=e9579a4a-c185-4e33-a4cd-043e4f84d871&l_pb_bid_id=630e217855ace957&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=1f0f43af-3c98-44ce-8d7b-413f89d99d15&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.749285602233384",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=1&tk_flint=pbjs_lite_v9.45.0&x_source.tid=ebd1143b-57b1-45f2-ac0e-59bc84e409bf&l_pb_bid_id=589a2b30041d521c8&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=5f4c7b0c-346f-44c3-80e3-1647527fb219&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.8157573996263647",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.documentLang=en&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid0&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=1&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=1&tk_flint=pbjs_lite_v9.45.0&x_source.tid=ed1c7eb8-4983-437b-87a7-730a8448d0db&l_pb_bid_id=599148da57b4df0a8&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=fae7c3ff-7a3b-4344-bae4-769cd31d3664&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.7850365225994355",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.section=climate&tg_i.documentLang=en&tg_i.invCode=nyt_climate_mid1&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid1&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=0&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate%2Fmid1&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=3b269294-d194-4ad2-b7e0-6bc528f77c51&l_pb_bid_id=29c4cc70437b26c8&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=06beaa41-2c3f-4d52-9be7-4dba162a74f1&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate%2Fmid1&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.6694749285968357",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.section=climate&tg_i.documentLang=en&tg_i.invCode=nyt_climate_mid2&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid2&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=0&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate%2Fmid2&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=3b269294-d194-4ad2-b7e0-6bc528f77c51&l_pb_bid_id=30519eaf505494d8&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=3d1c8adb-d2c8-4571-bb2e-d5a8e38ba666&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate%2Fmid2&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.5922536810651835",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088374&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=t0JuoV9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2cllUak56TVVyRzFHak9ldmdQdVFkQSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADgmkPCwUJi3GxncaDzfqB1xmEYV69V7o7PLZ4SaU63Om841FrpEQAj5bxKzIlCxDK5s8JQIJE1fZXOgy_CItXUdXj-E-5rvurQTzQJSE2v1rgkuWkp1I7AmCzo3w6kfuda-NBpPHzKcFtevK6aRfZQhQ6R05ryAA9-emJeDoOgUDZHz3ZtZQxPqW8aWkm_QUv2eP_oY13OrkPl033KvwQ%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html&tg_i.section=climate&tg_i.documentLang=en&tg_i.invCode=nyt_climate_bottom&tg_i.adUnitCode=Bottom_supply&tg_i.divId=bottom&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fclimate&tg_i.tref=0&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fclimate%2Fbottom&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=3b269294-d194-4ad2-b7e0-6bc528f77c51&l_pb_bid_id=31153785b0bb06f&p_screen_res=2560x1440&rp_secure=1&x_imp.ext.tid=3d8b29d3-2512-4ac8-9cbb-6aa271685a18&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fclimate%2Fbottom&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.7536250544974473",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://js-sec.indexww.com/um/ixmatch.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://platform.iteratehq.com/loader.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/survey-prod|iteratehq/i"
+  },
+  {
+    "url": "https://platform.iteratehq.com/match-prod-bc547e1a55b71c8b82fa.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/survey-prod|iteratehq/i"
+  },
+  {
+    "url": "https://samizdat-graphql.nytimes.com/graphql/v2?operationName=RecirculationQuery&variables=%7B%22assetUri%22%3A%22nyt%3A%2F%2Finteractive%2F12e4231b-5d21-5314-8ddb-7a6ccbda8738%22%2C%22deviceType%22%3A%22DESKTOP%22%2C%22ids%22%3A%5B%22nyt%3A%2F%2Flegacycollection%2F5637ba55-a1d2-5edc-8b31-4277412ebd38%22%2C%22nyt%3A%2F%2Flegacycollection%2F165ba175-d789-53e9-b3a1-5f269956bde1%22%2C%22nyt%3A%2F%2Flegacycollection%2F20db679b-4c89-5a43-827e-e5e14526ac4c%22%5D%2C%22originalReferrer%22%3Anull%2C%22referrer%22%3A%22https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html%22%2C%22reorderSurface%22%3A%22eos-reordering%22%2C%22sectionName%22%3A%22climate%22%2C%22url%22%3A%22https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2024%2F03%2F03%2Fclimate%2Fmethane-satellite-launch-global-warming.html%22%2C%22compId%22%3A%22end-of-story%22%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%2253f0ada8a3077c42ad7f2c72eb1a42368d5964d178eb2ed75a9e10ef7ddc9dae%22%7D%7D",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 57856,
+    "encodedBodySize": 57556,
+    "decodedBodySize": 301676,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/recirculation/i"
+  },
+  {
+    "url": "https://sb.scorecardresearch.com/cs/3005403/beacon.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/scorecardresearch/i"
+  },
+  {
+    "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202605280101/pubads_impl.js?cb=31098867",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 193406,
+    "encodedBodySize": 193106,
+    "decodedBodySize": 613855,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 35649,
+    "encodedBodySize": 35349,
+    "decodedBodySize": 113042,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://static.chartbeat.com/js/chartbeat_video.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/chartbeat/i"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-facebookJumbo.jpg?year=2024&h=549&w=1050&s=abda4e246bba8bdc35c729d4eb6a3f96932875bfea7ed75d60cec2278bc6b592&k=ZQJBKqZ0VN",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-googleFourByThree.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-mediumSquareAt3X.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-videoSixteenByNine3000.jpg?year=2024&h=1690&w=3000&s=d359c22d89642ba7e236bf0181d092f8057b6e2f6134a821d2202136fbb49af9&k=ZQJBKqZ0VN&tw=1",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-videoSixteenByNineJumbo1600.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/05/21/t-magazine/27tmag-studio-supple-slide-VWJV/27tmag-studio-supple-slide-VWJV-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 47484,
+    "encodedBodySize": 47184,
+    "decodedBodySize": 47184,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/05/28/multimedia/28cli-fuel-spill-lkqp/28cli-fuel-spill-lkqp-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 67222,
+    "encodedBodySize": 66922,
+    "decodedBodySize": 66922,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/05/29/multimedia/2026-04-10-whale-noise-pollution-index/2026-04-10-whale-noise-pollution-index-thumbLarge.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 3174,
+    "encodedBodySize": 2874,
+    "decodedBodySize": 2874,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/05/29/multimedia/29cli-cleanenergy-politics-01-kbwz/29cli-cleanenergy-politics-01-kbwz-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 23988,
+    "encodedBodySize": 23688,
+    "decodedBodySize": 23688,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/05/30/multimedia/30CLI-EUROPE-SCHOOL-HEAT-kwgl/30CLI-EUROPE-SCHOOL-HEAT-kwgl-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 36210,
+    "encodedBodySize": 35910,
+    "decodedBodySize": 35910,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/06/02/multimedia/02amplifier-nl-thmj/02amplifier-nl-thmj-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 23708,
+    "encodedBodySize": 23408,
+    "decodedBodySize": 23408,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/06/02/multimedia/2025-12-02-cli-hidden-gem-index/2025-12-02-cli-hidden-gem-index-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 54440,
+    "encodedBodySize": 54140,
+    "decodedBodySize": 54140,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/06/04/climate/04cli-newsletter-DeepSea-Mining-web-stillpromo/04cli-newsletter-DeepSea-Mining-web-stillpromo-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 49954,
+    "encodedBodySize": 49654,
+    "decodedBodySize": 49654,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/06/04/multimedia/04CLI-LIGHT-POLLUTION-ALLERGIES-jbvc/04CLI-LIGHT-POLLUTION-ALLERGIES-jbvc-thumbLarge.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 2152,
+    "encodedBodySize": 1852,
+    "decodedBodySize": 1852,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/06/04/multimedia/04cli-wilderness-offroad-vpgm/04cli-wilderness-offroad-vpgm-thumbLarge.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 4136,
+    "encodedBodySize": 3836,
+    "decodedBodySize": 3836,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/06/07/realestate/06ASK-ILLO/06ASK-ILLO-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 51648,
+    "encodedBodySize": 51348,
+    "decodedBodySize": 51348,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/__data.json",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "data",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/_big_assets/epic_1b_20240227022435_crop.png",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/_big_assets/methaneSAT_VRspec.glb",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 1142136,
+    "encodedBodySize": 1141836,
+    "decodedBodySize": 3357692,
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "model_asset_extension"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/env.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/assets/_page.DfoImYCS.css",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/assets/2.DfoImYCS.css",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/assets/index.B915GTVN.css",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/$%7BO%7D/_assets/_app/version.json",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "data",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/index.B0d3d2Mn.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/index.Di5b77lb.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/preload-helper.BQ24v_F8.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/scheduler.B12crG6z.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/singletons.BUXixEOd.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/stores.B3Ybj1is.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/entry/.html__data.json",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "data",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/entry/app.BJHD5j28.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/entry/start.ISLdewqF.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/node_modules/fast-deep-equal/index.js",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/node_modules/levenshtein-edit-distance/index.js",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/node_modules/propose/propose.js",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/node_modules/timing-function/lib/UnitBezier.js",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/nodes/0.QMxLwvjh.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/nodes/1.CbRiI3is.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 793,
+    "encodedBodySize": 493,
+    "decodedBodySize": 784,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/nodes/2.Cbue5mpX.js",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 291782,
+    "encodedBodySize": 291482,
+    "decodedBodySize": 1034147,
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "exclusion_reason": "",
+    "matched_rule": "story_asset_prefix"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/nodes/app.html",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/nodes/basis_transcoder.js",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/nodes/draco_decoder.js",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/nodes/draco_wasm_wrapper.js",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/statsig/config/client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb.json?k=client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb&st=js-on-device-eval-client&sv=3.32.3&t=1780931571911&sid=ac7e0139-f81a-4a3a-b4e5-10fe78cbfdf1",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 26766,
+    "encodedBodySize": 26466,
+    "decodedBodySize": 119594,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/statsig/config/client-BasfMtnVqHD0fEI7mV1O7VkykGye1bute6nczoac1oS.json?k=client-BasfMtnVqHD0fEI7mV1O7VkykGye1bute6nczoac1oS&st=js-on-device-eval-client&sv=3.32.3&t=1780931571902&sid=330072c6-3acd-46cd-968e-b9345249cef4",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 27928,
+    "encodedBodySize": 27628,
+    "decodedBodySize": 184151,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N5P6T9S&gtm=4e6631",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/googletagmanager\\.com/i"
+  },
+  {
+    "url": "https://www.nytimes.com/2020/10/21/climate/beef-cattle-methane.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/2023/12/02/climate/biden-methane-climate-cop28.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/u002F/u002Fwww.nytimes.com/u002Finteractive/u002F2024/u002F03/u002F03/u002Fclimate/u002Fmethane-satellite-launch-global-warming.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/u002Finteractive/u002F2024/u002F03/u002F03/u002Fclimate/u002Fmethane-satellite-launch-global-warming.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/assets/favicon-NXM0N6-N.ico",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 1971,
+    "encodedBodySize": 1671,
+    "decodedBodySize": 1648,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/favicon|apple-touch-icon|homescreen|appicon|siteLogo|t_logo|icon-t-logo/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/assets/icon-round-check-BFOev_Ps.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 694,
+    "encodedBodySize": 394,
+    "decodedBodySize": 689,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/assets/icon-share-linkedin-circle-Bxl6wYIR.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 625,
+    "encodedBodySize": 325,
+    "decodedBodySize": 641,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/assets/icon-share-reddit-DnIkiSgp.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 834,
+    "encodedBodySize": 534,
+    "decodedBodySize": 1024,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/assets/icon-share-telegram-17x17-000-DeG8dDUX.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 726,
+    "encodedBodySize": 426,
+    "decodedBodySize": 684,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/assets/icon-share-x-Hv6G7L1r.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 538,
+    "encodedBodySize": 238,
+    "decodedBodySize": 313,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/assets/icon-whatsapp-17x17-000-D5Uq3WsS.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 945,
+    "encodedBodySize": 645,
+    "decodedBodySize": 1162,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Card-BOCSnC2t.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2302,
+    "encodedBodySize": 2002,
+    "decodedBodySize": 5150,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/CheckmarkIcon-13WJsUhR.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 807,
+    "encodedBodySize": 507,
+    "decodedBodySize": 979,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/CircularPlusButton-DNdBDNOL.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1169,
+    "encodedBodySize": 869,
+    "decodedBodySize": 1772,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/client-CBQjDtxk.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1738,
+    "encodedBodySize": 1438,
+    "decodedBodySize": 3140,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Close-Bs-rK5WD.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 684,
+    "encodedBodySize": 384,
+    "decodedBodySize": 603,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/constants-CasAx0Qk.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2244,
+    "encodedBodySize": 1944,
+    "decodedBodySize": 4529,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/crops-BXMAH7oO.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1609,
+    "encodedBodySize": 1309,
+    "decodedBodySize": 3899,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/EmailSignup-C5pZdEL2.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2546,
+    "encodedBodySize": 2246,
+    "decodedBodySize": 4971,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/EmbeddedInteractive-D7YSK8xL.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 4347,
+    "encodedBodySize": 4047,
+    "decodedBodySize": 11006,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/FABActual-CiuPGcQs.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2960,
+    "encodedBodySize": 2660,
+    "decodedBodySize": 5908,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/fragments-DLZZaViW.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 500,
+    "encodedBodySize": 200,
+    "decodedBodySize": 261,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/getNewsletterProduct-Q74xm_Be.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 3686,
+    "encodedBodySize": 3386,
+    "decodedBodySize": 11451,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/ImageWithCredit-0cTN0G14.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1335,
+    "encodedBodySize": 1035,
+    "decodedBodySize": 2517,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/isAndroid-DdxgtMDx.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 618,
+    "encodedBodySize": 318,
+    "decodedBodySize": 576,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/isNewerVersion-DdwAw1_3.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 565,
+    "encodedBodySize": 265,
+    "decodedBodySize": 419,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/LazyImage-DXHV1rxd.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2716,
+    "encodedBodySize": 2416,
+    "decodedBodySize": 7697,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Modal-55cM2ivI.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2638,
+    "encodedBodySize": 2338,
+    "decodedBodySize": 5800,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/MoreHorizIcon-CiCWQMtP.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 721,
+    "encodedBodySize": 421,
+    "decodedBodySize": 1385,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/NewsletterProvider-yRmungTr.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2856,
+    "encodedBodySize": 2556,
+    "decodedBodySize": 6087,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/personalizationQuery-BTenWhIY.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 6406,
+    "encodedBodySize": 6106,
+    "decodedBodySize": 21761,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/PlusIcon-D-tFjs_p.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 746,
+    "encodedBodySize": 446,
+    "decodedBodySize": 911,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Recirculation-BAE9gxR9.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 9620,
+    "encodedBodySize": 9320,
+    "decodedBodySize": 27518,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/recirculation/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/recirculation-Cdhxxv8S.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1466,
+    "encodedBodySize": 1166,
+    "decodedBodySize": 3169,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/recirculation/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Rule-CW045L8w.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 840,
+    "encodedBodySize": 540,
+    "decodedBodySize": 1255,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/SiteIndexContent-D0OnbakY.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 4046,
+    "encodedBodySize": 3746,
+    "decodedBodySize": 11147,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/defaultSiteIndexData|siteIndexContent|weather-hp-modules|home-[a-f0-9]/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/SpanImage-BDvi_NVF.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1299,
+    "encodedBodySize": 999,
+    "decodedBodySize": 2199,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/TimeToRead-CHOdcfFB.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 772,
+    "encodedBodySize": 472,
+    "decodedBodySize": 661,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/tracking-kWBC8tCy.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2029,
+    "encodedBodySize": 1729,
+    "decodedBodySize": 3887,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/us-D4FYUxSk.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1423,
+    "encodedBodySize": 1123,
+    "decodedBodySize": 3245,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useCachedQuery-DVvlOA39.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 636,
+    "encodedBodySize": 336,
+    "decodedBodySize": 435,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useNewsletterAutoSignup-SLMoq48e.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1408,
+    "encodedBodySize": 1108,
+    "decodedBodySize": 2104,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useNewsletters-BJUp8nIi.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 924,
+    "encodedBodySize": 624,
+    "decodedBodySize": 1192,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/usePreferredColorScheme-Ck_J-TB-.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 631,
+    "encodedBodySize": 331,
+    "decodedBodySize": 542,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useSpinnerTracking-DLe7obuk.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 589,
+    "encodedBodySize": 289,
+    "decodedBodySize": 416,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useTargetingData-D2I3AvXc.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1431,
+    "encodedBodySize": 1131,
+    "decodedBodySize": 2012,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useTrackIntersect-BNLdWQaS.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 693,
+    "encodedBodySize": 393,
+    "decodedBodySize": 596,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useUserDataForNewsletter-BwsJQKRY.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 563,
+    "encodedBodySize": 263,
+    "decodedBodySize": 331,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/util-BhjTFeMw.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 5726,
+    "encodedBodySize": 5426,
+    "decodedBodySize": 18129,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/utils-DCn8cP0m.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 775,
+    "encodedBodySize": 475,
+    "decodedBodySize": 860,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/utils-sj6_-pmH.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 879,
+    "encodedBodySize": 579,
+    "decodedBodySize": 999,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/withNewsletters-CJB-l4xY.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 614,
+    "encodedBodySize": 314,
+    "decodedBodySize": 449,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  }
+]

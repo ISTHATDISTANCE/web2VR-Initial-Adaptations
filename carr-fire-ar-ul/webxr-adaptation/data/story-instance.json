@@ -1,0 +1,515 @@
+{
+  "id": "carr-fire-ar-ul-webxr",
+  "title": "A Fire Tornado Hit Their Neighborhood. This Is All That’s Left.",
+  "byline": "By Jose A. Del Real, Niko Koppel, Karthik Patanjali, Yuliya Parshina-Kottas, Benjamin Wilhelm, Evan Grothjan, Miles Peyton, Veda Shastri, Tim Chaffee and Jon Huang",
+  "sourceUrl": "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html",
+  "sourceTitle": "A Fire Tornado Hit Their Neighborhood. This Is All That’s Left. - The New York Times",
+  "assetRoot": "/carr-fire-ar-ul/captures/active",
+  "colors": {
+    "ember": "#e06d35",
+    "flame": "#ffb35c",
+    "ash": "#d6d0c7",
+    "smoke": "#778999",
+    "pine": "#7ca66a",
+    "sky": "#6ab9c8",
+    "warning": "#d84f3f",
+    "neutral": "#f6efe8"
+  },
+  "assets": {
+    "bedModel": "models/bed_webgl-anim-004-211e547a9ce0.glb",
+    "slideModel": "models/slide_webgl-anim-023-fa3c313c3c19.glb",
+    "chimneyModel": "models/chimney_webgl-anim-008-3a87e11779fe.glb",
+    "heroImage": "textures/promo-carr-arr-videoSixteenByNineJumbo1600-v3-015034da1aa2.jpg",
+    "coverImage": "textures/angel_cover-a2635f5df283.jpg"
+  },
+  "models": {
+    "bed": {
+      "key": "bed",
+      "label": "Bed frame",
+      "path": "models/bed_webgl-anim-004-211e547a9ce0.glb",
+      "targetHeight": 0.88,
+      "stageOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "color": "#ffb35c",
+      "role": "Source AR model for the burned bed-frame inspection beat."
+    },
+    "slide": {
+      "key": "slide",
+      "label": "Children's slide",
+      "path": "models/slide_webgl-anim-023-fa3c313c3c19.glb",
+      "targetHeight": 0.92,
+      "stageOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "color": "#6ab9c8",
+      "role": "Source AR model for the heat-damaged slide inspection beat."
+    },
+    "chimney": {
+      "key": "chimney",
+      "label": "Standing chimney",
+      "path": "models/chimney_webgl-anim-008-3a87e11779fe.glb",
+      "targetHeight": 1.34,
+      "stageOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "color": "#e06d35",
+      "role": "Source AR model for the only-standing-home-fragment inspection beat."
+    }
+  },
+  "photoSets": {
+    "opening": {
+      "key": "opening",
+      "beforeLabel": "Story image",
+      "afterLabel": "AR cover",
+      "before": "textures/promo-carr-arr-videoSixteenByNineJumbo1600-v3-015034da1aa2.jpg",
+      "after": "textures/angel_cover-a2635f5df283.jpg",
+      "beforeAspect": 1.7777777777777777,
+      "afterAspect": 1.499531396438613,
+      "caption": "Captured source imagery introduces the Carr Fire story and the AR-style object inspection.",
+      "credit": "Niko Koppel/The New York Times, via captured assets"
+    },
+    "menloFirst": {
+      "key": "menloFirst",
+      "beforeLabel": "Before",
+      "afterLabel": "After",
+      "before": "textures/first_before1-1200-ddc94718e8d0.jpg",
+      "after": "textures/first_after2-1200-854f3a0576c5.jpg",
+      "beforeAspect": 1.7621145374449338,
+      "afterAspect": 1.7621145374449338,
+      "caption": "A before-and-after comparison from the captured Lake Keswick Estates image sequence.",
+      "credit": "Captured NYT before/after imagery"
+    },
+    "areaTwo": {
+      "key": "areaTwo",
+      "beforeLabel": "Before",
+      "afterLabel": "After",
+      "before": "textures/area2_beforer1-1200-8f222ea8a199.jpg",
+      "after": "textures/area2_after1-1200-a38537c182b8.jpg",
+      "beforeAspect": 1.7621145374449338,
+      "afterAspect": 1.7621145374449338,
+      "caption": "A second before-and-after view shows how familiar residential texture was erased.",
+      "credit": "Captured NYT before/after imagery"
+    },
+    "areaThree": {
+      "key": "areaThree",
+      "beforeLabel": "Before",
+      "afterLabel": "After",
+      "before": "textures/area3_before1-1200-7ef171667df7.jpg",
+      "after": "textures/area3_after1-1200-3cca068a795e.jpg",
+      "beforeAspect": 1.7621145374449338,
+      "afterAspect": 1.7621145374449338,
+      "caption": "A third comparison keeps the neighborhood-scale transformation visible during the personal account.",
+      "credit": "Captured NYT before/after imagery"
+    },
+    "domesticRemains": {
+      "key": "domesticRemains",
+      "beforeLabel": "Object view",
+      "afterLabel": "Street view",
+      "before": "textures/bed_wide-8f65982443a5.jpg",
+      "after": "textures/field1200-564d4e8e100f.jpg",
+      "beforeAspect": 1.5,
+      "afterAspect": 1.499531396438613,
+      "caption": "The captured object photo and Menlo Way remains connect the AR models to the street-level damage.",
+      "credit": "Niko Koppel/The New York Times, via captured assets"
+    }
+  },
+  "routeStops": [
+    {
+      "id": "redding",
+      "label": "Redding",
+      "role": "The article opens with the Carr Fire displacing thousands in Shasta County and damaging Redding.",
+      "color": "#6ab9c8",
+      "position": {
+        "x": -1.22,
+        "z": 0.16
+      }
+    },
+    {
+      "id": "winds",
+      "label": "Fire tornado",
+      "role": "High winds and a fire tornado become the causal force behind the neighborhood destruction.",
+      "color": "#d84f3f",
+      "position": {
+        "x": -0.55,
+        "z": -0.12
+      }
+    },
+    {
+      "id": "lake-keswick",
+      "label": "Lake Keswick",
+      "role": "The Lake Keswick Estates area is presented as one of the worst-hit neighborhoods.",
+      "color": "#e06d35",
+      "position": {
+        "x": 0.12,
+        "z": 0.1
+      }
+    },
+    {
+      "id": "home",
+      "label": "Home remains",
+      "role": "The AR models isolate domestic remnants: a bed frame, a melted slide and a chimney.",
+      "color": "#ffb35c",
+      "position": {
+        "x": 0.68,
+        "z": -0.18
+      }
+    },
+    {
+      "id": "return",
+      "label": "Return",
+      "role": "Justin Sanchez returns to rubble and the story closes on uncertainty after evacuation.",
+      "color": "#7ca66a",
+      "position": {
+        "x": 1.24,
+        "z": 0.14
+      }
+    }
+  ],
+  "sourceWebglAnnotations": [
+    {
+      "sourceId": "g-webgl-slide-bed",
+      "modelKey": "bed",
+      "modelPath": "bed_webgl-anim-004.glb",
+      "text": "Rotate the bed to investigate the fire’s aftermath.",
+      "role": "Preserved as the source AR inspection prompt for the burned bed frame."
+    },
+    {
+      "sourceId": "g-webgl-slide-slide",
+      "modelKey": "slide",
+      "modelPath": "slide_webgl-anim-023.glb",
+      "text": "Rotate the slide to explore the damage.",
+      "role": "Preserved as the source AR inspection prompt for heat damage to a children's slide."
+    },
+    {
+      "sourceId": "g-webgl-slide-chimney",
+      "modelKey": "chimney",
+      "modelPath": "chimney_webgl-anim-008.glb",
+      "text": "Rotate the chimney. This was the only part of the home left standing.",
+      "role": "Preserved as the source AR inspection prompt for the remaining chimney."
+    }
+  ],
+  "credits": [
+    "Written by Jose A. Del Real",
+    "Produced by Niko Koppel, Karthik Patanjali, Yuliya Parshina-Kottas, Ben Wilhelm, Evan Grothjan, Miles Peyton, Veda Shastri, Timothy Chaffee, Jon Huang, and Jessica Peng.",
+    "Executive Producers: Graham Roberts and Marcelle Hopkins.",
+    "Photographs by Niko Koppel/The New York Times",
+    "Map sources: Satellite image Copyright 2018 DigitalGlobe, a Maxar company."
+  ],
+  "adaptationConcept": "A seated WebXR evidence room restages the Carr Fire AR article as a guided sequence of neighborhood before/after walls, a small floor route through Redding and Lake Keswick Estates, and three central GLB objects that preserve the original bed, slide and chimney inspection beats without simulating dangerous fire motion.",
+  "storyBeatTransformationPlan": [
+    {
+      "id": "beat-00-title",
+      "source": "story-header",
+      "transformation": "A fire tornado in Redding: The viewer faces a quiet reconstruction space with the story image, the AR cover and the chimney model establishing the damage-first frame."
+    },
+    {
+      "id": "beat-01-fire-arrival",
+      "source": "paragraphs-0-1",
+      "transformation": "The Carr Fire reaches Redding: The floor route moves from Redding toward the fire-tornado marker while the first before/after pair appears."
+    },
+    {
+      "id": "beat-02-wind-and-heat",
+      "source": "paragraphs-2-3",
+      "transformation": "Winds powerful enough to remake the ground: The second before/after pair replaces the first as the slide model waits on the central plinth."
+    },
+    {
+      "id": "beat-03-scale",
+      "source": "paragraphs-4-5-caption-0",
+      "transformation": "A neighborhood barely recognizable: A third before/after pair surrounds the viewer while the bed frame appears as the first domestic remnant."
+    },
+    {
+      "id": "beat-04-bed",
+      "source": "paragraph-6-webgl-bed",
+      "transformation": "A bed frame in the aftermath: The bed GLB is isolated at arm's length, with domestic remains imagery and the Menlo Way view on either side."
+    },
+    {
+      "id": "beat-05-slide",
+      "source": "paragraphs-7-8-webgl-slide",
+      "transformation": "A slide distorted by heat: The slide replaces the bed while the first before/after pair returns to connect the quote to the neighborhood."
+    },
+    {
+      "id": "beat-06-evacuation",
+      "source": "paragraphs-9-10",
+      "transformation": "Ten minutes at the edge of the neighborhood: The floor marker advances toward the return point while the slide remains as evidence of heat and speed."
+    },
+    {
+      "id": "beat-07-chimney",
+      "source": "paragraphs-11-13-webgl-chimney",
+      "transformation": "The chimney still standing: The chimney model becomes the final AR object, framed by before/after imagery and the personal account of saved photographs."
+    },
+    {
+      "id": "beat-08-day-by-day",
+      "source": "paragraph-14",
+      "transformation": "Day by day: The route resolves at the return marker and the chimney stays centered as the final unresolved object."
+    }
+  ],
+  "assetRoles": [
+    "bed_webgl-anim-004 GLB: central object for the domestic-remains beat, linked to the exact bed rotation annotation.",
+    "slide_webgl-anim-023 GLB: central object for the heat-damage beat, linked to the exact slide rotation annotation.",
+    "chimney_webgl-anim-008 GLB: central object for the closing standing-remnant beat, linked to the exact chimney annotation.",
+    "first, area2 and area3 before/after images: large side panels that preserve the source comparison imagery and avoid turning the fire into a chase sequence.",
+    "promo, cover, field and bed-wide images: context panels for the opening and object-evidence beats.",
+    "Captured HTML metadata and g-body paragraphs: source of the preserved narration, grouped into nine guided beats."
+  ],
+  "spatialLayoutPlan": {
+    "viewer": "Fixed seated/standing viewpoint facing a central evidence plinth.",
+    "centralObject": "One source GLB appears at a time on the plinth, with a subtle focus ring rather than forced camera movement.",
+    "photoWalls": "Left and right side panels display source image pairs for before/after comparison.",
+    "floorRoute": "A low map-like route marks Redding, the fire tornado, Lake Keswick, home remains and return.",
+    "xrPanels": "Canvas text panels appear only during immersive sessions; desktop uses the HTML HUD."
+  },
+  "interactionPlan": [
+    "Advance and back through story beats from desktop buttons or keyboard.",
+    "Controller select advances in WebXR; squeeze pauses ambient motion.",
+    "Desktop pointer drag rotates the active model, preserving the source article's object-inspection prompt.",
+    "Notes expose source mapping and implementation decisions without adding required exploration."
+  ],
+  "transitionAndPacingPlan": [
+    "Transitions swap objects and image pairs while the camera remains fixed for comfort.",
+    "The floor marker advances between locations to imply narrative movement without locomotion.",
+    "Object beats hold longer by preserving their exact source AR prompts at the start of the narration."
+  ],
+  "narrationAndTextPreservationPlan": "Headline, byline, lead, all core g-body story paragraphs, the Menlo Way caption and the three unique WebGL annotations are preserved verbatim. Production credits are retained as metadata.",
+  "implementationNotes": [
+    "Runs as a Vite/Three.js WebXR app using local captured assets from carr-fire-ar-ul/captures/active.",
+    "Static build output is written to carr-fire-ar-ul/dist-webxr-adaptation with base /carr-fire-ar-ul/dist-webxr-adaptation/.",
+    "For headset use, serve the package root with https_server.py so captured assets, app files and node_modules resolve from one secure origin."
+  ],
+  "ambiguitiesAndAssumptions": [
+    "The fetched metadata exposes only one caption and the three AR prompts, so body paragraph order from html/page.html is treated as the authoritative narrative order.",
+    "The before/after image filenames are mapped by their source naming pattern; no additional geospatial coordinates were captured for the image panels.",
+    "The prototype avoids animated fire, emergency motion or evacuation reenactment because the source story's meaning is aftermath inspection and personal loss."
+  ],
+  "beats": [
+    {
+      "id": "beat-00-title",
+      "sourceKind": "headline-lead",
+      "sourceId": "story-header",
+      "section": "Opening",
+      "title": "A fire tornado in Redding",
+      "verbatimText": "A Fire Tornado Hit Their Neighborhood. This Is All That’s Left.\n\nBy Jose A. Del Real, Niko Koppel, Karthik Patanjali, Yuliya Parshina-Kottas, Benjamin Wilhelm, Evan Grothjan, Miles Peyton, Veda Shastri, Tim Chaffee and Jon Huang\n\nThe devastating Carr Fire continues to burn through parts of Northern California. We visited the town of Redding, where the high winds and flames left some areas barely recognizable. Examine the damage using augmented reality.",
+      "photoSetKey": "opening",
+      "modelKey": "chimney",
+      "modelYaw": -18,
+      "routeProgress": 0,
+      "focus": {
+        "kind": "route",
+        "routeStop": "redding",
+        "color": "#6ab9c8"
+      },
+      "visualFocus": "The viewer faces a quiet reconstruction space with the story image, the AR cover and the chimney model establishing the damage-first frame.",
+      "readerAction": "Begin with the headline and lead before advancing into the neighborhood sequence.",
+      "transition": "fade-in",
+      "sourceTextPreservation": "Headline, byline and article lead are preserved from the captured HTML metadata.",
+      "dataFacts": [
+        "The source story was published on August 4, 2018 and centers on Redding, California.",
+        "The adaptation keeps the AR object-inspection premise but restages it for a stable WebXR viewpoint."
+      ]
+    },
+    {
+      "id": "beat-01-fire-arrival",
+      "sourceKind": "body-paragraphs",
+      "sourceId": "paragraphs-0-1",
+      "section": "Fire Arrival",
+      "title": "The Carr Fire reaches Redding",
+      "verbatimText": "The Carr Fire has scorched Northern California with singular intensity since it broke out on July 23, displacing thousands of people in Shasta County and decimating parts of the bucolic town of Redding.\n\nThe fire took a particularly nightmarish turn when what locals are calling a fire tornado, documented in video footage and first-person accounts, tore through neighborhoods in the town of Redding, which has a population of more than 90,000.",
+      "photoSetKey": "menloFirst",
+      "modelKey": "chimney",
+      "modelYaw": 18,
+      "routeProgress": 0.18,
+      "focus": {
+        "kind": "route",
+        "routeStop": "winds",
+        "color": "#d84f3f"
+      },
+      "visualFocus": "The floor route moves from Redding toward the fire-tornado marker while the first before/after pair appears.",
+      "readerAction": "Compare the first neighborhood image pair while the article establishes the fire's arrival.",
+      "transition": "slow-inspect",
+      "sourceTextPreservation": "The first two body paragraphs are grouped without rewriting.",
+      "dataFacts": [
+        "The story identifies July 23 as the Carr Fire's start date.",
+        "It describes the fire tornado through local accounts and video documentation."
+      ]
+    },
+    {
+      "id": "beat-02-wind-and-heat",
+      "sourceKind": "body-paragraphs",
+      "sourceId": "paragraphs-2-3",
+      "section": "Wind And Heat",
+      "title": "Winds powerful enough to remake the ground",
+      "verbatimText": "Powerful winds pulled trees out of the ground, flung cars and engulfed nearby buildings in flames. All that was left were petrified trees and hollowed out homes. In some areas, the heat and wind grew so intense that there is no more soil on the ground, just charred bedrock. The winds, according to the National Weather Service, reached speeds “in excess of 143 miles per hour.”\n\nThe Carr Fire is still burning and it is only 41 percent contained, shifting westward from Redding. Residents are now slowly being allowed to return and assess the damage. Some have lost everything.",
+      "photoSetKey": "areaTwo",
+      "modelKey": "slide",
+      "modelYaw": -34,
+      "routeProgress": 0.35,
+      "focus": {
+        "kind": "route",
+        "routeStop": "lake-keswick",
+        "color": "#e06d35"
+      },
+      "visualFocus": "The second before/after pair replaces the first as the slide model waits on the central plinth.",
+      "readerAction": "Hold position and connect the wind description to the stripped neighborhood views.",
+      "transition": "slow-inspect",
+      "sourceTextPreservation": "The wind, charred-bedrock and containment paragraphs are preserved as a single causal beat.",
+      "dataFacts": [
+        "The article cites National Weather Service wind speeds in excess of 143 miles per hour.",
+        "At this point in the source article, the fire is described as still burning and 41 percent contained."
+      ]
+    },
+    {
+      "id": "beat-03-scale",
+      "sourceKind": "body-paragraphs-and-caption",
+      "sourceId": "paragraphs-4-5-caption-0",
+      "section": "Scale",
+      "title": "A neighborhood barely recognizable",
+      "verbatimText": "The scale of the destruction is hard to comprehend. Nearly 40,000 people were forced to evacuate their homes at the height of the wildfire's assault on Redding. It has burned more than 142,000 acres of land, destroying 1,073 homes and damaging an additional 190. Six fatalities have been reported, though that number could rise once a complete assessment of the damage can be conducted.\n\nThe Lake Keswick Estates area, among the very worst hit in Redding, is barely recognizable. All that is left in some homes are burned out refrigerators, washing machines and bed frames.\n\nThe remains of a row of houses on Menlo Way, a street in the Lake Keswick Estates area, which was devastated by the Carr fire.",
+      "photoSetKey": "areaThree",
+      "modelKey": "bed",
+      "modelYaw": 28,
+      "routeProgress": 0.52,
+      "focus": {
+        "kind": "route",
+        "routeStop": "lake-keswick",
+        "color": "#e06d35"
+      },
+      "visualFocus": "A third before/after pair surrounds the viewer while the bed frame appears as the first domestic remnant.",
+      "readerAction": "Use the captioned Menlo Way context to place the object models inside the broader neighborhood damage.",
+      "transition": "hold-context",
+      "sourceTextPreservation": "The evacuation, acreage, destroyed-home figures, Lake Keswick paragraph and captured caption are preserved.",
+      "dataFacts": [
+        "The article reports nearly 40,000 evacuees at the height of the assault on Redding.",
+        "It reports more than 142,000 acres burned, 1,073 homes destroyed and 190 additional homes damaged.",
+        "The caption identifies Menlo Way in Lake Keswick Estates as a devastated row of houses."
+      ]
+    },
+    {
+      "id": "beat-04-bed",
+      "sourceKind": "body-and-webgl-annotation",
+      "sourceId": "paragraph-6-webgl-bed",
+      "section": "Domestic Remains",
+      "title": "A bed frame in the aftermath",
+      "verbatimText": "Rotate the bed to investigate the fire’s aftermath.\n\nOutside many homes, in backyards and driveways, a few trappings of domestic life survived. A complete patio set, a swimming pool, a basketball hoop. Tattered, charred American flags sat stiffly in the former entryways of several homes. The homes themselves were largely gone. The heat from the fire was enough to melt a children’s slide.",
+      "photoSetKey": "domesticRemains",
+      "modelKey": "bed",
+      "modelYaw": 62,
+      "routeProgress": 0.68,
+      "focus": {
+        "kind": "model",
+        "color": "#ffb35c"
+      },
+      "visualFocus": "The bed GLB is isolated at arm's length, with domestic remains imagery and the Menlo Way view on either side.",
+      "readerAction": "Inspect the bed frame as the source prompt and domestic-life paragraph are read together.",
+      "transition": "object-swap",
+      "sourceTextPreservation": "The exact bed WebGL annotation is preserved, followed by the paragraph about domestic objects and a melted children's slide.",
+      "dataFacts": [
+        "The source WebGL data maps this beat to bed_webgl-anim-004.glb.",
+        "The adaptation keeps the object stationary in space and allows desktop drag rotation for inspection."
+      ]
+    },
+    {
+      "id": "beat-05-slide",
+      "sourceKind": "body-and-webgl-annotation",
+      "sourceId": "paragraphs-7-8-webgl-slide",
+      "section": "Impact",
+      "title": "A slide distorted by heat",
+      "verbatimText": "Rotate the slide to explore the damage.\n\nJustin Sanchez, who lives in the Lake Keswick Estates area, said that his neighbors had been on edge in the days before the fire. Many packed their belongings and watched weather reports obsessively, he said. But Mr. Sanchez didn't think the fire would reach his house. “None of us would have ever thought it would jump the river and come this way,” he said.\n\nOn the day the fire hit the town, he said, nobody could have anticipated its force. “It was this massive tornado headed straight for our neighborhood packed in with shrapnel flying around,” he said. “Within a matter of 10 minutes or so it was right on the edge of my neighborhood.”",
+      "photoSetKey": "menloFirst",
+      "modelKey": "slide",
+      "modelYaw": -68,
+      "routeProgress": 0.76,
+      "focus": {
+        "kind": "model",
+        "color": "#6ab9c8"
+      },
+      "visualFocus": "The slide replaces the bed while the first before/after pair returns to connect the quote to the neighborhood.",
+      "readerAction": "Compare the damaged slide with Justin Sanchez's account of the fire moving toward the neighborhood.",
+      "transition": "object-swap",
+      "sourceTextPreservation": "The exact slide WebGL annotation is preserved with the two Sanchez setup paragraphs.",
+      "dataFacts": [
+        "The source WebGL data maps this beat to slide_webgl-anim-023.glb.",
+        "Sanchez's account is preserved as direct quotation from the captured article text."
+      ]
+    },
+    {
+      "id": "beat-06-evacuation",
+      "sourceKind": "body-paragraphs",
+      "sourceId": "paragraphs-9-10",
+      "section": "Evacuation",
+      "title": "Ten minutes at the edge of the neighborhood",
+      "verbatimText": "The evacuation was chaotic, he said. The bottlenecked traffic exacerbated his family’s panic. At one point, they feared they would not make it out alive.\n\nWhen Mr. Sanchez returned on Thursday, one week after the evacuation, his entire home had been reduced to rubble.",
+      "photoSetKey": "areaTwo",
+      "modelKey": "slide",
+      "modelYaw": 42,
+      "routeProgress": 0.84,
+      "focus": {
+        "kind": "route",
+        "routeStop": "return",
+        "color": "#7ca66a"
+      },
+      "visualFocus": "The floor marker advances toward the return point while the slide remains as evidence of heat and speed.",
+      "readerAction": "Stay seated as the route, rather than the camera, carries the story through evacuation and return.",
+      "transition": "hold-context",
+      "sourceTextPreservation": "The chaotic-evacuation and return-to-rubble paragraphs are preserved together.",
+      "dataFacts": [
+        "This beat intentionally avoids simulated fast motion because the source describes panic and bottlenecked evacuation.",
+        "The visual emphasis shifts to evidence and aftermath instead of reenactment."
+      ]
+    },
+    {
+      "id": "beat-07-chimney",
+      "sourceKind": "body-and-webgl-annotation",
+      "sourceId": "paragraphs-11-13-webgl-chimney",
+      "section": "What Was Left",
+      "title": "The chimney still standing",
+      "verbatimText": "Rotate the chimney. This was the only part of the home left standing.\n\nIn the moments before his family evacuated, Mr. Sanchez began pulling photos off the walls and loading them into his dad’s truck. The force of the wind, he said, blew them out of his hands. He jumped in the back of the truck, laying on top of the pictures to keep them from flying away.\n\nToday, that's all they have left.\n\n“I just knew this thing was going to take our whole neighborhood,” he said. “I’ve never been so scared in my life.”",
+      "photoSetKey": "areaThree",
+      "modelKey": "chimney",
+      "modelYaw": -22,
+      "routeProgress": 0.93,
+      "focus": {
+        "kind": "model",
+        "color": "#e06d35"
+      },
+      "visualFocus": "The chimney model becomes the final AR object, framed by before/after imagery and the personal account of saved photographs.",
+      "readerAction": "Inspect the chimney while the text narrows from neighborhood scale to what one family carried out.",
+      "transition": "object-swap",
+      "sourceTextPreservation": "The exact chimney WebGL annotation and the three paragraphs about photos, loss and fear are preserved.",
+      "dataFacts": [
+        "The source WebGL data maps this beat to chimney_webgl-anim-008.glb.",
+        "The adaptation keeps the phrase about the chimney as the only part left standing directly attached to the model."
+      ]
+    },
+    {
+      "id": "beat-08-day-by-day",
+      "sourceKind": "body-paragraph",
+      "sourceId": "paragraph-14",
+      "section": "Afterward",
+      "title": "Day by day",
+      "verbatimText": "Mr. Sanchez, who has been staying in a motel with his family, including two children, said he’s not sure what comes next. “It’s going to be chaotic. We’re just going to have to work through it,” he said. “We just have to take it day by day.”",
+      "photoSetKey": "opening",
+      "modelKey": "chimney",
+      "modelYaw": 12,
+      "routeProgress": 1,
+      "focus": {
+        "kind": "route",
+        "routeStop": "return",
+        "color": "#7ca66a"
+      },
+      "visualFocus": "The route resolves at the return marker and the chimney stays centered as the final unresolved object.",
+      "readerAction": "End with the uncertainty of what comes next rather than a spectacle of the fire itself.",
+      "transition": "hold-context",
+      "sourceTextPreservation": "The final Sanchez paragraph is preserved as the closing beat.",
+      "dataFacts": [
+        "The closing line is staged as unresolved recovery, matching the source story's ending.",
+        "Credits remain in the generated instance metadata rather than as a separate narrated beat."
+      ]
+    }
+  ]
+}

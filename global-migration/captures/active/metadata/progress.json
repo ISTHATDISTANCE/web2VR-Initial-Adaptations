@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-04T15:24:04.477Z",
+  "phase": "done",
+  "elapsed_ms": 11245,
+  "elapsed": "0m 11s",
+  "discovered": 75,
+  "queued": 0,
+  "active": 0,
+  "processed": 75,
+  "downloaded": 65,
+  "failed": 10,
+  "skipped": 190,
+  "skipped_by_robots": 0,
+  "skipped_by_limits": 0,
+  "skipped_by_relevance": 190,
+  "bytes_downloaded": 53439230,
+  "bytes_downloaded_human": "51.0 MB",
+  "max_depth": 3,
+  "max_candidates": 2000,
+  "output_root": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active"
+}

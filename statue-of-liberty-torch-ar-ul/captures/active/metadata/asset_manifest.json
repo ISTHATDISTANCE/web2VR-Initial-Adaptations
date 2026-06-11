@@ -1,0 +1,357 @@
+[
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:34.001Z",
+    "asset_url": "https://static01.nyt.com/images/2018/11/13/nyregion/13Statue/Statue-facebookJumbo.jpg?year=2018&h=549&w=1050&s=4a196595d635049cbbaf477a3aa9311cbe0c2ba86ecd4d971af4891ae63cf3df&k=ZQJBKqZ0VN",
+    "final_url": "https://static01.nyt.com/images/2018/11/13/nyregion/13Statue/Statue-facebookJumbo.jpg?year=2018&h=549&w=1050&s=4a196595d635049cbbaf477a3aa9311cbe0c2ba86ecd4d971af4891ae63cf3df&k=ZQJBKqZ0VN",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/Statue-facebookJumbo-89e49d704d54.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 93318,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:34.377Z",
+    "asset_url": "https://static01.nyt.com/images/2018/11/13/nyregion/13Statue/Statue-superJumbo.jpg",
+    "final_url": "https://static01.nyt.com/images/2018/11/13/nyregion/13Statue/Statue-superJumbo.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/Statue-superJumbo-20678ab68579.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 304948,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:34.347Z",
+    "asset_url": "https://static01.nyt.com/images/2018/11/13/nyregion/13Statue/Statue-videoSixteenByNineJumbo1600.jpg",
+    "final_url": "https://static01.nyt.com/images/2018/11/13/nyregion/13Statue/Statue-videoSixteenByNineJumbo1600.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/Statue-videoSixteenByNineJumbo1600-a5b5cef3c1f4.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 230464,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:34.010Z",
+    "asset_url": "https://static01.nyt.com/images/2018/11/13/nyregion/13Statue/Statue-videoSixteenByNineJumbo1600.jpg?year=2018&h=900&w=1600&s=6250818f77f3e2e5423adaa1f839d06006ebb7c9f0870b8031b834c7f47ae8f5&k=ZQJBKqZ0VN&tw=1",
+    "final_url": "https://static01.nyt.com/images/2018/11/13/nyregion/13Statue/Statue-videoSixteenByNineJumbo1600.jpg?year=2018&h=900&w=1600&s=6250818f77f3e2e5423adaa1f839d06006ebb7c9f0870b8031b834c7f47ae8f5&k=ZQJBKqZ0VN&tw=1",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/Statue-videoSixteenByNineJumbo1600-ebedc8e3980c.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 190868,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:25.716Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/assets/fb/models/torch_8.glb",
+    "final_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/assets/fb/models/torch_8.glb",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/models/torch_8-2d6fb4d7e4d6.glb",
+    "asset_type": "model",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 2558016,
+    "notes": [
+      "xmlhttprequest",
+      "content_type:application/octet-stream"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:35.803Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/assets/ui/dn_arrow.png",
+    "final_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/assets/ui/dn_arrow.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/dn_arrow-c41d9c015bda.png",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 300,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:25.090Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_1_m.jpg",
+    "final_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_1_m.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/torch_1_m-51d7ab769f58.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 309160,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:25.417Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_1.jpg",
+    "final_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_1.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/torch_1-31dce071a660.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1646445,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:27.362Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_2.jpg",
+    "final_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_2.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/torch_2-9a05d362e677.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 7606380,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:27.989Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_3.jpg",
+    "final_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_3.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/torch_3-a4c9cacfb221.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 10467370,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:26.190Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_4.jpg",
+    "final_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_4.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/torch_4-d054987d4146.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1463807,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:28.441Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_5.jpg",
+    "final_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_5.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/torch_5-5253f2c3b749.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 2587444,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:28.050Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch-qr.png",
+    "final_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch-qr.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/torch-qr-598cd5701523.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 57147,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:31.592Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torchnew_1.jpg",
+    "final_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torchnew_1.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/torchnew_1-6aad7d36d03a.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 9703893,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:33.797Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torchnew_2.jpg",
+    "final_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torchnew_2.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/torchnew_2-fe8eedf871a6.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 4117121,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "timestamp": "2026-06-09T00:29:33.918Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torchnew_3.jpg",
+    "final_url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torchnew_3.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z/textures/torchnew_3-1fa057c9b515.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 4391970,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/jpeg"
+    ]
+  }
+]

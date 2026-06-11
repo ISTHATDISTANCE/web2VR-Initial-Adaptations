@@ -1,0 +1,529 @@
+[
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:15.002Z",
+    "asset_url": "https://static01.nyt.com/images/2019/01/29/science/polar-vortex-image-promo/polar-vortex-image-promo-facebookJumbo-v3.jpg?year=2019&h=550&w=1050&s=c2ded76fb4b6d8de47962201c493efe63ecbbdd78b70f34c2fa3babde80dfa21&k=ZQJBKqZ0VN",
+    "final_url": "https://static01.nyt.com/images/2019/01/29/science/polar-vortex-image-promo/polar-vortex-image-promo-facebookJumbo-v3.jpg?year=2019&h=550&w=1050&s=c2ded76fb4b6d8de47962201c493efe63ecbbdd78b70f34c2fa3babde80dfa21&k=ZQJBKqZ0VN",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/polar-vortex-image-promo-facebookJumbo-v3-2dff99232b83.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 67480,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:15.818Z",
+    "asset_url": "https://static01.nyt.com/images/2019/01/29/science/polar-vortex-image-promo/polar-vortex-image-promo-superJumbo-v3.jpg",
+    "final_url": "https://static01.nyt.com/images/2019/01/29/science/polar-vortex-image-promo/polar-vortex-image-promo-superJumbo-v3.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/polar-vortex-image-promo-superJumbo-v3-5dcc6fef193c.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 631240,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:15.048Z",
+    "asset_url": "https://static01.nyt.com/images/2019/01/29/science/polar-vortex-image-promo/polar-vortex-image-promo-videoSixteenByNine3000-v3.jpg?year=2019&h=1689&w=3000&s=09779b1cb8f1f80b4fa15f0ae4b7830b336eef20d112c4db03d4f4c0db5d609f&k=ZQJBKqZ0VN&tw=1",
+    "final_url": "https://static01.nyt.com/images/2019/01/29/science/polar-vortex-image-promo/polar-vortex-image-promo-videoSixteenByNine3000-v3.jpg?year=2019&h=1689&w=3000&s=09779b1cb8f1f80b4fa15f0ae4b7830b336eef20d112c4db03d4f4c0db5d609f&k=ZQJBKqZ0VN&tw=1",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/polar-vortex-image-promo-videoSixteenByNine3000-v3-d7eea2f053f4.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 372876,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:15.871Z",
+    "asset_url": "https://static01.nyt.com/images/2019/01/29/science/polar-vortex-image-promo/polar-vortex-image-promo-videoSixteenByNineJumbo1600-v3.jpg",
+    "final_url": "https://static01.nyt.com/images/2019/01/29/science/polar-vortex-image-promo/polar-vortex-image-promo-videoSixteenByNineJumbo1600-v3.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/polar-vortex-image-promo-videoSixteenByNineJumbo1600-v3-1e3506e8238b.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 143420,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.092Z",
+    "asset_url": "https://static01.nyt.com/images/2019/01/29/us/29polarrortex-hp-promo/29polarrortex-hp-promo-mediumThreeByTwo225.jpg",
+    "final_url": "https://static01.nyt.com/images/2019/01/29/us/29polarrortex-hp-promo/29polarrortex-hp-promo-mediumThreeByTwo225.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/29polarrortex-hp-promo-mediumThreeByTwo225-7264e577d865.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 8214,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.092Z",
+    "asset_url": "https://static01.nyt.com/images/2019/01/30/us/30coldhardfacts/30coldhardfacts-mediumThreeByTwo225-v2.jpg",
+    "final_url": "https://static01.nyt.com/images/2019/01/30/us/30coldhardfacts/30coldhardfacts-mediumThreeByTwo225-v2.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/30coldhardfacts-mediumThreeByTwo225-v2-fdb8c16054fc.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 21066,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.093Z",
+    "asset_url": "https://static01.nyt.com/images/2019/01/30/us/30coldweathertips1/merlin_149947227_41b50d1b-6c83-48e6-a028-8b10c7df45f4-mediumThreeByTwo225.jpg",
+    "final_url": "https://static01.nyt.com/images/2019/01/30/us/30coldweathertips1/merlin_149947227_41b50d1b-6c83-48e6-a028-8b10c7df45f4-mediumThreeByTwo225.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/merlin_149947227_41b50d1b-6c83-48e6-a028-8b10c7df45f4-mediumThreeByTwo225-07b373d246e3.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 17903,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.114Z",
+    "asset_url": "https://static01.nyt.com/images/2019/01/30/us/30homelesscold-print/merlin_149947149_17371290-56e3-4b61-93ab-53bd5ca42523-mediumThreeByTwo225.jpg",
+    "final_url": "https://static01.nyt.com/images/2019/01/30/us/30homelesscold-print/merlin_149947149_17371290-56e3-4b61-93ab-53bd5ca42523-mediumThreeByTwo225.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/merlin_149947149_17371290-56e3-4b61-93ab-53bd5ca42523-mediumThreeByTwo225-63f3389417c9.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 19448,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.113Z",
+    "asset_url": "https://static01.nyt.com/images/2019/01/31/us/31cold04/merlin_149982444_7a155299-84be-4d2a-aff5-8db1a182bbd0-mediumThreeByTwo225.jpg",
+    "final_url": "https://static01.nyt.com/images/2019/01/31/us/31cold04/merlin_149982444_7a155299-84be-4d2a-aff5-8db1a182bbd0-mediumThreeByTwo225.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/merlin_149982444_7a155299-84be-4d2a-aff5-8db1a182bbd0-mediumThreeByTwo225-9dc1fd4b0fec.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 9160,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.245Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/a07028487d1f04614959bcb65dab767321ee2bce/vortex_cover_d1.jpg",
+    "final_url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/a07028487d1f04614959bcb65dab767321ee2bce/vortex_cover_d1.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/vortex_cover_d1-091df2054d1c.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1130732,
+    "notes": [
+      "absolute URL in text",
+      "css",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:19.172Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/a07028487d1f04614959bcb65dab767321ee2bce/vortex_cover_m1.jpg",
+    "final_url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/a07028487d1f04614959bcb65dab767321ee2bce/vortex_cover_m1.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/vortex_cover_m1-2b91d98efaad.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 767560,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.407Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/assets/fb/models/vortex_190129_d.glb",
+    "final_url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/assets/fb/models/vortex_190129_d.glb",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/models/vortex_190129_d-91cd3815cf18.glb",
+    "asset_type": "model",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1041880,
+    "notes": [
+      "xmlhttprequest",
+      "content_type:application/octet-stream"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.298Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/assets/img/temp-key.png",
+    "final_url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/assets/img/temp-key.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/temp-key-f7ac3b2b5aa2.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1657,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.298Z",
+    "asset_url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/assets/img/wind-key.png",
+    "final_url": "https://static01.nyt.com/newsgraphics/2019/01/22/polar-vortex/assets/img/wind-key.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/wind-key-11dc2e4aa248.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1748,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.540Z",
+    "asset_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20181222-stratosphere.json",
+    "final_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20181222-stratosphere.json",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/data/20181222-stratosphere-7116f67c6897.json",
+    "asset_type": "data",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 185,
+    "notes": [
+      "xmlhttprequest",
+      "content_type:application/json"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.572Z",
+    "asset_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20181222-stratosphere.png",
+    "final_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20181222-stratosphere.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/20181222-stratosphere-ad7009922b48.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 197637,
+    "notes": [
+      "img",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.636Z",
+    "asset_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20190103-stratosphere.json",
+    "final_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20190103-stratosphere.json",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/data/20190103-stratosphere-e3768db469f7.json",
+    "asset_type": "data",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 228,
+    "notes": [
+      "xmlhttprequest",
+      "content_type:application/json"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.673Z",
+    "asset_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20190103-stratosphere.png",
+    "final_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20190103-stratosphere.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/20190103-stratosphere-b511209ecf93.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 199111,
+    "notes": [
+      "img",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.637Z",
+    "asset_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20190129-troposphere.json",
+    "final_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20190129-troposphere.json",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/data/20190129-troposphere-fa047612a1b6.json",
+    "asset_type": "data",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 188,
+    "notes": [
+      "xmlhttprequest",
+      "content_type:application/json"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.796Z",
+    "asset_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20190129-troposphere.png",
+    "final_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/data/20190129-troposphere.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/20190129-troposphere-901f786f197c.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 589899,
+    "notes": [
+      "img",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.815Z",
+    "asset_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/base-20181222-stratosphere.png",
+    "final_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/base-20181222-stratosphere.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/base-20181222-stratosphere-2d873bc3244e.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1418015,
+    "notes": [
+      "img",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.815Z",
+    "asset_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/base-20190103-stratosphere.png",
+    "final_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/base-20190103-stratosphere.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/base-20190103-stratosphere-b4f648ca2d4f.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1401648,
+    "notes": [
+      "img",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.983Z",
+    "asset_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/base-20190129-troposphere.png",
+    "final_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/base-20190129-troposphere.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/base-20190129-troposphere-36a36c566c9e.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 2964925,
+    "notes": [
+      "img",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.931Z",
+    "asset_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/base-default.png",
+    "final_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/base-default.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/base-default-a5a0663985ce.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 573988,
+    "notes": [
+      "img",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+    "timestamp": "2026-06-10T14:32:14.885Z",
+    "asset_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/wind-ramp-4.png",
+    "final_url": "https://www.nytimes.com/newsgraphics/2019/01/22/polar-vortex/assets/img/wind-ramp-4.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z/textures/wind-ramp-4-f4fd71d411d5.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1214,
+    "notes": [
+      "img",
+      "content_type:image/png"
+    ]
+  }
+]

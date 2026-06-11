@@ -1,0 +1,933 @@
+[
+  {
+    "url": "https://5290727.fls.doubleclick.net/activityi;src=5290727;type=allpa0;cat=nyti-0;rcb=0;ord=1;num=4950351219200;npa=0;auiddc=1303834539.1773410816;u17=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2018%2F11%2F13%2Fnyregion%2Fstatue-of-liberty-torch-ar-ul.html;uaa=arm;uab=64;uafvl=Chromium%3B148.0.7778.216%7CGoogle%2520Chrome%3B148.0.7778.216%7CNot%252FA)Brand%3B99.0.0.0;uamb=0;uam=;uap=macOS;uapv=26.5.1;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe6631v9181657669z877453004za20gzb77453004zd77453004xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tag_exp=0~115616985~115938465~115938469~118131810;epver=2;dc_random=1780964915_XdIsjWBBQAUPh7xBZNHeZycHBUgwDQ3OrA;_dc_test=1;~oref=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2018%2F11%2F13%2Fnyregion%2Fstatue-of-liberty-torch-ar-ul.html?",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 862,
+    "encodedBodySize": 562,
+    "decodedBodySize": 994,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://65cf758fd0870bc340e4924afd6479c8.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 3421,
+    "encodedBodySize": 3121,
+    "decodedBodySize": 7404,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://a.nytimes.com/svc/nyt/data-layer?caller_id=nyt-v5-jkjs&assetUrl=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2018%2F11%2F13%2Fnyregion%2Fstatue-of-liberty-torch-ar-ul.html&jkcb=1780964913653",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://a1.nyt.com/analytics/json-kidd.min.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 43167,
+    "encodedBodySize": 42867,
+    "decodedBodySize": 178016,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://a3013110282.cdn.optimizely.com/client_storage/a3013110282.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ad.doubleclick.net/activity;src=5290727;type=allpa0;cat=nyti-0;rcb=0;ord=1;num=4950351219200;npa=0;auiddc=1303834539.1773410816;u17=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2018%2F11%2F13%2Fnyregion%2Fstatue-of-liberty-torch-ar-ul.html;uaa=arm;uab=64;uafvl=Chromium%3B148.0.7778.216%7CGoogle%2520Chrome%3B148.0.7778.216%7CNot%252FA)Brand%3B99.0.0.0;uamb=0;uam=;uap=macOS;uapv=26.5.1;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe6631v9181657669z877453004za20gzb77453004zd77453004xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tag_exp=0~115616985~115938465~115938469~118131810;epver=2;dc_random=1780964915_XdIsjWBBQAUPh7xBZNHeZycHBUgwDQ3OrA;~oref=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2018%2F11%2F13%2Fnyregion%2Fstatue-of-liberty-torch-ar-ul.html?",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 342,
+    "encodedBodySize": 42,
+    "decodedBodySize": 42,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://c.amazon-adsystem.com/aax2/apstag.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/amazon-adsystem/i"
+  },
+  {
+    "url": "https://c.amazon-adsystem.com/bao-csm/aps-comm/aps_csm.js",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/amazon-adsystem/i"
+  },
+  {
+    "url": "https://cdn.optimizely.com/public/3013110282/s/article_prod.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 124937,
+    "encodedBodySize": 124637,
+    "decodedBodySize": 428549,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://contextual.media.net/bidexchange.js?cid=8CU2553YN&https=1",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/media\\.net/i"
+  },
+  {
+    "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ep2.adtrafficquality.google/sodar/sodar2/254/runner.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://messaging-notifications.api.nytimes.com/svc/message/v1/list/global.json?_=1780964906604",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://messaging-notifications.api.nytimes.com/svc/message/v1/me/notifications.json?_=1780964906603",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://sb.scorecardresearch.com/beacon.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/scorecardresearch/i"
+  },
+  {
+    "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202606020101/pubads_impl.js?cb=31098954",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 193731,
+    "encodedBodySize": 193431,
+    "decodedBodySize": 615842,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 35640,
+    "encodedBodySize": 35340,
+    "decodedBodySize": 112555,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://static.chartbeat.com/js/chartbeat.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/chartbeat/i"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/02/02/sports/olympics/nyt-ar-augmented-reality-guide-1517541633448/nyt-ar-augmented-reality-guide-1517541633448-mediumThreeByTwo440.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 100395,
+    "encodedBodySize": 100095,
+    "decodedBodySize": 100095,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/22/arts/design/bowie-costumes-ar-3d-ul-1521581553549/bowie-costumes-ar-3d-ul-1521581553549-videoLarge-v2.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 96570,
+    "encodedBodySize": 96270,
+    "decodedBodySize": 96270,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/07/20/world/thailand-cave-augmented-reality-ar/thailand-cave-augmented-reality-ar-videoLarge.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 50896,
+    "encodedBodySize": 50596,
+    "decodedBodySize": 50596,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/09/09/fashion/imr-graham-hp-loop-still/imr-graham-hp-loop-still-mediumThreeByTwo378-v2.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 36260,
+    "encodedBodySize": 35960,
+    "decodedBodySize": 35960,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/11/13/nyregion/13Statue/Statue-facebookJumbo.jpg?year=2018&h=549&w=1050&s=4a196595d635049cbbaf477a3aa9311cbe0c2ba86ecd4d971af4891ae63cf3df&k=ZQJBKqZ0VN",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/11/13/nyregion/13Statue/Statue-superJumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/11/13/nyregion/13Statue/Statue-videoSixteenByNineJumbo1600.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/11/13/nyregion/13Statue/Statue-videoSixteenByNineJumbo1600.jpg?year=2018&h=900&w=1600&s=6250818f77f3e2e5423adaa1f839d06006ebb7c9f0870b8031b834c7f47ae8f5&k=ZQJBKqZ0VN&tw=1",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/js/mtr.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 466,
+    "encodedBodySize": 166,
+    "decodedBodySize": 172,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/assets/fb/models/torch_8.glb",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 2558316,
+    "encodedBodySize": 2558016,
+    "decodedBodySize": 2558016,
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "model_asset_extension"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/assets/ui/dn_arrow.png",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/build.js",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 462476,
+    "encodedBodySize": 462176,
+    "decodedBodySize": 2197634,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_1_m.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 309460,
+    "encodedBodySize": 309160,
+    "decodedBodySize": 309160,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_1.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 1646745,
+    "encodedBodySize": 1646445,
+    "decodedBodySize": 1646445,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_2.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 7606680,
+    "encodedBodySize": 7606380,
+    "decodedBodySize": 7606380,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_3.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 10467670,
+    "encodedBodySize": 10467370,
+    "decodedBodySize": 10467370,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_4.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 1464107,
+    "encodedBodySize": 1463807,
+    "decodedBodySize": 1463807,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch_5.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 2587744,
+    "encodedBodySize": 2587444,
+    "decodedBodySize": 2587444,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torch-qr.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 57447,
+    "encodedBodySize": 57147,
+    "decodedBodySize": 57147,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torchnew_1.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 9704193,
+    "encodedBodySize": 9703893,
+    "decodedBodySize": 9703893,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torchnew_2.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 4117421,
+    "encodedBodySize": 4117121,
+    "decodedBodySize": 4117121,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/10/30/ar-liberty/e7d4e3756b95b7774e0e88f085866126b71ae33e/torchnew_3.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 4392270,
+    "encodedBodySize": 4391970,
+    "decodedBodySize": 4391970,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/services/json/sectionfronts/index.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 6731,
+    "encodedBodySize": 6431,
+    "decodedBodySize": 29314,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/services/json/taxonomy/v2/flat.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 7388,
+    "encodedBodySize": 7088,
+    "decodedBodySize": 32677,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://typeface.nyt.com/css/zam5nzz.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 700,
+    "encodedBodySize": 400,
+    "decodedBodySize": 4662,
+    "asset_type": "style",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://typeface.nyt.com/zam5nzz.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 590,
+    "encodedBodySize": 290,
+    "decodedBodySize": 506,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.google-analytics.com/ga.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-WF9QCL2&gtm_auth=28ykelszAvyta5q5YGRVOg&gtm_preview=env-53&gtm_cookies_win=x",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/googletagmanager\\.com/i"
+  },
+  {
+    "url": "https://www.nytimes.com/adx/bin/adxrun.html?jsonp=processAdx&page=www.nytimes.com%2Finteractive%2Fyr%2Fmo%2Fday%2Fnyregion%2Fstatue-of-liberty-torch-ar-ul.html&positions=Inv1%2CInv2%2CInv3%2Cab1%2Cab2%2Cab3%2Cprop1%2Cprop2%2CAnchor%2CBar1%2CADX_CLIENTSIDE&autoconfirm=0&v=3&cpp=0&attributes=nyt5&keywords=Statue+of+Liberty%2CLiberty+Island+(NYC)%2CMuseums%2Cyour-feed-onlyinnewyork&secureClientside=1",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 69462,
+    "encodedBodySize": 69162,
+    "decodedBodySize": 69162,
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html?nytapp=true&forceFallbackMode=true&mode=webgl",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/torch_1_m.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/torch_1.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/torch_2.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/torch_3.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/torch_4.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/torch_5.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/torch_8.glb",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/torch_tiny.png",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/torchnew_1.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/torchnew_2.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/11/13/nyregion/torchnew_3.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/svc/comscore/pvc.html",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 327,
+    "encodedBodySize": 27,
+    "decodedBodySize": 27,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/comscore/i"
+  },
+  {
+    "url": "https://www.nytimes.com/svc/web-products/userinfo-v3.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 455,
+    "encodedBodySize": 155,
+    "decodedBodySize": 155,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/favicon-d2483f10ef688e6f89e23806b9700298.ico",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 1971,
+    "encodedBodySize": 1671,
+    "decodedBodySize": 1648,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/favicon|apple-touch-icon|homescreen|appicon|siteLogo|t_logo|icon-t-logo/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/20190823-143533-mbipe/css/styles.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 87207,
+    "encodedBodySize": 86907,
+    "decodedBodySize": 515219,
+    "asset_type": "style",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-163x30.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 2630,
+    "encodedBodySize": 2330,
+    "decodedBodySize": 2330,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-white-163x30.svg",
+    "source_type": "network_request",
+    "initiatorType": "image",
+    "transferSize": 3744,
+    "encodedBodySize": 3444,
+    "decodedBodySize": 9247,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/js/foundation/lib/underscore/1.6.0.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 13114,
+    "encodedBodySize": 12814,
+    "decodedBodySize": 45471,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/js/foundation/main.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 67787,
+    "encodedBodySize": 67487,
+    "decodedBodySize": 206439,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/js/framework.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 19969,
+    "encodedBodySize": 19669,
+    "decodedBodySize": 64086,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/js/interactive/main.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 115121,
+    "encodedBodySize": 114821,
+    "decodedBodySize": 480474,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/latest/images/sprite/sprite-no-repeat.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 52539,
+    "encodedBodySize": 52239,
+    "decodedBodySize": 208761,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  }
+]

@@ -1,0 +1,2692 @@
+{
+  "sheetsById": {
+    "Canvas": {
+      "staticOverrides": {
+        "byObject": {
+          "Pano / Sequence": {
+            "frameNo": "12"
+          },
+          "Pano / Quality": {
+            "width": "2"
+          },
+          "Pano / Control": {
+            "scale": 0.26455696202531526,
+            "opacity": 1,
+            "left": -73.4177215189874,
+            "top": -48.101265822784775,
+            "visible": true
+          },
+          "Camera": {
+            "zoom": 1,
+            "position": {
+              "x": 0.021480459719896317,
+              "y": 1.1609852313995361,
+              "z": 4.68027400970459
+            },
+            "rotation": {
+              "x": -0.24759380796193742,
+              "y": -0.6062401185696281,
+              "z": 0.02448626191076869
+            },
+            "fov": 12.999999999999998,
+            "targetWeight": 1,
+            "scale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "near": 0.1,
+            "far": 2000
+          },
+          "3DFieldaAnnotations / FlagLeft": {
+            "material": {
+              "color": {
+                "r": 0.8862745098039215,
+                "g": 0.8862745098039215,
+                "b": 0.8862745098039215,
+                "a": 1
+              },
+              "type": "MeshBasicMaterial",
+              "transparent": true,
+              "depthWrite": false,
+              "wireframe": true
+            },
+            "mesh": {
+              "renderOrder": 1
+            }
+          },
+          "3DFieldaAnnotations / FlagRight": {
+            "material": {
+              "color": {
+                "r": 0.8862745098039215,
+                "g": 0.8862745098039215,
+                "b": 0.8862745098039215,
+                "a": 1
+              },
+              "type": "MeshBasicMaterial",
+              "transparent": true,
+              "depthWrite": false,
+              "wireframe": true
+            },
+            "mesh": {
+              "renderOrder": 1
+            }
+          },
+          "3DFieldaAnnotations / LowPolyGoal": {
+            "material": {
+              "type": "MeshBasicMaterial",
+              "color": {
+                "r": 0.8862745098039215,
+                "g": 0.8862745098039215,
+                "b": 0.8862745098039215,
+                "a": 1
+              },
+              "transparent": true,
+              "depthWrite": false
+            },
+            "mesh": {
+              "renderOrder": 1
+            }
+          },
+          "3DFieldaAnnotations / PenaltyPoint": {
+            "material": {
+              "color": {
+                "r": 0.8862745098039215,
+                "g": 0.8862745098039215,
+                "b": 0.8862745098039215,
+                "a": 1
+              },
+              "type": "MeshBasicMaterial",
+              "transparent": true,
+              "depthWrite": false
+            },
+            "mesh": {
+              "renderOrder": 1
+            }
+          },
+          "3DFieldaAnnotations / Plane003": {
+            "material": {
+              "color": {
+                "r": 0.8862745098039215,
+                "g": 0.8862745098039215,
+                "b": 0.8862745098039215,
+                "a": 1
+              },
+              "type": "MeshBasicMaterial",
+              "transparent": true,
+              "depthWrite": false
+            },
+            "mesh": {
+              "renderOrder": 1,
+              "visible": true
+            }
+          },
+          "3DFieldaAnnotations / Plane003_1": {
+            "material": {
+              "color": {
+                "r": 0.8862745098039215,
+                "g": 0.8862745098039215,
+                "b": 0.8862745098039215,
+                "a": 1
+              },
+              "type": "MeshBasicMaterial",
+              "transparent": true,
+              "depthWrite": false,
+              "opacity": 1,
+              "side": "2",
+              "fog": true,
+              "wireframe": false
+            },
+            "mesh": {
+              "renderOrder": 1,
+              "visible": true,
+              "frustumCulled": true,
+              "billboard": {
+                "active": false,
+                "lockX": false,
+                "lockY": false,
+                "lockZ": false
+              }
+            },
+            "position": {
+              "x": 2.8384031446152167,
+              "y": 0.018092483332082937,
+              "z": 0.5613511621371479
+            },
+            "rotation": {
+              "x": -3.141592653589793,
+              "y": 0,
+              "z": -3.141592653589793
+            },
+            "scale": {
+              "x": 1.5479929447174072,
+              "y": 1,
+              "z": 1.9450923204421997
+            }
+          },
+          "Scene / sprite_hide": {
+            "mesh": {
+              "visible": true
+            },
+            "material": {
+              "depthWrite": true
+            }
+          },
+          "Scene / projection_plane": {
+            "mesh": {
+              "visible": true,
+              "renderOrder": 1
+            },
+            "material": {
+              "transparent": true,
+              "depthWrite": false
+            }
+          },
+          "3DFieldaAnnotations / ArrowPlayer_2": {
+            "material": {
+              "color": {
+                "r": 0.9294117647058824,
+                "g": 0.8588235294117647,
+                "b": 0.07450980392156863,
+                "a": 1
+              },
+              "type": "MeshBasicMaterial",
+              "depthWrite": false,
+              "transparent": true,
+              "opacity": 0.9,
+              "side": "2",
+              "fog": true,
+              "wireframe": false
+            },
+            "mesh": {
+              "renderOrder": 1,
+              "visible": true,
+              "frustumCulled": true,
+              "billboard": {
+                "active": false,
+                "lockX": false,
+                "lockY": false,
+                "lockZ": false
+              }
+            },
+            "position": {
+              "x": 3.1147255333825146,
+              "y": 0.018263185396790504,
+              "z": 0.593697431076388
+            },
+            "rotation": {
+              "x": -3.141592653589793,
+              "y": 1.686535205749482,
+              "z": -3.141592653589793
+            },
+            "scale": {
+              "x": 0.3000000979854223,
+              "y": 0.00009999999747378752,
+              "z": 0.3000000979854223
+            }
+          },
+          "3DFieldaAnnotations / ArrowPlayer_1": {
+            "material": {
+              "color": {
+                "r": 0.9294117647058824,
+                "g": 0.8588235294117647,
+                "b": 0.07450980392156863,
+                "a": 1
+              },
+              "type": "MeshBasicMaterial",
+              "transparent": true,
+              "depthWrite": false,
+              "opacity": 0.9,
+              "side": "2",
+              "fog": true,
+              "wireframe": false
+            },
+            "mesh": {
+              "renderOrder": 1,
+              "visible": true,
+              "frustumCulled": true,
+              "billboard": {
+                "active": false,
+                "lockX": false,
+                "lockY": false,
+                "lockZ": false
+              }
+            },
+            "position": {
+              "x": 3.109949052835042,
+              "y": 0.018263185396790504,
+              "z": 0.594371153324987
+            },
+            "rotation": {
+              "x": -3.141592653589793,
+              "y": 1.686535205749482,
+              "z": -3.141592653589793
+            },
+            "scale": {
+              "x": 0.3000000979854223,
+              "y": 0.00009999999747378752,
+              "z": 0.3000000979854223
+            }
+          },
+          "3DFieldaAnnotations / ArrowBall_1": {
+            "material": {
+              "color": {
+                "r": 0.9294117647058824,
+                "g": 0.8588235294117647,
+                "b": 0.07450980392156863,
+                "a": 1
+              },
+              "type": "MeshBasicMaterial",
+              "transparent": true,
+              "depthWrite": false,
+              "opacity": 0.9,
+              "side": "2",
+              "fog": true,
+              "wireframe": false
+            },
+            "mesh": {
+              "renderOrder": 1,
+              "visible": true,
+              "frustumCulled": true,
+              "billboard": {
+                "active": false,
+                "lockX": false,
+                "lockY": false,
+                "lockZ": false
+              }
+            },
+            "position": {
+              "z": 0.28851541144127457,
+              "x": 2.8152112231057864,
+              "y": 0.01826299913227558
+            },
+            "rotation": {
+              "x": 0,
+              "y": -0.30000000000000016,
+              "z": 0
+            },
+            "scale": {
+              "x": 0.15087144076824188,
+              "y": 0.00009999999747378752,
+              "z": 0.011334911920130253
+            }
+          },
+          "3DFieldaAnnotations / ArrowBall_2": {
+            "material": {
+              "color": {
+                "r": 0.9294117647058824,
+                "g": 0.8588235294117647,
+                "b": 0.07450980392156863,
+                "a": 1
+              },
+              "type": "MeshBasicMaterial",
+              "transparent": true,
+              "depthWrite": false,
+              "opacity": 0.9,
+              "side": "0",
+              "fog": true,
+              "wireframe": false
+            },
+            "mesh": {
+              "renderOrder": 1,
+              "visible": true,
+              "frustumCulled": true,
+              "billboard": {
+                "active": false,
+                "lockX": false,
+                "lockY": false,
+                "lockZ": false
+              }
+            },
+            "position": {
+              "z": 0.28881895400047103,
+              "x": 2.819311752249352,
+              "y": 0.01826299913227558
+            },
+            "rotation": {
+              "x": 0,
+              "y": -0.30000000000000016,
+              "z": 0
+            },
+            "scale": {
+              "x": 0.15087144076824188,
+              "y": 0.00009999999747378752,
+              "z": 0.011334911920130253
+            }
+          },
+          "3DFieldaAnnotations / OpenSpace": {
+            "material": {
+              "color": {
+                "r": 0.9294117647058824,
+                "g": 0.8588235294117647,
+                "b": 0.07450980392156863,
+                "a": 1
+              },
+              "type": "MeshBasicMaterial",
+              "transparent": true,
+              "depthWrite": false,
+              "opacity": 0.9,
+              "side": "2",
+              "fog": true,
+              "wireframe": false
+            },
+            "mesh": {
+              "renderOrder": 0,
+              "visible": true,
+              "frustumCulled": true,
+              "billboard": {
+                "active": false,
+                "lockX": false,
+                "lockY": false,
+                "lockZ": false
+              }
+            },
+            "position": {
+              "z": 0.3709091427557523,
+              "x": 3.497214671596429,
+              "y": 0.01899999938905239
+            },
+            "rotation": {
+              "x": -3.141592653589793,
+              "y": 0,
+              "z": -3.141592653589793
+            },
+            "scale": {
+              "x": 0.19661846160888663,
+              "y": 1,
+              "z": 0.2787261450290679
+            }
+          },
+          "Scene / player_mesh_usa_passer": {
+            "material": {
+              "shader": {
+                "uR": 0.35443037974683544,
+                "uG": 0.3734177215189875,
+                "uB": 1,
+                "edgeAmt": 3.1645569620253227
+              }
+            }
+          },
+          "Scene / player_mesh_wales_3": {
+            "material": {
+              "shader": {
+                "uG": 0.06329113924050618,
+                "uB": 0.06329113924050633,
+                "edgeAmt": 16.455696202531655,
+                "uR": 1
+              },
+              "type": "ShaderMaterial",
+              "transparent": false,
+              "depthWrite": true
+            },
+            "rotation": {
+              "z": -0.18756948788420513,
+              "x": -0.08828122580259135,
+              "y": -0.5908558469791728
+            },
+            "mesh": {
+              "visible": true,
+              "renderOrder": 0,
+              "frustumCulled": true,
+              "billboard": {
+                "active": false,
+                "lockX": false,
+                "lockY": false,
+                "lockZ": false
+              }
+            },
+            "position": {
+              "x": 2.848711464655618,
+              "y": 0.06598523259162903,
+              "z": 1.0053998231887817
+            },
+            "scale": {
+              "x": 0.05117767739365598,
+              "y": 0.051177676767110825,
+              "z": 0.05117767739365598
+            }
+          },
+          "Scene / player_mesh_wales_4": {
+            "material": {
+              "shader": {
+                "uG": 0.06329113924050618,
+                "uB": 0.06329113924050633,
+                "edgeAmt": 16.455696202531655
+              }
+            },
+            "mesh": {
+              "visible": true
+            }
+          },
+          "Scene / player_mesh_wales_5": {
+            "material": {
+              "shader": {
+                "uG": 0.06329113924050618,
+                "uB": 0.06329113924050633,
+                "edgeAmt": 16.455696202531655
+              }
+            }
+          },
+          "Scene / player_mesh_wales_back": {
+            "material": {
+              "shader": {
+                "uG": 0.06329113924050618,
+                "uB": 0.06329113924050633,
+                "edgeAmt": 16.455696202531655
+              }
+            }
+          },
+          "Scene / player_mesh_wales_bottom": {
+            "material": {
+              "shader": {
+                "uG": 0.06329113924050618,
+                "uB": 0.06329113924050633,
+                "edgeAmt": 16.455696202531655
+              }
+            }
+          },
+          "Scene / player_mesh_wales_goalkeeper": {
+            "material": {
+              "shader": {
+                "uG": 0.06329113924050618,
+                "uB": 0.06329113924050633,
+                "edgeAmt": 16.455696202531655
+              }
+            }
+          },
+          "Scene / player_mesh_wales_top": {
+            "material": {
+              "shader": {
+                "uG": 0.06329113924050618,
+                "uB": 0.06329113924050633,
+                "edgeAmt": 16.455696202531655
+              }
+            }
+          },
+          "Scene / player_mesh_usa_21": {
+            "material": {
+              "shader": {
+                "edgeAmt": 3.1645569620253227,
+                "uG": 0.3734177215189875,
+                "uR": 0.35443037974683544,
+                "uB": 1
+              },
+              "type": "ShaderMaterial",
+              "transparent": false,
+              "depthWrite": true
+            },
+            "mesh": {
+              "visible": true,
+              "renderOrder": 0,
+              "frustumCulled": true,
+              "billboard": {
+                "active": false,
+                "lockX": false,
+                "lockY": false,
+                "lockZ": false
+              }
+            },
+            "position": {
+              "x": 2.8418347171787173,
+              "y": 0.0644517973527948,
+              "z": 0.7817459556885408
+            },
+            "rotation": {
+              "x": 0,
+              "y": -0.5342983444678828,
+              "z": 0
+            },
+            "scale": {
+              "x": 0.05245655226812567,
+              "y": 0.05245654406273825,
+              "z": 0.05245655226812567
+            }
+          },
+          "Camera Target": {
+            "scale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "position": {
+              "x": 2.6672416779628514,
+              "y": 0,
+              "z": 0.42631823609957076
+            }
+          },
+          "Markers 💬 / pulisic-label-3d": {
+            "opacity": 1,
+            "type": "regular",
+            "position": {
+              "x": 2.517622676002102,
+              "y": 0.01714000759681672,
+              "z": 0.26552962148699466
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            }
+          },
+          "Markers 💬 / weah-label-3d": {
+            "opacity": 1,
+            "type": "regular",
+            "position": {
+              "x": 2.8088417563887247,
+              "y": 0,
+              "z": 0.7966844319751817
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            }
+          },
+          "Markers 💬 / openspace-label-3d": {
+            "opacity": 0,
+            "type": "regular",
+            "position": {
+              "x": 3.555120285964111,
+              "y": 0,
+              "z": 0.27614837540211506
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            }
+          }
+        }
+      },
+      "sequence": {
+        "subUnitsPerUnit": 30,
+        "length": 10.67,
+        "type": "PositionalSequence",
+        "tracksByObject": {
+          "Camera": {
+            "trackData": {
+              "j2UzJLAOAy": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Camera:[\"position\",\"x\"]",
+                "keyframes": [
+                  {
+                    "id": "zHCi82ElNt",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.021480459719896317
+                  },
+                  {
+                    "id": "BlOEz3wvYF",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.021480459719896317
+                  },
+                  {
+                    "id": "HhRnXSrixg",
+                    "position": 2.867,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": -2.46413065365498
+                  },
+                  {
+                    "id": "Mj8HrTl0R9",
+                    "position": 3.567,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": -3.5995374204611945
+                  },
+                  {
+                    "id": "3G14z4Prrq",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.021480459719896317
+                  }
+                ]
+              },
+              "Z-mnf_hK8h": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Camera:[\"position\",\"y\"]",
+                "keyframes": [
+                  {
+                    "id": "sMLPlnwHWe",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1.1609852313995361
+                  },
+                  {
+                    "id": "my-42v4tIy",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1.1609852313995361
+                  },
+                  {
+                    "id": "Jjub4KbTrW",
+                    "position": 2.867,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.7430959010025147
+                  },
+                  {
+                    "id": "4wfboAOXyE",
+                    "position": 3.567,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 6.005279168407818
+                  },
+                  {
+                    "id": "DiSsy2MuOn",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1.1609852313995361
+                  }
+                ]
+              },
+              "Rp5seafBRD": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Camera:[\"position\",\"z\"]",
+                "keyframes": [
+                  {
+                    "id": "v5xoXKO6iw",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 4.68027400970459
+                  },
+                  {
+                    "id": "e-ECMwwdO7",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 4.68027400970459
+                  },
+                  {
+                    "id": "ztCdqGUhvM",
+                    "position": 2.867,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": -0.22951427554829884
+                  },
+                  {
+                    "id": "vXhJz1hVHb",
+                    "position": 3.567,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.31301030616797343
+                  },
+                  {
+                    "id": "xPcDQa2ZlA",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 4.68027400970459
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"position\",\"x\"]": "j2UzJLAOAy",
+              "[\"position\",\"y\"]": "Z-mnf_hK8h",
+              "[\"position\",\"z\"]": "Rp5seafBRD"
+            }
+          },
+          "Pano / Control": {
+            "trackData": {
+              "G4AZBzv7aQ": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Pano / Control:[\"left\"]",
+                "keyframes": [
+                  {
+                    "id": "Y6cc7McK_w",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0.5
+                    ],
+                    "value": -29.24050632911383
+                  },
+                  {
+                    "id": "4QGtZb9wqz",
+                    "position": 0.5,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      0.5,
+                      0.5,
+                      0.5
+                    ],
+                    "value": -31.13053700765386
+                  },
+                  {
+                    "id": "TAnPLsMcJd",
+                    "position": 1,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      0.5,
+                      0.5,
+                      0.5
+                    ],
+                    "value": -36.31988952874068
+                  },
+                  {
+                    "id": "swH_zYbPsr",
+                    "position": 1.5,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      0.5,
+                      0.5,
+                      0.5
+                    ],
+                    "value": -39.35130335612167
+                  },
+                  {
+                    "id": "pX6JcV60mm",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      0.5,
+                      0.5,
+                      0.5
+                    ],
+                    "value": -42.13651950638343
+                  },
+                  {
+                    "id": "YkE8rQxZsn",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": -42.00993722790242
+                  },
+                  {
+                    "id": "S9jrJvBlus",
+                    "position": 6,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      0.5,
+                      0.5,
+                      0.5
+                    ],
+                    "value": -51.89324154568348
+                  },
+                  {
+                    "id": "R6zey82O3H",
+                    "position": 6.5,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      0.5,
+                      0.5,
+                      0.5
+                    ],
+                    "value": -59.421379842109815
+                  },
+                  {
+                    "id": "Hl5p5pcsJ-",
+                    "position": 7,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": -60.089062010995974
+                  },
+                  {
+                    "id": "SDWG07tQnk",
+                    "position": 8,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": -68.72332778730123
+                  },
+                  {
+                    "id": "BJ0yqEyigt",
+                    "position": 8.5,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": -70.22887648025076
+                  }
+                ]
+              },
+              "dRyp2zDqMs": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Pano / Control:[\"scale\"]",
+                "keyframes": [
+                  {
+                    "id": "3CJnZIbJTa",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.31506329113924053
+                  },
+                  {
+                    "id": "Pm4jl5d5mZ",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.31
+                  },
+                  {
+                    "id": "f05jv3WzFa",
+                    "position": 6.7,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.26455696202531526
+                  },
+                  {
+                    "id": "-WgLrceOwG",
+                    "position": 8,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.29
+                  }
+                ]
+              },
+              "bNuLEqDZmK": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Pano / Control:[\"visible\"]",
+                "keyframes": [
+                  {
+                    "id": "H_yrKGnFZ9",
+                    "position": 0.1,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": true
+                  },
+                  {
+                    "id": "MrTyJnc6JG",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": false
+                  },
+                  {
+                    "id": "y5ocgnmnFX",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": true
+                  },
+                  {
+                    "id": "nmzDfUcB28",
+                    "position": 4.967,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": true
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"left\"]": "G4AZBzv7aQ",
+              "[\"scale\"]": "dRyp2zDqMs",
+              "[\"visible\"]": "bNuLEqDZmK"
+            }
+          },
+          "Pano / Sequence": {
+            "trackData": {
+              "dnlylmKeNL": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Pano / Sequence:[\"frameNo\"]",
+                "keyframes": [
+                  {
+                    "id": "1cbY5SHkyb",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "0"
+                  },
+                  {
+                    "id": "hKWGOPCtnt",
+                    "position": 0.5,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "3"
+                  },
+                  {
+                    "id": "gCUkOD3f-s",
+                    "position": 1,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "6"
+                  },
+                  {
+                    "id": "xbC_c-P3CS",
+                    "position": 1.5,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "9"
+                  },
+                  {
+                    "id": "RBggxUsUAK",
+                    "position": 4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "12"
+                  },
+                  {
+                    "id": "3Dqf1q4UQ_",
+                    "position": 4.667,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "15"
+                  },
+                  {
+                    "id": "EQnKYEmU9e",
+                    "position": 5.2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "18"
+                  },
+                  {
+                    "id": "yaM6Z9uemQ",
+                    "position": 5.7,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "21"
+                  },
+                  {
+                    "id": "7DOyiSTHzb",
+                    "position": 6.2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "24"
+                  },
+                  {
+                    "id": "9XWJ-foW0j",
+                    "position": 6.7,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "27"
+                  },
+                  {
+                    "id": "UOnO4fAdtk",
+                    "position": 7.2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "30"
+                  },
+                  {
+                    "id": "fgpvPpoVkB",
+                    "position": 7.7,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "33"
+                  },
+                  {
+                    "id": "BTDLBWQCHP",
+                    "position": 8.2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "36"
+                  },
+                  {
+                    "id": "-bQz43pJ90",
+                    "position": 8.7,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "39"
+                  },
+                  {
+                    "id": "cF6eql-3D6",
+                    "position": 9.2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "42"
+                  },
+                  {
+                    "id": "NCBE-KpU11",
+                    "position": 9.7,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "45"
+                  },
+                  {
+                    "id": "etd20sDqVE",
+                    "position": 10.2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": "48"
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"frameNo\"]": "dnlylmKeNL"
+            }
+          },
+          "Scene / projection_plane": {
+            "trackData": {
+              "P0XTW6ev2T": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Scene / projection_plane:[\"material\",\"shader\",\"opacity\"]",
+                "keyframes": [
+                  {
+                    "id": "YGjmPzWJ2F",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "5BvnnuRK4u",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "Yr7pkQWuKj",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"shader\",\"opacity\"]": "P0XTW6ev2T"
+            }
+          },
+          "3DFieldaAnnotations / OpenSpace": {
+            "trackData": {
+              "IpWn4YsiXo": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "3DFieldaAnnotations / OpenSpace:[\"material\",\"opacity\"]",
+                "keyframes": [
+                  {
+                    "id": "NHEMAzWFng",
+                    "position": 3.067,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "-XFA-9AgwC",
+                    "position": 3.3,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.458846455768322
+                  },
+                  {
+                    "id": "HycJ7_mnY9",
+                    "position": 3.367,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.5
+                  },
+                  {
+                    "id": "yIhOFSJiAU",
+                    "position": 3.9,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.44794336947433244
+                  },
+                  {
+                    "id": "NpiNcIyn42",
+                    "position": 4.1,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"opacity\"]": "IpWn4YsiXo"
+            }
+          },
+          "3DFieldaAnnotations / ArrowBall_2": {
+            "trackData": {
+              "QBcJTZ4QOH": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "3DFieldaAnnotations / ArrowBall_2:[\"material\",\"opacity\"]",
+                "keyframes": [
+                  {
+                    "id": "X_iBJkpfsT",
+                    "position": 3.067,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "CKAAEYHqQt",
+                    "position": 3.267,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.3981736004659773
+                  },
+                  {
+                    "id": "9posm1us3l",
+                    "position": 3.367,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.5
+                  },
+                  {
+                    "id": "fP0pda8rCo",
+                    "position": 3.867,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.49651988894562943
+                  },
+                  {
+                    "id": "pN8Av-exF0",
+                    "position": 4.1,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"opacity\"]": "QBcJTZ4QOH"
+            }
+          },
+          "3DFieldaAnnotations / ArrowPlayer_1": {
+            "trackData": {
+              "DtQUHXij0i": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "3DFieldaAnnotations / ArrowPlayer_1:[\"material\",\"opacity\"]",
+                "keyframes": [
+                  {
+                    "id": "FooUX00WUB",
+                    "position": 3.067,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "PH3CMiZRwq",
+                    "position": 3.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.49048875332741076
+                  },
+                  {
+                    "id": "7T8lNCoJoV",
+                    "position": 3.367,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.5
+                  },
+                  {
+                    "id": "FS7BVgSagn",
+                    "position": 3.933,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.3658749795425163
+                  },
+                  {
+                    "id": "jbuOdJigIM",
+                    "position": 4.1,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"opacity\"]": "DtQUHXij0i"
+            }
+          },
+          "3DFieldaAnnotations / ArrowPlayer_2": {
+            "trackData": {
+              "JOjGXBqY28": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "3DFieldaAnnotations / ArrowPlayer_2:[\"material\",\"opacity\"]",
+                "keyframes": [
+                  {
+                    "id": "yOxtdH5b9H",
+                    "position": 3.067,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "MiW0glf8Y9",
+                    "position": 3.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.8828797559893394
+                  },
+                  {
+                    "id": "qfcFj_gOfq",
+                    "position": 3.367,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.9
+                  },
+                  {
+                    "id": "zZxaRd7aBU",
+                    "position": 3.933,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.6585749631765294
+                  },
+                  {
+                    "id": "rVLCLIacdB",
+                    "position": 4.1,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"opacity\"]": "JOjGXBqY28"
+            }
+          },
+          "3DFieldaAnnotations / ArrowBall_1": {
+            "trackData": {
+              "kqr6s0ONG5": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "3DFieldaAnnotations / ArrowBall_1:[\"material\",\"opacity\"]",
+                "keyframes": [
+                  {
+                    "id": "PsTQvaQTyz",
+                    "position": 3.067,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "SHTd4YgtQN",
+                    "position": 3.267,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.3981736004659773
+                  },
+                  {
+                    "id": "eIMmmOunfA",
+                    "position": 3.367,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.5
+                  },
+                  {
+                    "id": "_9hIU9Qgva",
+                    "position": 3.867,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.4884845327614091
+                  },
+                  {
+                    "id": "O81kDPbhJs",
+                    "position": 4.1,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"opacity\"]": "kqr6s0ONG5"
+            }
+          },
+          "Scene / player_mesh_usa_21": {
+            "trackData": {
+              "S-qS0ByeDN": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Scene / player_mesh_usa_21:[\"material\",\"shader\",\"transitionColor\"]",
+                "keyframes": [
+                  {
+                    "id": "Vz1myLFQmD",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "AP-QiWWMjm",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "5ago--Nhp6",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "tV8roYzja3",
+                    "position": 4.567,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"shader\",\"transitionColor\"]": "S-qS0ByeDN"
+            }
+          },
+          "Scene / player_mesh_usa_passer": {
+            "trackData": {
+              "PTWeV04_DZ": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Scene / player_mesh_usa_passer:[\"material\",\"shader\",\"transitionColor\"]",
+                "keyframes": [
+                  {
+                    "id": "wu3AEFGml8",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "V02y5HkkzQ",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "RAtkuT7tWB",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "_f8fYA0E6V",
+                    "position": 4.567,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"shader\",\"transitionColor\"]": "PTWeV04_DZ"
+            }
+          },
+          "Scene / player_mesh_wales_3": {
+            "trackData": {
+              "lyFUmyMfu2": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Scene / player_mesh_wales_3:[\"material\",\"shader\",\"transitionColor\"]",
+                "keyframes": [
+                  {
+                    "id": "4FWykdMKq-",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "ENR_n6HH7m",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "nCv1AnvhLe",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "hyzSqbNEWf",
+                    "position": 4.567,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"shader\",\"transitionColor\"]": "lyFUmyMfu2"
+            }
+          },
+          "Scene / player_mesh_wales_4": {
+            "trackData": {
+              "ZhbKGlfcHz": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Scene / player_mesh_wales_4:[\"material\",\"shader\",\"transitionColor\"]",
+                "keyframes": [
+                  {
+                    "id": "Ge6MPYeOEj",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "TuVUKDGpwa",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "rwJg_9jOvx",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "mt9YE99F1t",
+                    "position": 4.567,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"shader\",\"transitionColor\"]": "ZhbKGlfcHz"
+            }
+          },
+          "Scene / player_mesh_wales_5": {
+            "trackData": {
+              "3qDcUFj0ME": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Scene / player_mesh_wales_5:[\"material\",\"shader\",\"transitionColor\"]",
+                "keyframes": [
+                  {
+                    "id": "UGGlOuDF9q",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "pKCv5JA1QM",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "MjDIKM2o2P",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "JaATnicBB-",
+                    "position": 4.567,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"shader\",\"transitionColor\"]": "3qDcUFj0ME"
+            }
+          },
+          "Scene / player_mesh_wales_back": {
+            "trackData": {
+              "L0BQ5xAZqL": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Scene / player_mesh_wales_back:[\"material\",\"shader\",\"transitionColor\"]",
+                "keyframes": [
+                  {
+                    "id": "0KOkmtl4j3",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "a-PkCQ5_fH",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "JPZlyGzGi8",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "pyL89yZG-A",
+                    "position": 4.567,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"shader\",\"transitionColor\"]": "L0BQ5xAZqL"
+            }
+          },
+          "Scene / player_mesh_wales_bottom": {
+            "trackData": {
+              "MDW0c25tBY": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Scene / player_mesh_wales_bottom:[\"material\",\"shader\",\"transitionColor\"]",
+                "keyframes": [
+                  {
+                    "id": "eBhGZrUl8-",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "B8OrHpzD-L",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "TUahgNZLpE",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "KJ0gvDG_5D",
+                    "position": 4.567,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"shader\",\"transitionColor\"]": "MDW0c25tBY"
+            }
+          },
+          "Scene / player_mesh_wales_goalkeeper": {
+            "trackData": {
+              "pE3sr_V7HO": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Scene / player_mesh_wales_goalkeeper:[\"material\",\"shader\",\"transitionColor\"]",
+                "keyframes": [
+                  {
+                    "id": "NurDbICwnp",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "pQaLVxWdmt",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "EXVcrSt-po",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "4oww75MWTb",
+                    "position": 4.567,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"shader\",\"transitionColor\"]": "pE3sr_V7HO"
+            }
+          },
+          "Scene / player_mesh_wales_top": {
+            "trackData": {
+              "DAHgmJTfDU": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Scene / player_mesh_wales_top:[\"material\",\"shader\",\"transitionColor\"]",
+                "keyframes": [
+                  {
+                    "id": "Eu81-zm4gV",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "DAMSUKfdNe",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "eGM0sfUEUF",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "h9Pn_FksHW",
+                    "position": 4.567,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"material\",\"shader\",\"transitionColor\"]": "DAHgmJTfDU"
+            }
+          },
+          "Camera Target": {
+            "trackData": {
+              "W7uRY5YjZD": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Camera Target:[\"position\",\"x\"]",
+                "keyframes": [
+                  {
+                    "id": "HS3_KYM0Ac",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 2.63
+                  },
+                  {
+                    "id": "mbRzTdNp5K",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 2.66
+                  },
+                  {
+                    "id": "v-I98CEcqF",
+                    "position": 4.133,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 2.66
+                  },
+                  {
+                    "id": "1zVpmRvHv-",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 2.600000000000001
+                  }
+                ]
+              },
+              "3jI9PEHx0f": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Camera Target:[\"position\",\"y\"]",
+                "keyframes": [
+                  {
+                    "id": "u-otlkHKz2",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "iOUyjgNpVU",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "C7NjfPcpPj",
+                    "position": 4.133,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "pU3iBH6TDb",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              },
+              "B6XpFc8cU0": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Camera Target:[\"position\",\"z\"]",
+                "keyframes": [
+                  {
+                    "id": "8_LbDBV3QA",
+                    "position": 2,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.35434164228725595
+                  },
+                  {
+                    "id": "vjYvdD9O8o",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.48434164228725607
+                  },
+                  {
+                    "id": "lvIS-fMqVc",
+                    "position": 4.133,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.48434164228725607
+                  },
+                  {
+                    "id": "JosTI8nWJu",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0.384341642287256
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"position\",\"x\"]": "W7uRY5YjZD",
+              "[\"position\",\"y\"]": "3jI9PEHx0f",
+              "[\"position\",\"z\"]": "B6XpFc8cU0"
+            }
+          },
+          "Markers 💬 / openspace-label-3d": {
+            "trackData": {
+              "uPvm5qz_bc": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Markers 💬 / openspace-label-3d:[\"opacity\"]",
+                "keyframes": [
+                  {
+                    "id": "aVQVULaPQI",
+                    "position": 3.067,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "-oavPhFyns",
+                    "position": 3.467,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "wABvDAlwqb",
+                    "position": 3.733,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "p8e_uS31Y6",
+                    "position": 3.9,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "ua4d-UGCXK",
+                    "position": 4.1,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"opacity\"]": "uPvm5qz_bc"
+            }
+          },
+          "Markers 💬 / weah-label-3d": {
+            "trackData": {
+              "bxqRjiKMZE": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Markers 💬 / weah-label-3d:[\"opacity\"]",
+                "keyframes": [
+                  {
+                    "id": "hZJ9_fW-lq",
+                    "position": 1.9,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "2T6Ue6z22H",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "Um0hGgyHMa",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "h0IqcbGcF0",
+                    "position": 4.567,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"opacity\"]": "bxqRjiKMZE"
+            }
+          },
+          "Markers 💬 / pulisic-label-3d": {
+            "trackData": {
+              "13N3ZEkYOB": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Markers 💬 / pulisic-label-3d:[\"opacity\"]",
+                "keyframes": [
+                  {
+                    "id": "GkoFT8z9av",
+                    "position": 1.9,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  },
+                  {
+                    "id": "F8yQQ6Tqia",
+                    "position": 2.333,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "OHUU6ZItEq",
+                    "position": 4.4,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 1
+                  },
+                  {
+                    "id": "lZccghxYrb",
+                    "position": 4.567,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"opacity\"]": "13N3ZEkYOB"
+            }
+          }
+        }
+      }
+    }
+  },
+  "definitionVersion": "0.4.0",
+  "revisionHistory": [
+    "fDY7fO9liLj12_3Z",
+    "iVpM6UfbjvbtvmFh",
+    "jtvEZXAeJ0Q2SvTE",
+    "F6dtt5Ho0vWO9drF",
+    "1NRa8TxooLi_67IA",
+    "LkU2FrAGThIvZ1GN",
+    "Qx-0NBT92XOfZpM_",
+    "7F3lfyLAHeTg3G9d",
+    "zS4uQTPVXsWs54wt",
+    "RptsWqLZ51DTBa40",
+    "R1_jQelK9DYgEuxA",
+    "j4YutVJVGxddJceV",
+    "_kfZS8Hyuh2l1neU",
+    "YmIJWXbv4tq4cuVI",
+    "mL2TZomixDXiZ9fE",
+    "DyblYGgMG69lSNsx",
+    "vLTDa-vAp_JlTVK-",
+    "1TuIyHMBvsbVWlPG",
+    "NwpuF9MvPF-gd6UV",
+    "0Y9NgdPiVSBkfRWE",
+    "8hiuKviDafwAZfxu",
+    "w4DfuagNrokSMUcm",
+    "63XnlK-pBg3utWXg",
+    "rUERQcyufJfQnaa9",
+    "3j_JVp4bj-b2BzIQ",
+    "yA8nzIyRuWH68nPv",
+    "70Tuxlk2yVzeqY6u",
+    "1HUneu54RvXQ2w4F",
+    "e7yMORdFi-XhgYYw",
+    "xYmRA1zUFjnbzXWD",
+    "7jsSnAbjv5E1GTCC",
+    "VKzxQowxH0zANobg",
+    "pKSNZagHR9mhKUT6",
+    "Z4tlf5HwfwNNBddQ",
+    "gurQ-IVbsEY8XN_1",
+    "UK2ktJCxkz6JhT2u",
+    "PEJgLN-5c-orP67g",
+    "udlc2cjVaTH4u0Hj",
+    "YH1IuNEd3QB43LKg",
+    "qdnYBj4qN2FDtNJR",
+    "Wcq6N1-KhNkP2bLO",
+    "fWcxd12IWnaK47S3",
+    "S2kZdeAXHvEu-LvV",
+    "tOc-hgrAfQRbWSTe",
+    "UsP3ClkO2ZJ9FGg2",
+    "pxn4KfHnVX-ECwai",
+    "s7gO9WqaKpbyH9IV",
+    "cw0EX0uuyziVA6ML",
+    "hA70NfZ4yMl3KegT",
+    "rE1HT3CUh5jO7bxI"
+  ],
+  "created": "Tue Nov 22 2022, 12:44 AM"
+}

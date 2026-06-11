@@ -1,0 +1,122 @@
+[
+  {
+    "asset_url": "https://www.nytimes.com/2016/01/12/arts/music/david-bowie-dies-at-69.html",
+    "source_types": [
+      "html_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 403,
+    "message": "HTTP 403 Forbidden",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/adx/bin/adxrun.html?jsonp=processAdx&page=www.nytimes.com%2Finteractive%2Fyr%2Fmo%2Fday%2Farts%2Fdesign%2Fbowie-costumes-ar-3d-ul.html&positions=Inv1%2CInv2%2CInv3%2Cab1%2Cab2%2Cab3%2Cprop1%2Cprop2%2CAnchor%2CBar1%2CADX_CLIENTSIDE&autoconfirm=0&v=3&cpp=0&attributes=nyt5&keywords=Bowie%2C+David%2CAugmented+Reality+(Computers)%2CCostumes%2CBrooklyn+Museum&secureClientside=1",
+    "source_types": [
+      "network_request"
+    ],
+    "reason": "robots_txt_disallowed",
+    "discovery_depth": 0,
+    "notes": [
+      "xmlhttprequest"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2018/02/27/arts/music/david-bowie-is-brooklyn-museum-exhibit.html",
+    "source_types": [
+      "html_reference"
+    ],
+    "reason": "unexpected_html_or_block_page",
+    "discovery_depth": 0,
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/_AshesToAshes/AshesToAshes.glb",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/_GoldHands/GoldHands.glb",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/_JumpSuit/JumpSuit.glb",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/_TokyoPop/TokyoPop.glb",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "unexpected_html_or_block_page",
+    "discovery_depth": 0,
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html?forceFallbackMode=1",
+    "source_types": [
+      "html_reference"
+    ],
+    "reason": "unexpected_html_or_block_page",
+    "discovery_depth": 1,
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "notes": [
+      "absolute URL in text"
+    ]
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "asset_url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/chimney_wide.png",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img"
+    ]
+  },
+  {
+    "asset_url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/slide_wide.png",
+    "source_types": [
+      "html_reference",
+      "network_request"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/adx/bin/adxrun.html?jsonp=processAdx&page=www.nytimes.com%2Finteractive%2Fyr%2Fmo%2Fday%2Fus%2Fcarr-fire-ar-ul.html&positions=Inv1%2CInv2%2CInv3%2Cab1%2Cab2%2Cab3%2Cprop1%2Cprop2%2CAnchor%2CBar1%2CADX_CLIENTSIDE&autoconfirm=0&v=3&cpp=0&attributes=nyt5&keywords=Wildfires%2CAugmented+Reality+(Computers)%2CRedding+(Calif)&secureClientside=1",
+    "source_types": [
+      "network_request"
+    ],
+    "reason": "robots_txt_disallowed",
+    "discovery_depth": 0,
+    "notes": [
+      "xmlhttprequest"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2018/08/04/us/bed_webgl-anim-004.glb",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2018/08/04/us/bed_webgl-anim-mobile-005.glb",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "unexpected_html_or_block_page",
+    "discovery_depth": 0,
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2018/08/04/us/chimney_webgl-anim-008.glb",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2018/08/04/us/slide_webgl-anim-023.glb",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  }
+]

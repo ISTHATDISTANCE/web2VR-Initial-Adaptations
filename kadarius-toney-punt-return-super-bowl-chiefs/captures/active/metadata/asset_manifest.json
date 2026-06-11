@@ -1,0 +1,3310 @@
+[
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:44.051Z",
+    "asset_url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-facebookJumbo.jpg?year=2023&h=549&w=1050&s=747dd57a867e44e2d42b78ccf1b94069562325dbc970e4a94a545f84944974be&k=ZQJBKqZ0VN",
+    "final_url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-facebookJumbo.jpg?year=2023&h=549&w=1050&s=747dd57a867e44e2d42b78ccf1b94069562325dbc970e4a94a545f84944974be&k=ZQJBKqZ0VN",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kadarius-toney-punt-return-super-bowl-chiefs-promo-facebookJumbo-9b1e885ee827.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 101491,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:46.035Z",
+    "asset_url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-mediumSquareAt3X.jpg",
+    "final_url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-mediumSquareAt3X.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kadarius-toney-punt-return-super-bowl-chiefs-promo-mediumSquareAt3X-80dd7aab4fa4.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 254419,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:45.856Z",
+    "asset_url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-superJumbo.jpg",
+    "final_url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-superJumbo.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kadarius-toney-punt-return-super-bowl-chiefs-promo-superJumbo-fb4924d8495a.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 392155,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:44.091Z",
+    "asset_url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-videoSixteenByNine3000.jpg?year=2023&h=1690&w=3000&s=ac59f34f625a34add295fe05cc56e42c7c4b0abe27910616071c1846e3371697&k=ZQJBKqZ0VN&tw=1",
+    "final_url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-videoSixteenByNine3000.jpg?year=2023&h=1690&w=3000&s=ac59f34f625a34add295fe05cc56e42c7c4b0abe27910616071c1846e3371697&k=ZQJBKqZ0VN&tw=1",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kadarius-toney-punt-return-super-bowl-chiefs-promo-videoSixteenByNine3000-a7a9e520c68c.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 441428,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:45.998Z",
+    "asset_url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-videoSixteenByNineJumbo1600.jpg",
+    "final_url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-videoSixteenByNineJumbo1600.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kadarius-toney-punt-return-super-bowl-chiefs-promo-videoSixteenByNineJumbo1600-fd0725167ae5.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 356291,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.935Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/build/js/freebird.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/build/js/freebird.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/scripts/freebird-b94deca2306e.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/",
+    "discovery_depth": 0,
+    "file_size": 38,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:44.119Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/build/js/main.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/build/js/main.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/scripts/main-49d06f4c6684.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/",
+    "discovery_depth": 0,
+    "file_size": 112566,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:46.315Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/polyfills.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/polyfills.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/scripts/polyfills-345ef190d0cc.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/",
+    "discovery_depth": 0,
+    "file_size": 41968,
+    "notes": [
+      "absolute URL in text",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:44.117Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/style.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/style.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/metadata/style-27ae1e0058c1.css",
+    "asset_type": "style",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/",
+    "discovery_depth": 0,
+    "file_size": 64707,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:38.917Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/3d_moment_superbowl_2023-0014.glb",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/3d_moment_superbowl_2023-0014.glb",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/models/3d_moment_superbowl_2023-0014-098857832e4c.glb",
+    "asset_type": "model",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 897524,
+    "notes": [
+      "absolute URL in text",
+      "xmlhttprequest",
+      "content_type:model/gltf-binary"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:46.172Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0001_355x867_5471x4229.45d8a2a6.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0001_355x867_5471x4229.45d8a2a6.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0001_355x867_5471x4229.45d8a2a6-7ed6c6c40c9c.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 354812,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:46.098Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0001_355x867_5471x4229.7005d4ca.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0001_355x867_5471x4229.7005d4ca.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0001_355x867_5471x4229.7005d4ca-55b60c100927.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 112474,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:46.447Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0001_355x867_5471x4229.d57638aa.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0001_355x867_5471x4229.d57638aa.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0001_355x867_5471x4229.d57638aa-1bb5f5d38d75.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 647972,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:46.479Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0002_356x861_5474x4225.04c9300a.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0002_356x861_5474x4225.04c9300a.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0002_356x861_5474x4225.04c9300a-2cae4d8c5161.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 359772,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:46.378Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0002_356x861_5474x4225.42546c38.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0002_356x861_5474x4225.42546c38.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0002_356x861_5474x4225.42546c38-c4f61838af8f.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 112906,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:38.890Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0002_356x861_5474x4225.5035e773.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0002_356x861_5474x4225.5035e773.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0002_356x861_5474x4225.5035e773-eab85a0a068d.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 669780,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:46.723Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0003_430x851_5534x4215.4a08f0dc.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0003_430x851_5534x4215.4a08f0dc.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0003_430x851_5534x4215.4a08f0dc-4f76e1892cce.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 365444,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:38.903Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0003_430x851_5534x4215.a1f18edc.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0003_430x851_5534x4215.a1f18edc.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0003_430x851_5534x4215.a1f18edc-eb7ba1eeb2b9.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 682130,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:38.993Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0003_430x851_5534x4215.a5c70af9.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0003_430x851_5534x4215.a5c70af9.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0003_430x851_5534x4215.a5c70af9-2e1ef0aacedb.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 114902,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.072Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0005_445x828_5553x4201.9d85e621.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0005_445x828_5553x4201.9d85e621.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0005_445x828_5553x4201.9d85e621-1f412f90727c.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 692792,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:46.715Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0005_445x828_5553x4201.a066127d.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0005_445x828_5553x4201.a066127d.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0005_445x828_5553x4201.a066127d-8a925aaa499f.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 370874,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:38.996Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0005_445x828_5553x4201.eb6c5cb8.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0005_445x828_5553x4201.eb6c5cb8.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0005_445x828_5553x4201.eb6c5cb8-732dcba392c8.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 116354,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.283Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0007_917x739_5902x4050.2586d689.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0007_917x739_5902x4050.2586d689.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0007_917x739_5902x4050.2586d689-ae8a659c79c8.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 676740,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:46.659Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0007_917x739_5902x4050.3b98e2d1.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0007_917x739_5902x4050.3b98e2d1.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0007_917x739_5902x4050.3b98e2d1-953a6e11cc4c.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 372324,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.147Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0007_917x739_5902x4050.b3418eea.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0007_917x739_5902x4050.b3418eea.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0007_917x739_5902x4050.b3418eea-9c07754ea87f.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 120370,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.284Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0009_1184x695_6108x3978.4b7bfb32.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0009_1184x695_6108x3978.4b7bfb32.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0009_1184x695_6108x3978.4b7bfb32-4c37620e05e3.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 715054,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.367Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0009_1184x695_6108x3978.ab21e750.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0009_1184x695_6108x3978.ab21e750.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0009_1184x695_6108x3978.ab21e750-1893b13b09db.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 124940,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:46.942Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0009_1184x695_6108x3978.ee3d6d09.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0009_1184x695_6108x3978.ee3d6d09.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0009_1184x695_6108x3978.ee3d6d09-2cbd91cba40a.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 390002,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.358Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0011_1367x702_6246x3963.2a60043d.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0011_1367x702_6246x3963.2a60043d.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0011_1367x702_6246x3963.2a60043d-206f6062dd2e.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 125980,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:46.965Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0011_1367x702_6246x3963.3bf1d03f.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0011_1367x702_6246x3963.3bf1d03f.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0011_1367x702_6246x3963.3bf1d03f-d6ab0c4507ea.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 391178,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.434Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0011_1367x702_6246x3963.449aa79f.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0011_1367x702_6246x3963.449aa79f.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0011_1367x702_6246x3963.449aa79f-900462da0dbb.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 718068,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.583Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0013_1143x743_6081x4045.427b5e52.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0013_1143x743_6081x4045.427b5e52.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0013_1143x743_6081x4045.427b5e52-dce2369b2a35.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 696132,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:46.929Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0013_1143x743_6081x4045.b3b5a781.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0013_1143x743_6081x4045.b3b5a781.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0013_1143x743_6081x4045.b3b5a781-7e28f13e28a3.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 378794,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.523Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0013_1143x743_6081x4045.bf0787a8.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0013_1143x743_6081x4045.bf0787a8.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0013_1143x743_6081x4045.bf0787a8-662d2a137570.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 119726,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.495Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0015_933x788_5926x4125.5f389227.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0015_933x788_5926x4125.5f389227.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0015_933x788_5926x4125.5f389227-6aaeb1558439.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 117424,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:47.168Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0015_933x788_5926x4125.b03fddd9.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0015_933x788_5926x4125.b03fddd9.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0015_933x788_5926x4125.b03fddd9-cdc679dd3839.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 371874,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.737Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0015_933x788_5926x4125.fc0c467c.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0015_933x788_5926x4125.fc0c467c.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0015_933x788_5926x4125.fc0c467c-4d2b45d6e92e.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 688514,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:47.159Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0017_798x934_5831x4316.2d7ae216.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0017_798x934_5831x4316.2d7ae216.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0017_798x934_5831x4316.2d7ae216-3c2f118b7792.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 347204,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.768Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0017_798x934_5831x4316.5989e54c.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0017_798x934_5831x4316.5989e54c.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0017_798x934_5831x4316.5989e54c-4fcbf1d40669.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 680594,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.659Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0017_798x934_5831x4316.e99a547c.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0017_798x934_5831x4316.e99a547c.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0017_798x934_5831x4316.e99a547c-c5ecfd990379.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 112696,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.857Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0019_923x1178_5902x4536.0f8b11a1.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0019_923x1178_5902x4536.0f8b11a1.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0019_923x1178_5902x4536.0f8b11a1-e81aa82c5719.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 102994,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:47.109Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0019_923x1178_5902x4536.29ddae52.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0019_923x1178_5902x4536.29ddae52.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0019_923x1178_5902x4536.29ddae52-45ac1b4cea57.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 308866,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.939Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0019_923x1178_5902x4536.6b37f8ca.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0019_923x1178_5902x4536.6b37f8ca.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0019_923x1178_5902x4536.6b37f8ca-3760416ce985.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 590258,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:39.939Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0021_1268x1362_6149x4677.38ed775b.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0021_1268x1362_6149x4677.38ed775b.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0021_1268x1362_6149x4677.38ed775b-498387aa6ff6.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 595248,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.023Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0021_1268x1362_6149x4677.c7044fc3.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0021_1268x1362_6149x4677.c7044fc3.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0021_1268x1362_6149x4677.c7044fc3-9d36a33f17e2.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 104778,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:47.409Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0021_1268x1362_6149x4677.f94bcaff.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0021_1268x1362_6149x4677.f94bcaff.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0021_1268x1362_6149x4677.f94bcaff-959f3a75ed10.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 312524,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.078Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0023_1645x1512_6423x4768.d5f0774b.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0023_1645x1512_6423x4768.d5f0774b.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0023_1645x1512_6423x4768.d5f0774b-f348d56c2213.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 610216,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:47.407Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0023_1645x1512_6423x4768.dbe59c8c.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0023_1645x1512_6423x4768.dbe59c8c.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0023_1645x1512_6423x4768.dbe59c8c-5d29d6d44382.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 321506,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.008Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0023_1645x1512_6423x4768.e416a97e.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0023_1645x1512_6423x4768.e416a97e.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0023_1645x1512_6423x4768.e416a97e-3673d80b4def.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 107144,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:47.478Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0025_1842x1670_6507x4809.02724334.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0025_1842x1670_6507x4809.02724334.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0025_1842x1670_6507x4809.02724334-1b0d525e7971.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 325270,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.221Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0025_1842x1670_6507x4809.30aee309.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0025_1842x1670_6507x4809.30aee309.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0025_1842x1670_6507x4809.30aee309-b12b51696135.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 620026,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.143Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0025_1842x1670_6507x4809.384ecbee.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0025_1842x1670_6507x4809.384ecbee.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0025_1842x1670_6507x4809.384ecbee-878d7e362b24.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 108504,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.165Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0027_2345x1810_6903x4889.96de75db.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0027_2345x1810_6903x4889.96de75db.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0027_2345x1810_6903x4889.96de75db-9829587fe620.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 107610,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.382Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0027_2345x1810_6903x4889.d65a33d2.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0027_2345x1810_6903x4889.d65a33d2.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0027_2345x1810_6903x4889.d65a33d2-0beb9dbbaacb.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 609846,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:47.700Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0027_2345x1810_6903x4889.ea498a91.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0027_2345x1810_6903x4889.ea498a91.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0027_2345x1810_6903x4889.ea498a91-90641405b3fb.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 324740,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:47.660Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0029_2861x2009_7342x5033.46430c85.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0029_2861x2009_7342x5033.46430c85.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0029_2861x2009_7342x5033.46430c85-88c0884b5dae.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 330822,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.301Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0029_2861x2009_7342x5033.85ec4695.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0029_2861x2009_7342x5033.85ec4695.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0029_2861x2009_7342x5033.85ec4695-71e96ec20b37.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 111462,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.397Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0029_2861x2009_7342x5033.f1be307e.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0029_2861x2009_7342x5033.f1be307e.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0029_2861x2009_7342x5033.f1be307e-52711792c8ab.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 621756,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:47.624Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0031_3706x2094_8101x5045.20395d0a.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0031_3706x2094_8101x5045.20395d0a.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0031_3706x2094_8101x5045.20395d0a-eee5b0b83db8.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 289614,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.475Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0031_3706x2094_8101x5045.9933263d.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0031_3706x2094_8101x5045.9933263d.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0031_3706x2094_8101x5045.9933263d-399123c9c311.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 101764,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.567Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0031_3706x2094_8101x5045.a4957966.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0031_3706x2094_8101x5045.a4957966.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0031_3706x2094_8101x5045.a4957966-174b5d3e7092.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 524468,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.570Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0033_4777x2117_9126x5052.98cf5872.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0033_4777x2117_9126x5052.98cf5872.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0033_4777x2117_9126x5052.98cf5872-fefdf9171cf2.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 604672,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:47.900Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0033_4777x2117_9126x5052.d6835d82.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0033_4777x2117_9126x5052.d6835d82.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0033_4777x2117_9126x5052.d6835d82-6b3550aec0fb.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 324508,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.640Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0033_4777x2117_9126x5052.eb4a0bce.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0033_4777x2117_9126x5052.eb4a0bce.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0033_4777x2117_9126x5052.eb4a0bce-16520f5d2d86.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 107742,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:47.887Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0035_5519x2123_9909x5159.302dd290.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0035_5519x2123_9909x5159.302dd290.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0035_5519x2123_9909x5159.302dd290-34615f1fb841.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 325276,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.658Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0035_5519x2123_9909x5159.84060c97.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0035_5519x2123_9909x5159.84060c97.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0035_5519x2123_9909x5159.84060c97-cbc219e2896b.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 109440,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.710Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0035_5519x2123_9909x5159.ba139fcb.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0035_5519x2123_9909x5159.ba139fcb.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0035_5519x2123_9909x5159.ba139fcb-d1136af09918.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 600472,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.808Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0037_5973x2156_10403x5243.0b115352.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0037_5973x2156_10403x5243.0b115352.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0037_5973x2156_10403x5243.0b115352-003056e409e7.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 108794,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:47.837Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0037_5973x2156_10403x5243.61841d19.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0037_5973x2156_10403x5243.61841d19.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0037_5973x2156_10403x5243.61841d19-9850205694f1.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 328570,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.904Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0037_5973x2156_10403x5243.930a7fca.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0037_5973x2156_10403x5243.930a7fca.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0037_5973x2156_10403x5243.930a7fca-580d9b910fda.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 614294,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.897Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0039_6543x2226_11049x5257.4b596b4d.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0039_6543x2226_11049x5257.4b596b4d.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0039_6543x2226_11049x5257.4b596b4d-3fa3ae322b90.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 594746,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:48.122Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0039_6543x2226_11049x5257.5a866ed5.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0039_6543x2226_11049x5257.5a866ed5.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0039_6543x2226_11049x5257.5a866ed5-433573889dd0.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 317270,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.964Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0039_6543x2226_11049x5257.8d84ceca.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0039_6543x2226_11049x5257.8d84ceca.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0039_6543x2226_11049x5257.8d84ceca-e23dc06a811e.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 106562,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.037Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0041_7296x2123_11938x5257.5753ef51.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0041_7296x2123_11938x5257.5753ef51.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0041_7296x2123_11938x5257.5753ef51-86cce8c5ea82.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 574670,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:48.068Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0041_7296x2123_11938x5257.e5c3feac.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0041_7296x2123_11938x5257.e5c3feac.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0041_7296x2123_11938x5257.e5c3feac-deaf4327c151.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 312732,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:40.989Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0041_7296x2123_11938x5257.f6444f40.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0041_7296x2123_11938x5257.f6444f40.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0041_7296x2123_11938x5257.f6444f40-9ae6f7ee8bf1.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 106336,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.109Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0043_8024x1976_12860x5257.6dbf0f61.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0043_8024x1976_12860x5257.6dbf0f61.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0043_8024x1976_12860x5257.6dbf0f61-d8981a31bedc.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 104736,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:48.114Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0043_8024x1976_12860x5257.71e7a2e2.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0043_8024x1976_12860x5257.71e7a2e2.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0043_8024x1976_12860x5257.71e7a2e2-a5db21a2dc69.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 309556,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.156Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0043_8024x1976_12860x5257.d276238d.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0043_8024x1976_12860x5257.d276238d.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0043_8024x1976_12860x5257.d276238d-b08658ca9a7a.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 578856,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.304Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0045_8505x1922_13501x5257.6e82b84b.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0045_8505x1922_13501x5257.6e82b84b.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0045_8505x1922_13501x5257.6e82b84b-733a7257836b.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 588086,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:48.358Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0045_8505x1922_13501x5257.d9d2e284.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0045_8505x1922_13501x5257.d9d2e284.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0045_8505x1922_13501x5257.d9d2e284-3e81073b4415.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 308960,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.369Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0045_8505x1922_13501x5257.fa4bb0e4.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0045_8505x1922_13501x5257.fa4bb0e4.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0045_8505x1922_13501x5257.fa4bb0e4-6023a666edf0.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 102580,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.443Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0047_8632x1937_13660x5257.58bce7e2.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0047_8632x1937_13660x5257.58bce7e2.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0047_8632x1937_13660x5257.58bce7e2-3284e9d19b60.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 593380,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.382Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0047_8632x1937_13660x5257.dfc2406b.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0047_8632x1937_13660x5257.dfc2406b.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0047_8632x1937_13660x5257.dfc2406b-94c8bc37961b.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 103986,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:48.290Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0047_8632x1937_13660x5257.e91749d0.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0047_8632x1937_13660x5257.e91749d0.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0047_8632x1937_13660x5257.e91749d0-a431f4171361.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 311184,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.589Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0049_8686x1923_13729x5257.01a5f2a0.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0049_8686x1923_13729x5257.01a5f2a0.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0049_8686x1923_13729x5257.01a5f2a0-695bceea1bbe.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 611542,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:48.346Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0049_8686x1923_13729x5257.0c941c58.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0049_8686x1923_13729x5257.0c941c58.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0049_8686x1923_13729x5257.0c941c58-96fba37a0c7b.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 318478,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.553Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0049_8686x1923_13729x5257.3d10ec68.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0049_8686x1923_13729x5257.3d10ec68.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0049_8686x1923_13729x5257.3d10ec68-aef818361738.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 103808,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.518Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0051_8694x1884_13744x5257.56e8d848.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0051_8694x1884_13744x5257.56e8d848.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0051_8694x1884_13744x5257.56e8d848-e3e3389cab34.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 105674,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:48.542Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0051_8694x1884_13744x5257.61d26f0c.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0051_8694x1884_13744x5257.61d26f0c.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0051_8694x1884_13744x5257.61d26f0c-3ac29f2faeb7.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 322134,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.781Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0051_8694x1884_13744x5257.9b939c97.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0051_8694x1884_13744x5257.9b939c97.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0051_8694x1884_13744x5257.9b939c97-5a74d00d8db1.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 630710,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:48.558Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0053_8816x1833_13907x5257.36abcf36.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0053_8816x1833_13907x5257.36abcf36.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0053_8816x1833_13907x5257.36abcf36-52162a20f1a9.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 315438,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.781Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0053_8816x1833_13907x5257.71f3b143.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0053_8816x1833_13907x5257.71f3b143.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0053_8816x1833_13907x5257.71f3b143-4cf20c6bb4a9.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 609828,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.658Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0053_8816x1833_13907x5257.eaaae41e.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0053_8816x1833_13907x5257.eaaae41e.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0053_8816x1833_13907x5257.eaaae41e-32ea6fabe390.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 102692,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:48.636Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0055_1224x692_6139x3973.293426c4.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0055_1224x692_6139x3973.293426c4.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0055_1224x692_6139x3973.293426c4-64a8c60fb649.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 720762,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.873Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0055_1224x692_6139x3973.5fccd23f.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0055_1224x692_6139x3973.5fccd23f.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0055_1224x692_6139x3973.5fccd23f-9be49531f03f.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 125402,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:48.831Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0055_1224x692_6139x3973.ea12ba97.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0055_1224x692_6139x3973.ea12ba97.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0055_1224x692_6139x3973.ea12ba97-eff8c3843082.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 391728,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.854Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0057_8233x919_13212x4372.986a8b12.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0057_8233x919_13212x4372.986a8b12.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0057_8233x919_13212x4372.986a8b12-a7c6b62af85b.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 121854,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:48.836Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0057_8233x919_13212x4372.acf6264f.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0057_8233x919_13212x4372.acf6264f.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0057_8233x919_13212x4372.acf6264f-9d374ece54a4.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 381756,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:41.930Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0057_8233x919_13212x4372.ee63c78c.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0057_8233x919_13212x4372.ee63c78c.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0057_8233x919_13212x4372.ee63c78c-14624ffa8c47.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 700850,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.007Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0063_8183x900_13135x4325.66070220.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0063_8183x900_13135x4325.66070220.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0063_8183x900_13135x4325.66070220-84d1efdeaaab.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 120596,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:48.871Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0063_8183x900_13135x4325.730fd88c.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0063_8183x900_13135x4325.730fd88c.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0063_8183x900_13135x4325.730fd88c-138d861d4c5c.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 376828,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.138Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0063_8183x900_13135x4325.cfa7ff8f.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0063_8183x900_13135x4325.cfa7ff8f.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0063_8183x900_13135x4325.cfa7ff8f-a1148c9e8c0d.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 687340,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:49.133Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0069_8017x823_12918x4212.02520ab3.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0069_8017x823_12918x4212.02520ab3.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0069_8017x823_12918x4212.02520ab3-675f5f7eac11.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 387908,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.145Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0069_8017x823_12918x4212.252dbcb3.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0069_8017x823_12918x4212.252dbcb3.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0069_8017x823_12918x4212.252dbcb3-89687ab70486.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 713268,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.205Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0069_8017x823_12918x4212.95c8ff32.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0069_8017x823_12918x4212.95c8ff32.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0069_8017x823_12918x4212.95c8ff32-bf8782303025.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 122468,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.297Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0071_7993x788_12888x4170.4f64fd0b.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0071_7993x788_12888x4170.4f64fd0b.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0071_7993x788_12888x4170.4f64fd0b-010a4c08cd84.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 718068,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.243Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0071_7993x788_12888x4170.d3493406.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0071_7993x788_12888x4170.d3493406.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0071_7993x788_12888x4170.d3493406-ec2ba8626ca2.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 123726,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:49.085Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0071_7993x788_12888x4170.f31c5567.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0071_7993x788_12888x4170.f31c5567.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0071_7993x788_12888x4170.f31c5567-a67caa90c542.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 392120,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.466Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0073_7981x753_12873x4131.28d129a1.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0073_7981x753_12873x4131.28d129a1.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0073_7981x753_12873x4131.28d129a1-5f4d40b0a2fb.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 749664,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.401Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0073_7981x753_12873x4131.c1ff2089.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0073_7981x753_12873x4131.c1ff2089.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0073_7981x753_12873x4131.c1ff2089-e459cd51df65.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 123786,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:49.056Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0073_7981x753_12873x4131.d7905fe7.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0073_7981x753_12873x4131.d7905fe7.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0073_7981x753_12873x4131.d7905fe7-520908506d72.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 395880,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.391Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0075_7977x721_12867x4095.031a1b20.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0075_7977x721_12867x4095.031a1b20.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0075_7977x721_12867x4095.031a1b20-a9fcbe446584.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 124950,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:49.291Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0075_7977x721_12867x4095.404c12e8.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0075_7977x721_12867x4095.404c12e8.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0075_7977x721_12867x4095.404c12e8-fa2e0a316e02.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 399792,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.681Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0075_7977x721_12867x4095.a1e87ef1.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0075_7977x721_12867x4095.a1e87ef1.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0075_7977x721_12867x4095.a1e87ef1-290695c796bb.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 734062,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:49.371Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0077_7951x693_12832x4058.67df2c24.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0077_7951x693_12832x4058.67df2c24.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0077_7951x693_12832x4058.67df2c24-d009a8337b5c.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 395662,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.677Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0077_7951x693_12832x4058.893b82b8.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0077_7951x693_12832x4058.893b82b8.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0077_7951x693_12832x4058.893b82b8-b07e11b4d482.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 745776,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.553Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0077_7951x693_12832x4058.face36d9.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0077_7951x693_12832x4058.face36d9.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0077_7951x693_12832x4058.face36d9-5d5a0a05ea6c.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 127110,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.777Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0079_7888x652_12750x4002.00517d7e.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0079_7888x652_12750x4002.00517d7e.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0079_7888x652_12750x4002.00517d7e-2ab5be4dd6e0.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 128518,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:49.367Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0079_7888x652_12750x4002.3d612128.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0079_7888x652_12750x4002.3d612128.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0079_7888x652_12750x4002.3d612128-76a84a307ef9.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 401010,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.849Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0079_7888x652_12750x4002.a1e7f82e.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0079_7888x652_12750x4002.a1e7f82e.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0079_7888x652_12750x4002.a1e7f82e-ca57b8ee26f9.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 758398,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.764Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0081_7851x610_12701x3945.078fd290.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0081_7851x610_12701x3945.078fd290.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0081_7851x610_12701x3945.078fd290-6a2608d6b6b9.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 129038,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.073Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0081_7851x610_12701x3945.1c3e8b97.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0081_7851x610_12701x3945.1c3e8b97.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0081_7851x610_12701x3945.1c3e8b97-c596f8a682c6.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 762782,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:49.604Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0081_7851x610_12701x3945.9d28f213.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0081_7851x610_12701x3945.9d28f213.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0081_7851x610_12701x3945.9d28f213-831f6746d9e5.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 408496,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:42.928Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0087_7953x457_12826x3782.38f53e8b.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0087_7953x457_12826x3782.38f53e8b.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0087_7953x457_12826x3782.38f53e8b-f625d5f6f9ad.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 135314,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:49.607Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0087_7953x457_12826x3782.50a78313.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0087_7953x457_12826x3782.50a78313.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0087_7953x457_12826x3782.50a78313-6fb189449ca0.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 429956,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.064Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0087_7953x457_12826x3782.c5bba8a5.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0087_7953x457_12826x3782.c5bba8a5.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0087_7953x457_12826x3782.c5bba8a5-eb8970f69176.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 809544,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.217Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0093_8051x371_12953x3701.052db5f5.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0093_8051x371_12953x3701.052db5f5.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0093_8051x371_12953x3701.052db5f5-43e1d536b42f.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 138610,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:49.663Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0093_8051x371_12953x3701.6549aa59.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0093_8051x371_12953x3701.6549aa59.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0093_8051x371_12953x3701.6549aa59-6215c41bc837.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 442724,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.306Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0093_8051x371_12953x3701.bc966e1f.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0093_8051x371_12953x3701.bc966e1f.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0093_8051x371_12953x3701.bc966e1f-a892b903b1cf.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 821750,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.327Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0099_8111x314_13043x3664.51e263be.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0099_8111x314_13043x3664.51e263be.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0099_8111x314_13043x3664.51e263be-079c8cdf3456.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 809102,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:50.111Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0099_8111x314_13043x3664.5e12d44e.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0099_8111x314_13043x3664.5e12d44e.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0099_8111x314_13043x3664.5e12d44e-259f5f96d5bb.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 438334,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.441Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0099_8111x314_13043x3664.98cf6f74.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0099_8111x314_13043x3664.98cf6f74.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0099_8111x314_13043x3664.98cf6f74-24d636e1daa4.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 140230,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:50.130Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0105_8163x303_13115x3667.7452579f.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0105_8163x303_13115x3667.7452579f.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0105_8163x303_13115x3667.7452579f-b2eda178038a.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 445286,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.422Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0105_8163x303_13115x3667.c61ab25e.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0105_8163x303_13115x3667.c61ab25e.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0105_8163x303_13115x3667.c61ab25e-f6db63f5c4e8.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 140386,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.499Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0105_8163x303_13115x3667.cc6f2fda.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0105_8163x303_13115x3667.cc6f2fda.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0105_8163x303_13115x3667.cc6f2fda-089dad7d172e.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 828598,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.579Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0111_8445x275_13489x3677.69f98ca7.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0111_8445x275_13489x3677.69f98ca7.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0111_8445x275_13489x3677.69f98ca7-1ec7a6813424.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 139932,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:50.300Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0111_8445x275_13489x3677.9ad62ce9.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0111_8445x275_13489x3677.9ad62ce9.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0111_8445x275_13489x3677.9ad62ce9-8a3f67e286dd.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 438348,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.741Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0111_8445x275_13489x3677.eff43003.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0111_8445x275_13489x3677.eff43003.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0111_8445x275_13489x3677.eff43003-5062205a97e0.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 808034,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.703Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0117_8815x218_13999x3680.1b0e3321.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0117_8815x218_13999x3680.1b0e3321.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0117_8815x218_13999x3680.1b0e3321-f67cc5bf51f4.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 828432,
+    "notes": [
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.807Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0117_8815x218_13999x3680.346519cf.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0117_8815x218_13999x3680.346519cf.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0117_8815x218_13999x3680.346519cf-124b45598df5.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 142786,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:50.754Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0117_8815x218_13999x3680.6347af70.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0117_8815x218_13999x3680.6347af70.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0117_8815x218_13999x3680.6347af70-0b052d9acd64.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 445004,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:50.782Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0123_9050x197_14336x3708.8b63cb12.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0123_9050x197_14336x3708.8b63cb12.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0123_9050x197_14336x3708.8b63cb12-75a66bee4dac.webp",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 444702,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.835Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0123_9050x197_14336x3708.c34c9342.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0123_9050x197_14336x3708.c34c9342.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0123_9050x197_14336x3708.c34c9342-cbaa816df6e7.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 142716,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:43.906Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0123_9050x197_14336x3708.fe5ab6c4.webp",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0123_9050x197_14336x3708.fe5ab6c4.webp",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/textures/kcp0123_9050x197_14336x3708.fe5ab6c4-284418055b17.webp",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 822806,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "img",
+      "content_type:image/webp"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:50.406Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/data/doc.json",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/data/doc.json",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/data/doc-2ca57204bb43.json",
+    "asset_type": "data",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 5638,
+    "notes": [
+      "absolute URL in text",
+      "content_type:application/json"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:51.079Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/data/models.json",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/data/models.json",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/data/models-b262352029e2.json",
+    "asset_type": "data",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 74,
+    "notes": [
+      "absolute URL in text",
+      "content_type:application/json"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:51.040Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/data/state.json",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/data/state.json",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/data/state-67622d1a5a08.json",
+    "asset_type": "data",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 61570,
+    "notes": [
+      "absolute URL in text",
+      "content_type:application/json"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "timestamp": "2026-06-08T18:45:51.039Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/index.html",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/index.html",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z/html/index-b82fac50b155.html",
+    "asset_type": "html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 504,
+    "notes": [
+      "absolute URL in text",
+      "content_type:text/html"
+    ]
+  }
+]

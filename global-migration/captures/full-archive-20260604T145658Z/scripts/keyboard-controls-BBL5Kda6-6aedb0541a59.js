@@ -1,0 +1,2 @@
+import{y as t}from"./betamax-shared-sTKBl65Y.js";function y({containerRef:e,playState:n,setUserDrivenPlaystate:a}){t(()=>{const t=e.current;if(!t)return;t.setAttribute("tabindex","-1"),t.style.outline="none";const r=e=>{(32===e.keyCode||" "===e.key||"Space"===e.key)&&(e.preventDefault(),"paused"===n.value?a("play",e):a("pause",e))};return t.addEventListener("keydown",r),()=>{t.removeEventListener("keydown",r)}},[e,n,a])}export{y as u};
+//# sourceMappingURL=keyboard-controls-BBL5Kda6.js.map

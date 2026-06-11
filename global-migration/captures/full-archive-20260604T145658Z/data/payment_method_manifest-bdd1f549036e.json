@@ -1,0 +1,5 @@
+
+{
+  "default_applications": ["https://pay.sandbox.google.com/gp/p/web_manifest.json"],
+  "supported_origins": ["https://pay.sandbox.google.com"]
+}

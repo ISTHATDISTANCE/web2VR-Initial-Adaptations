@@ -1,0 +1,50 @@
+{
+  "name": "web2vr-initial-adaptations",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ten WebXR story adaptations packaged for local HTTPS and headset testing.",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "check": "node --check global-migration/webxr-adaptation/tools/build-story-instance.mjs && node --check global-migration/webxr-adaptation/src/main.js && node --check methane-satellite-launch-global-warming/webxr-adaptation/tools/build-story-instance.mjs && node --check methane-satellite-launch-global-warming/webxr-adaptation/src/main.js && node --check kadarius-toney-punt-return-super-bowl-chiefs/webxr-adaptation/tools/build-story-instance.mjs && node --check kadarius-toney-punt-return-super-bowl-chiefs/webxr-adaptation/src/main.js && node --check wales-usmnt-world-cup-goal-pulisic/webxr-adaptation/tools/build-story-instance.mjs && node --check wales-usmnt-world-cup-goal-pulisic/webxr-adaptation/src/main.js && node --check statue-of-liberty-torch-ar-ul/webxr-adaptation/tools/build-story-instance.mjs && node --check statue-of-liberty-torch-ar-ul/webxr-adaptation/src/main.js && node --check carr-fire-ar-ul/webxr-adaptation/tools/build-story-instance.mjs && node --check carr-fire-ar-ul/webxr-adaptation/src/main.js && node --check thai-cave-rescue-ar-ul/webxr-adaptation/tools/build-story-instance.mjs && node --check thai-cave-rescue-ar-ul/webxr-adaptation/src/main.js && node --check bowie-costumes-ar-3d-ul/webxr-adaptation/tools/build-story-instance.mjs && node --check bowie-costumes-ar-3d-ul/webxr-adaptation/src/main.js && node --check is-pluto-a-planet/webxr-adaptation/tools/build-story-instance.mjs && node --check is-pluto-a-planet/webxr-adaptation/src/main.js && node --check polar-vortex-extreme-cold/webxr-adaptation/tools/build-story-instance.mjs && node --check polar-vortex-extreme-cold/webxr-adaptation/src/main.js && python3 -m py_compile https_server.py",
+    "build:all": "npm run build:webxr && npm run build:methane-webxr && npm run build:kadarius-webxr && npm run build:wales-webxr && npm run build:statue-webxr && npm run build:carr-webxr && npm run build:thai-cave-webxr && npm run build:bowie-webxr && npm run build:pluto-webxr && npm run build:polar-webxr",
+    "build:webxr-data": "node global-migration/webxr-adaptation/tools/build-story-instance.mjs",
+    "dev:webxr": "vite --host 127.0.0.1",
+    "build:webxr": "npm run build:webxr-data && vite build global-migration/webxr-adaptation --outDir ../dist-webxr-adaptation --base /global-migration/dist-webxr-adaptation/ --emptyOutDir",
+    "build:methane-webxr-data": "node methane-satellite-launch-global-warming/webxr-adaptation/tools/build-story-instance.mjs",
+    "dev:methane-webxr": "vite --host 127.0.0.1",
+    "build:methane-webxr": "npm run build:methane-webxr-data && vite build methane-satellite-launch-global-warming/webxr-adaptation --outDir ../dist-webxr-adaptation --base /methane-satellite-launch-global-warming/dist-webxr-adaptation/ --emptyOutDir",
+    "build:kadarius-webxr-data": "node kadarius-toney-punt-return-super-bowl-chiefs/webxr-adaptation/tools/build-story-instance.mjs",
+    "dev:kadarius-webxr": "vite --host 127.0.0.1",
+    "build:kadarius-webxr": "npm run build:kadarius-webxr-data && vite build kadarius-toney-punt-return-super-bowl-chiefs/webxr-adaptation --outDir ../dist-webxr-adaptation --base /kadarius-toney-punt-return-super-bowl-chiefs/dist-webxr-adaptation/ --emptyOutDir",
+    "build:wales-webxr-data": "node wales-usmnt-world-cup-goal-pulisic/webxr-adaptation/tools/build-story-instance.mjs",
+    "dev:wales-webxr": "vite --host 127.0.0.1",
+    "build:wales-webxr": "npm run build:wales-webxr-data && vite build wales-usmnt-world-cup-goal-pulisic/webxr-adaptation --outDir ../dist-webxr-adaptation --base /wales-usmnt-world-cup-goal-pulisic/dist-webxr-adaptation/ --emptyOutDir",
+    "build:statue-webxr-data": "node statue-of-liberty-torch-ar-ul/webxr-adaptation/tools/build-story-instance.mjs",
+    "dev:statue-webxr": "vite --host 127.0.0.1",
+    "build:statue-webxr": "npm run build:statue-webxr-data && vite build statue-of-liberty-torch-ar-ul/webxr-adaptation --outDir ../dist-webxr-adaptation --base /statue-of-liberty-torch-ar-ul/dist-webxr-adaptation/ --emptyOutDir",
+    "build:carr-webxr-data": "node carr-fire-ar-ul/webxr-adaptation/tools/build-story-instance.mjs",
+    "dev:carr-webxr": "vite --host 127.0.0.1",
+    "build:carr-webxr": "npm run build:carr-webxr-data && vite build carr-fire-ar-ul/webxr-adaptation --outDir ../dist-webxr-adaptation --base /carr-fire-ar-ul/dist-webxr-adaptation/ --emptyOutDir",
+    "build:thai-cave-webxr-data": "node thai-cave-rescue-ar-ul/webxr-adaptation/tools/build-story-instance.mjs",
+    "dev:thai-cave-webxr": "vite --host 127.0.0.1",
+    "build:thai-cave-webxr": "npm run build:thai-cave-webxr-data && vite build thai-cave-rescue-ar-ul/webxr-adaptation --outDir ../dist-webxr-adaptation --base /thai-cave-rescue-ar-ul/dist-webxr-adaptation/ --emptyOutDir",
+    "build:bowie-webxr-data": "node bowie-costumes-ar-3d-ul/webxr-adaptation/tools/build-story-instance.mjs",
+    "dev:bowie-webxr": "vite --host 127.0.0.1",
+    "build:bowie-webxr": "npm run build:bowie-webxr-data && vite build bowie-costumes-ar-3d-ul/webxr-adaptation --outDir ../dist-webxr-adaptation --base /bowie-costumes-ar-3d-ul/dist-webxr-adaptation/ --emptyOutDir",
+    "build:pluto-webxr-data": "node is-pluto-a-planet/webxr-adaptation/tools/build-story-instance.mjs",
+    "dev:pluto-webxr": "vite --host 127.0.0.1",
+    "build:pluto-webxr": "npm run build:pluto-webxr-data && vite build is-pluto-a-planet/webxr-adaptation --outDir ../dist-webxr-adaptation --base /is-pluto-a-planet/dist-webxr-adaptation/ --emptyOutDir",
+    "build:polar-webxr-data": "node polar-vortex-extreme-cold/webxr-adaptation/tools/build-story-instance.mjs",
+    "dev:polar-webxr": "vite --host 127.0.0.1",
+    "build:polar-webxr": "npm run build:polar-webxr-data && vite build polar-vortex-extreme-cold/webxr-adaptation --outDir ../dist-webxr-adaptation --base /polar-vortex-extreme-cold/dist-webxr-adaptation/ --emptyOutDir",
+    "serve:https": "python3 https_server.py",
+    "serve:https:lan": "python3 https_server.py --lan"
+  },
+  "dependencies": {
+    "three": "^0.184.0",
+    "vite": "^8.0.16"
+  }
+}

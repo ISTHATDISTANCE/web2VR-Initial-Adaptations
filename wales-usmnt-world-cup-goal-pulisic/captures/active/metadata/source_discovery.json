@@ -1,0 +1,3557 @@
+{
+  "input_file": "/Users/lutao/Desktop/web2vr_4/nyt_asset_discovery_wales-usmnt-world-cup-goal-pulisic.json",
+  "output_root": "/Users/lutao/Desktop/web2vr_4/wales-usmnt-world-cup-goal-pulisic/captures/active",
+  "story_url": "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html",
+  "filter_profile": "adaptation",
+  "story_prefixes": [
+    "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/"
+  ],
+  "timestamp": "2026-06-08T22:35:13.551Z",
+  "collector_tool": "nyt-console-collector",
+  "collector_version": "1.0.0",
+  "candidates": [
+    {
+      "url": "https://static01.nyt.com/images/2022/11/21/sports/wales-usmnt-world-cup-goal-pulisic-promo/wales-usmnt-world-cup-goal-pulisic-promo-facebookJumbo.jpg?year=2022&h=549&w=1050&s=0308ef71cfae0d897715819e9e7b939cc42f100c87b4a460be972f37e781e75c&k=ZQJBKqZ0VN",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2022/11/21/sports/wales-usmnt-world-cup-goal-pulisic-promo/wales-usmnt-world-cup-goal-pulisic-promo-mediumSquareAt3X.jpg",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.423Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2022/11/21/sports/wales-usmnt-world-cup-goal-pulisic-promo/wales-usmnt-world-cup-goal-pulisic-promo-superJumbo.jpg",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.423Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2022/11/21/sports/wales-usmnt-world-cup-goal-pulisic-promo/wales-usmnt-world-cup-goal-pulisic-promo-videoSixteenByNine3000.jpg?year=2022&h=1690&w=3000&s=a6e54988b73e516e0c26f2127c954aaedd22479bfee5d860d8d79fb2c0ff3ef4&k=ZQJBKqZ0VN&tw=1",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2022/11/21/sports/wales-usmnt-world-cup-goal-pulisic-promo/wales-usmnt-world-cup-goal-pulisic-promo-videoSixteenByNineJumbo1600.jpg",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.423Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2022/12/18/multimedia/18world-cup-france-argentina-das-1-1b7c/18world-cup-france-argentina-das-1-1b7c-thumbLarge.jpg?quality=75&auto=webp&disable=upscale",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2022/12/18/multimedia/18world-cup-france-argentina-gamer-rory-final-1-0337/18world-cup-france-argentina-gamer-rory-final-1-0337-thumbLarge.jpg?quality=75&auto=webp&disable=upscale",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2022/12/18/multimedia/18world-cup-france-argentina-wrapup-photos-1-1-0254/18world-cup-france-argentina-wrapup-photos-1-1-0254-thumbLarge.jpg?quality=75&auto=webp&disable=upscale",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2026/06/08/world/08wea-quake-tracker-gulf-of-mexico-nytb9peq-index/08wea-quake-tracker-gulf-of-mexico-nytb9peq-index-square640-v48.jpeg?quality=75&auto=webp&disable=upscale&width=350",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/models/monkey.glb",
+      "source_types": [
+        "data_reference"
+      ],
+      "base_urls": [
+        "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/data/models.json"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 1,
+      "discovered_at": "2026-06-08T22:34:29.740Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/build/js/app.html",
+      "source_types": [
+        "script_reference"
+      ],
+      "base_urls": [
+        "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/build/js/main.js"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 1,
+      "discovered_at": "2026-06-08T22:31:27.896Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/build/js/freebird.js",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "link"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/",
+      "matched_rule": "story_asset_prefix",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/build/js/main.js",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "link"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/",
+      "matched_rule": "story_asset_prefix",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/polyfills.js",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/",
+      "matched_rule": "story_asset_prefix",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/sprite-desktop.jpg",
+      "source_types": [
+        "inferred"
+      ],
+      "base_urls": [
+        "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/style.css"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/",
+      "matched_rule": "story_asset_prefix",
+      "discovery_depth": 1,
+      "discovered_at": "2026-06-08T22:31:28.265Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/sprite-mobile.jpg",
+      "source_types": [
+        "inferred"
+      ],
+      "base_urls": [
+        "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/style.css"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/",
+      "matched_rule": "story_asset_prefix",
+      "discovery_depth": 1,
+      "discovered_at": "2026-06-08T22:31:28.265Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/style.css",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "link"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/",
+      "matched_rule": "story_asset_prefix",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0000_0x454_9103x6414.115a8284.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0000_0x454_9103x6414.50363691.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0000_0x454_9103x6414.a0080761.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0001_183x484_9248x6414.21059a78.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0001_183x484_9248x6414.7018102a.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0001_183x484_9248x6414.9629c414.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0002_377x494_9404x6414.677ced30.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0002_377x494_9404x6414.78d63e3d.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0002_377x494_9404x6414.a92a38a1.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0003_569x485_9562x6414.322b5f34.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0003_569x485_9562x6414.ba042d56.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0003_569x485_9562x6414.d10c3695.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0004_727x463_9693x6414.287b1775.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0004_727x463_9693x6414.3190be51.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0004_727x463_9693x6414.6306346b.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0005_1264x362_10138x6382.41e9fc97.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0005_1264x362_10138x6382.c2b71495.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0005_1264x362_10138x6382.e1e44840.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0006_1490x331_10330x6321.4c0bb944.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0006_1490x331_10330x6321.9c15aaca.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0006_1490x331_10330x6321.e426e6f8.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0007_1762x307_10564x6263.7042bd30.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0007_1762x307_10564x6263.7df70a08.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0007_1762x307_10564x6263.ecdf73fd.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0008_1982x301_10756x6229.61c66c4c.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0008_1982x301_10756x6229.78327889.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0008_1982x301_10756x6229.cd7f2507.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0009_2238x306_10981x6206.1fff8124.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0009_2238x306_10981x6206.51bf9db9.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0009_2238x306_10981x6206.ae100275.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0010_2392x334_11114x6211.2bac3401.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0010_2392x334_11114x6211.d9e8c1df.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0010_2392x334_11114x6211.e5ed467f.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0011_2586x384_11285x6236.28f3ad16.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0011_2586x384_11285x6236.991057e9.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0011_2586x384_11285x6236.d8ff8e78.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0012_2816x443_11488x6264.561be50b.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0012_2816x443_11488x6264.7999a560.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0012_2816x443_11488x6264.e0c25e56.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0012INPAINTED_2816x443_11488x6264_color.a069b018.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0012INPAINTED_2816x443_11488x6264_color.c44bab72.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0013_3538x574_12166x6336.89593a7d.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0013_3538x574_12166x6336.bf4c555f.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0013_3538x574_12166x6336.c2372841.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0014_3641x601_12274x6374.04d47789.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0014_3641x601_12274x6374.3aa8135d.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0014_3641x601_12274x6374.e778a0d7.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0015_3712x624_12356x6411.3971ef99.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0015_3712x624_12356x6411.61c41aba.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0015_3712x624_12356x6411.b47a91cc.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0016_3795x636_12456x6414.7c049e9b.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0016_3795x636_12456x6414.d396121a.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0016_3795x636_12456x6414.f31401fd.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0017_4040x629_12724x6414.0cd3646e.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0017_4040x629_12724x6414.7f5aa7a1.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0017_4040x629_12724x6414.ae85eccc.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0018_4290x602_13003x6414.0f55c3fd.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0018_4290x602_13003x6414.1c767e04.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0018_4290x602_13003x6414.c0f721ed.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0019_4503x569_13246x6414.44e50f1f.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0019_4503x569_13246x6414.8f7d3eda.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0019_4503x569_13246x6414.d8a8eeb1.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0020_4674x534_13445x6414.403a96f5.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.424Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0020_4674x534_13445x6414.40edb69b.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0020_4674x534_13445x6414.9eaf7eca.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0021_4813x503_13607x6414.c100c9b9.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0021_4813x503_13607x6414.ecf1743a.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0021_4813x503_13607x6414.f5595270.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0022_4971x465_13793x6414.0284526b.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0022_4971x465_13793x6414.4601393c.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0022_4971x465_13793x6414.ac2c701c.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0023_5123x426_13974x6414.79ad93a5.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0023_5123x426_13974x6414.e4c9b2ab.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0023_5123x426_13974x6414.e571119a.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0024_5740x246_14715x6347.13f09fd8.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0024_5740x246_14715x6347.289b88dc.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0024_5740x246_14715x6347.fca465d3.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0025_5811x210_14802x6323.655c534a.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0025_5811x210_14802x6323.b7e7eef1.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0025_5811x210_14802x6323.e8d1bd7b.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0026_5875x174_14881x6296.21526c9f.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0026_5875x174_14881x6296.24408c2f.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0026_5875x174_14881x6296.adc5723b.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0027_5960x128_14989x6266.6c2c4983.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0027_5960x128_14989x6266.c3416bd7.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0027_5960x128_14989x6266.d591f1d3.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0028_6050x88_15103x6243.37129c12.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0028_6050x88_15103x6243.c1a469b9.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0028_6050x88_15103x6243.d37bf0f0.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0029_6120x57_15194x6229.383bfac5.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0029_6120x57_15194x6229.46da3e08.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0029_6120x57_15194x6229.d5a82950.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0030_6168x34_15259x6219.9169d435.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0030_6168x34_15259x6219.e5c9ccc3.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0030_6168x34_15259x6219.e7d70309.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0031_6207x17_15312x6214.396cfb16.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0031_6207x17_15312x6214.3ca943b4.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0031_6207x17_15312x6214.ba61683f.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0032_6242x4_15359x6212.6eb59e28.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0032_6242x4_15359x6212.a9edeef4.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0032_6242x4_15359x6212.b38a9aca.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0033_6272x0_15397x6212.47213f41.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0033_6272x0_15397x6212.6857eb0d.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0033_6272x0_15397x6212.cf151b36.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0034_6294x0_15424x6214.41abc3ef.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0034_6294x0_15424x6214.482f4c04.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0034_6294x0_15424x6214.59627b98.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0035_6307x18_15427x6217.138c43d2.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0035_6307x18_15427x6217.808348b2.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0035_6307x18_15427x6217.db8efd69.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0036_6305x22_15423x6218.1ab44440.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0036_6305x22_15423x6218.e9629d79.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0036_6305x22_15423x6218.eeac79e5.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0037_6306x25_15421x6219.95cf25d5.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0037_6306x25_15421x6219.d012fbc0.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0037_6306x25_15421x6219.ed4c98c0.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0038_6303x25_15418x6218.05bb2006.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0038_6303x25_15418x6218.1feeeee7.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0038_6303x25_15418x6218.d68c7959.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0039_6302x25_15417x6219.4c62cdb2.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0039_6302x25_15417x6219.6125dee7.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0039_6302x25_15417x6219.90da5b78.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0040_6297x24_15412x6219.aec094ff.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0040_6297x24_15412x6219.c8706764.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0040_6297x24_15412x6219.d949e344.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0041_6292x24_15406x6218.a3609474.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0041_6292x24_15406x6218.b4f91aab.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0041_6292x24_15406x6218.c0239d6e.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0042_6286x23_15398x6216.54e43f92.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0042_6286x23_15398x6216.dee80b86.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0042_6286x23_15398x6216.f080dfa9.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0043_6279x23_15389x6213.4bc36bab.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0043_6279x23_15389x6213.a8214735.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0043_6279x23_15389x6213.e98ff401.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0044_6277x22_15385x6210.42830cf1.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0044_6277x22_15385x6210.56571bd0.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0044_6277x22_15385x6210.e38fb55b.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0045_6304x15_15410x6195.36bfb9b8.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0045_6304x15_15410x6195.7801832b.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0045_6304x15_15410x6195.e6087d07.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0046_6294x15_15392x6184.7c062107.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0046_6294x15_15392x6184.dc0398cc.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0046_6294x15_15392x6184.f823b2a0.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0047_6273x12_15361x6170.534f3dac.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0047_6273x12_15361x6170.ad18d019.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0047_6273x12_15361x6170.e06f8ba3.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0048_6254x8_15332x6155.06f7af3c.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0048_6254x8_15332x6155.123bb6f3.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0048_6254x8_15332x6155.b8915daf.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0049_6239x1_15310x6140.8a3b723e.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0049_6239x1_15310x6140.a30a7449.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0049_6239x1_15310x6140.f4682393.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0050_6227x0_15292x6124.5003ccca.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0050_6227x0_15292x6124.b7880872.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/fbs0050_6227x0_15292x6124.fcd42076.webp",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/FieldAnnotations_USA_Wales2.glb",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/assets/world-cup-main-scene-v1.glb",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/data/doc.json",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/data/models.json",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/data/state.json",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "fetch"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.422Z"
+    },
+    {
+      "url": "https://static01.nytimes.com/newsgraphics/embed-usa-wales/3d-embed/index/fe387c76-0e41-4f1d-ae75-b25c2b9da2d5/index.html",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    },
+    {
+      "url": "https://www.nytimes.com/2022/12/18/sports/soccer/mbappe-world-cup-france-loss.html",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.429Z"
+    },
+    {
+      "url": "https://www.nytimes.com/2022/12/18/sports/soccer/messi-world-cup-win.html",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.429Z"
+    },
+    {
+      "url": "https://www.nytimes.com/2022/12/18/sports/soccer/qatar-world-cup-host.html",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.429Z"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/05/18/world/europe/kylian-mbappe-national-rally-france.html",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.429Z"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/06/05/sports/cycling/bicycle-world-record-lael-wilcox-cycling.html",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.429Z"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/06/08/world/asia/pakistan-heat-wave.html",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.429Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.423Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2026/06/08/world/americas/earthquake-tracker-cuba-gulf-mexico.html",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.429Z"
+    },
+    {
+      "url": "https://www.nytimes.com/u002F/u002Fstatic01.nyt.com/u002Fimages/u002F2026/u002F04/u002F02/u002Fmultimedia/u002F00xp-world-ride-02/u002F00xp-world-ride-02-square640.jpg",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.426Z"
+    },
+    {
+      "url": "https://www.nytimes.com/u002F/u002Fstatic01.nyt.com/u002Fimages/u002F2026/u002F04/u002F02/u002Fmultimedia/u002F00xp-world-ride-02/u002F00xp-world-ride-02-verticalTwoByThree735.jpg",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.426Z"
+    },
+    {
+      "url": "https://www.nytimes.com/u002F/u002Fwww.nytimes.com/u002F2026/u002F05/u002F18/u002Fworld/u002Feurope/u002Fkylian-mbappe-national-rally-france.html",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.426Z"
+    },
+    {
+      "url": "https://www.nytimes.com/u002F/u002Fwww.nytimes.com/u002F2026/u002F06/u002F05/u002Fsports/u002Fcycling/u002Fbicycle-world-record-lael-wilcox-cycling.html",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.426Z"
+    },
+    {
+      "url": "https://www.nytimes.com/u002F/u002Fwww.nytimes.com/u002Finteractive/u002F2022/u002F11/u002F21/u002Fsports/u002Fworld-cup/u002Fwales-usmnt-world-cup-goal-pulisic.html",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.426Z"
+    },
+    {
+      "url": "https://www.nytimes.com/u002Finteractive/u002F2022/u002F11/u002F21/u002Fsports/u002Fworld-cup/u002Fwales-usmnt-world-cup-goal-pulisic.html",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-08T22:31:06.425Z"
+    }
+  ],
+  "notes": [
+    "Collected from the browser page context without reading cookies, localStorage, sessionStorage, credentials, or private browser state.",
+    "Run NYTAssetCollector.export() again after scrolling if the story lazy-loads more assets."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-10T14:32:25.141Z",
+  "phase": "done",
+  "elapsed_ms": 11190,
+  "elapsed": "0m 11s",
+  "discovered": 36,
+  "queued": 0,
+  "active": 0,
+  "processed": 36,
+  "downloaded": 25,
+  "failed": 10,
+  "skipped": 69,
+  "skipped_by_robots": 1,
+  "skipped_by_limits": 0,
+  "skipped_by_relevance": 68,
+  "bytes_downloaded": 11581422,
+  "bytes_downloaded_human": "11.0 MB",
+  "max_depth": 3,
+  "max_candidates": 2000,
+  "output_root": "/Users/lutao/Desktop/web2vr_4/polar-vortex-extreme-cold_20260610T143213Z"
+}

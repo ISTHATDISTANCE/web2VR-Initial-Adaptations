@@ -1,0 +1,182 @@
+name,digit2,digit3,table_name,wdi_income_group,wdi_region,wdi_other_groups,claude_region,continent,pop,gdp_per_cap,fertility_rate
+Afghanistan,AF,AFG,Afghanistan,low_income,south_asia,hipc,south asia,asia,41128771,1673.144189,4.643
+Albania,AL,ALB,Albania,upper_middle_income,europe_central_asia,NA,eastern europe,europe,2775634,16262.66345,1.39
+Algeria,DZ,DZA,Algeria,lower_middle_income,middle_east_north_africa,NA,north africa,africa,44903225,12170.19378,2.889
+Andorra,AD,AND,Andorra,high_income,europe_central_asia,NA,western europe,europe,79824,NA,NA
+Angola,AO,AGO,Angola,lower_middle_income,sub_saharan_africa,NA,central africa,africa,35588987,6523.463613,5.304
+Argentina,AR,ARG,Argentina,upper_middle_income,latin_america_caribbean,NA,latin america,south america,46234830,23834.47312,1.885
+Armenia,AM,ARM,Armenia,upper_middle_income,europe_central_asia,NA,central asia,asia,2780469,15676.32829,1.575
+Australia,AU,AUS,Australia,high_income,east_asia_pacific,NA,oceania,oceania,25978935,57406.17876,1.7
+Austria,AT,AUT,Austria,high_income,europe_central_asia,euro_area,western europe,europe,9042528,63421.20359,1.48
+Azerbaijan,AZ,AZE,Azerbaijan,upper_middle_income,europe_central_asia,NA,central asia,asia,10175016,15927.21015,1.52
+Bahamas,BS,BHS,"Bahamas, The",high_income,latin_america_caribbean,NA,caribbean,north america,409984,33614.73952,1.389
+Bahrain,BH,BHR,Bahrain,high_income,middle_east_north_africa,NA,middle east,asia,1472233,54901.51263,1.811
+Bangladesh,BD,BGD,Bangladesh,lower_middle_income,south_asia,NA,south asia,asia,171186372,6522.555826,1.981
+Barbados,BB,BRB,Barbados,high_income,latin_america_caribbean,NA,caribbean,north america,281635,15304.12928,1.633
+Belarus,BY,BLR,Belarus,upper_middle_income,europe_central_asia,NA,eastern europe,europe,9208701,21928.68576,1.483
+Belgium,BE,BEL,Belgium,high_income,europe_central_asia,euro_area,western europe,europe,11669446,62107.06993,1.6
+Belize,BZ,BLZ,Belize,upper_middle_income,latin_america_caribbean,NA,latin america,north america,405272,9740.070948,2.01
+Benin,BJ,BEN,Benin,lower_middle_income,sub_saharan_africa,hipc,west africa,africa,13352864,3665.193804,4.973
+Bhutan,BT,BTN,Bhutan,lower_middle_income,south_asia,NA,south asia,asia,782455,12795.35177,1.413
+Bolivia,BO,BOL,Bolivia,lower_middle_income,latin_america_caribbean,hipc,latin america,south america,12224110,8885.707639,2.618
+Bosnia and Herzegovina,BA,BIH,Bosnia and Herzegovina,upper_middle_income,europe_central_asia,NA,eastern europe,europe,3233526,18379.5525,1.35
+Botswana,BW,BWA,Botswana,upper_middle_income,sub_saharan_africa,NA,southern africa,africa,2630296,16449.13886,2.791
+Brazil,BR,BRA,Brazil,upper_middle_income,latin_america_caribbean,NA,latin america,south america,215313498,16260.09875,1.641
+Brunei,BN,BRN,Brunei Darussalam,high_income,east_asia_pacific,NA,southeast asia,asia,449002,66347.65806,1.778
+Bulgaria,BG,BGR,Bulgaria,upper_middle_income,europe_central_asia,NA,eastern europe,europe,6465097,29406.57959,1.58
+Burkina Faso,BF,BFA,Burkina Faso,low_income,sub_saharan_africa,hipc,west africa,africa,22673762,2401.228086,4.772
+Burundi,BI,BDI,Burundi,low_income,sub_saharan_africa,hipc,east africa,africa,12889576,787.9427787,5.078
+Cabo Verde,CV,CPV,Cabo Verde,lower_middle_income,sub_saharan_africa,NA,west africa,africa,593149,7014.402518,1.896
+Cambodia,KH,KHM,Cambodia,lower_middle_income,east_asia_pacific,NA,southeast asia,asia,16767842,4805.080743,2.344
+Cameroon,CM,CMR,Cameroon,lower_middle_income,sub_saharan_africa,hipc,central africa,africa,27914536,4071.05347,4.463
+Canada,CA,CAN,Canada,high_income,north_america,NA,NA,north america,38929902,55634.82758,1.43
+Central African Republic,CF,CAF,Central African Republic,low_income,sub_saharan_africa,hipc,central africa,africa,5579144,924.9108953,5.978
+Chad,TD,TCD,Chad,low_income,sub_saharan_africa,hipc,central africa,africa,17723315,1572.973628,6.255
+Chile,CL,CHL,Chile,high_income,latin_america_caribbean,NA,latin america,south america,19603733,29148.24052,1.537
+Colombia,CO,COL,Colombia,upper_middle_income,latin_america_caribbean,NA,latin america,south america,51874024,17586.52504,1.717
+Comoros,KM,COM,Comoros,lower_middle_income,sub_saharan_africa,hipc,east africa,africa,836774,3562.544479,3.978
+Democratic Republic of Congo,CD,COD,NA,NA,NA,NA,central africa,africa,99010212,1184.720486,6.156
+Congo,CG,COG,"Congo, Rep.",lower_middle_income,sub_saharan_africa,hipc,central africa,africa,5970424,4083.093436,4.171
+Costa Rica,CR,CRI,Costa Rica,upper_middle_income,latin_america_caribbean,NA,latin america,north america,5180829,23700.29426,1.533
+Croatia,HR,HRV,Croatia,high_income,europe_central_asia,NA,eastern europe,europe,3854000,36954.43459,1.62
+Cyprus,CY,CYP,Cyprus,high_income,europe_central_asia,euro_area,eastern europe,europe,1251488,48469.41406,1.321
+Czech Republic,CZ,CZE,Czechia,high_income,europe_central_asia,NA,eastern europe,europe,10526073,48418.12385,1.83
+Ivory Coast,CI,CIV,Côte d'Ivoire,lower_middle_income,sub_saharan_africa,hipc,west africa,africa,28160542,5866.495758,4.418
+Denmark,DK,DNK,Denmark,high_income,europe_central_asia,NA,western europe,europe,5903037,69878.93481,1.72
+Djibouti,DJ,DJI,Djibouti,lower_middle_income,middle_east_north_africa,NA,east africa,africa,1120849,5412.674317,2.804
+Dominican Republic,DO,DOM,Dominican Republic,upper_middle_income,latin_america_caribbean,NA,caribbean,north america,11228821,20553.09951,2.273
+Ecuador,EC,ECU,Ecuador,upper_middle_income,latin_america_caribbean,NA,latin america,south america,18001000,11772.52896,2.026
+Egypt,EG,EGY,"Egypt, Arab Rep.",lower_middle_income,middle_east_north_africa,NA,middle east,africa,110990103,13440.61941,2.917
+El Salvador,SV,SLV,El Salvador,upper_middle_income,latin_america_caribbean,NA,latin america,north america,6336392,10140.97276,1.803
+Equatorial Guinea,GQ,GNQ,Equatorial Guinea,upper_middle_income,sub_saharan_africa,NA,central africa,africa,1674908,16254.60193,4.266
+Eritrea,ER,ERI,Eritrea,low_income,sub_saharan_africa,hipc,east africa,africa,3684032,NA,3.867
+Estonia,EE,EST,Estonia,high_income,europe_central_asia,euro_area,eastern europe,europe,1344768,45047.31504,1.61
+Eswatini,SZ,SWZ,Eswatini,lower_middle_income,sub_saharan_africa,NA,southern africa,africa,1201670,10026.79524,2.839
+Ethiopia,ET,ETH,Ethiopia,low_income,sub_saharan_africa,hipc,east africa,africa,123379924,2559.097324,4.159
+Fiji,FJ,FJI,Fiji,upper_middle_income,east_asia_pacific,NA,oceania,oceania,929766,11453.41881,2.475
+Finland,FI,FIN,Finland,high_income,europe_central_asia,euro_area,western europe,europe,5556880,57848.61417,1.46
+France,FR,FRA,France,high_income,europe_central_asia,euro_area,western europe,europe,67935660,53834.7993,1.83
+Gabon,GA,GAB,Gabon,upper_middle_income,sub_saharan_africa,NA,central africa,africa,2388992,15252.56126,3.491
+Gambia,GM,GMB,"Gambia, The",low_income,sub_saharan_africa,hipc,west africa,africa,2705992,2291.404288,4.684
+Georgia,GE,GEO,Georgia,upper_middle_income,europe_central_asia,NA,central asia,asia,3712502,17088.88105,2.081
+Germany,DE,DEU,Germany,high_income,europe_central_asia,euro_area,western europe,europe,84079811,61939.65159,1.58
+Ghana,GH,GHA,Ghana,lower_middle_income,sub_saharan_africa,hipc,west africa,africa,33475870,5981.617642,3.563
+Greece,GR,GRC,Greece,high_income,europe_central_asia,euro_area,western europe,europe,10566531,33018.25442,1.39
+Grenada,GD,GRD,Grenada,upper_middle_income,latin_america_caribbean,NA,caribbean,north america,125438,15104.46454,2.004
+Guatemala,GT,GTM,Guatemala,upper_middle_income,latin_america_caribbean,NA,latin america,north america,17357886,9850.904667,2.395
+Guinea,GN,GIN,Guinea,lower_middle_income,sub_saharan_africa,hipc,west africa,africa,13859341,2913.509484,4.399
+Guinea-Bissau,GW,GNB,Guinea-Bissau,low_income,sub_saharan_africa,hipc,west africa,africa,2105566,2020.854866,4.005
+Guyana,GY,GUY,Guyana,high_income,latin_america_caribbean,hipc,latin america,south america,808726,24193.56647,2.397
+Haiti,HT,HTI,Haiti,lower_middle_income,latin_america_caribbean,hipc,caribbean,north america,11584996,3179.257956,2.814
+Honduras,HN,HND,Honduras,lower_middle_income,latin_america_caribbean,hipc,latin america,north america,10432860,6148.664464,2.363
+Hong Kong,HK,HKG,"Hong Kong SAR, China",high_income,east_asia_pacific,NA,east asia,asia,7346100,66248.81277,0.772
+Hungary,HU,HUN,Hungary,high_income,europe_central_asia,NA,eastern europe,europe,9683505,38643.76206,1.59
+Iceland,IS,ISL,Iceland,high_income,europe_central_asia,NA,western europe,europe,381900,61481.36693,1.82
+India,IN,IND,India,lower_middle_income,south_asia,NA,south asia,asia,1417173173,7367.994665,2.031
+Indonesia,ID,IDN,Indonesia,upper_middle_income,east_asia_pacific,NA,southeast asia,asia,275501339,13086.39242,2.175
+Iraq,IQ,IRQ,Iraq,upper_middle_income,middle_east_north_africa,NA,middle east,asia,44496122,9695.626465,3.496
+Ireland,IE,IRL,Ireland,high_income,europe_central_asia,euro_area,western europe,europe,5086988,114120.5445,1.72
+Israel,IL,ISR,Israel,high_income,middle_east_north_africa,NA,middle east,asia,9550600,46126.64231,3
+Italy,IT,ITA,Italy,high_income,europe_central_asia,euro_area,western europe,europe,58856847,49912.83903,1.25
+Jamaica,JM,JAM,Jamaica,upper_middle_income,latin_america_caribbean,NA,caribbean,north america,2827377,10598.92702,1.352
+Japan,JP,JPN,Japan,high_income,east_asia_pacific,NA,east asia,asia,125124989,44291.98393,1.3
+Jordan,JO,JOR,Jordan,lower_middle_income,middle_east_north_africa,NA,middle east,asia,11285869,10350.48798,2.83
+Kazakhstan,KZ,KAZ,Kazakhstan,upper_middle_income,europe_central_asia,NA,central asia,asia,19621972,28811.87883,3.32
+Kenya,KE,KEN,Kenya,lower_middle_income,sub_saharan_africa,NA,east africa,africa,54027487,5236.612163,3.335
+Kiribati,KI,KIR,Kiribati,lower_middle_income,east_asia_pacific,NA,oceania,oceania,131232,2215.729789,3.304
+South Korea,KR,KOR,"Korea, Rep.",high_income,east_asia_pacific,NA,east asia,asia,51628117,48594.58113,0.808
+Kosovo,XK,XKX,"Kosovo",upper_middle_income,europe_central_asia,NA,eastern europe,europe,1768096,12362.41,1.52
+Kuwait,KW,KWT,Kuwait,high_income,middle_east_north_africa,NA,middle east,asia,4268873,50295.28254,2.11
+Kyrgyzstan,KG,KGZ,Kyrgyz Republic,lower_middle_income,europe_central_asia,hipc,central asia,asia,6803300,5418.074951,2.89
+Laos,LA,LAO,Lao PDR,lower_middle_income,east_asia_pacific,NA,southeast asia,asia,7529475,8658.809039,2.496
+Latvia,LV,LVA,Latvia,high_income,europe_central_asia,euro_area,eastern europe,europe,1883379,36777.89285,1.57
+Lebanon,LB,LBN,Lebanon,lower_middle_income,middle_east_north_africa,NA,middle east,asia,5489739,14330.51563,2.091
+Lesotho,LS,LSO,Lesotho,lower_middle_income,sub_saharan_africa,NA,southern africa,africa,2305825,2470.979775,3.018
+Liberia,LR,LBR,Liberia,low_income,sub_saharan_africa,hipc,west africa,africa,5302681,1570.47438,4.089
+Libya,LY,LBY,Libya,upper_middle_income,middle_east_north_africa,NA,north africa,africa,6812341,22371.38078,2.462
+Lithuania,LT,LTU,Lithuania,high_income,europe_central_asia,euro_area,eastern europe,europe,2833000,46410.06764,1.34
+Luxembourg,LU,LUX,Luxembourg,high_income,europe_central_asia,euro_area,western europe,europe,650774,137947.3439,1.38
+Macao,MO,MAC,"Macao SAR, China",high_income,east_asia_pacific,NA,east asia,asia,695168,73734.08161,1.088
+Madagascar,MG,MDG,Madagascar,low_income,sub_saharan_africa,hipc,east africa,africa,29611714,1635.740148,3.851
+Malawi,MW,MWI,Malawi,low_income,sub_saharan_africa,hipc,east africa,africa,20405317,1645.403715,3.917
+Malaysia,MY,MYS,Malaysia,upper_middle_income,east_asia_pacific,NA,southeast asia,asia,33938221,29139.3705,1.803
+Maldives,MV,MDV,Maldives,upper_middle_income,south_asia,NA,south asia,asia,523787,20698.4259,1.692
+Mali,ML,MLI,Mali,low_income,sub_saharan_africa,hipc,west africa,africa,22593590,2340.019199,5.956
+Malta,MT,MLT,Malta,high_income,middle_east_north_africa,euro_area,western europe,europe,523417,53387.23784,1.14
+Mauritania,MR,MRT,Mauritania,lower_middle_income,sub_saharan_africa,hipc,west africa,africa,4736139,5674.292432,4.398
+Mauritius,MU,MUS,Mauritius,upper_middle_income,sub_saharan_africa,NA,east africa,africa,1262523,23079.06746,1.41
+Mexico,MX,MEX,Mexico,upper_middle_income,latin_america_caribbean,NA,latin america,north america,127504125,21123.67183,1.822
+Micronesia,FM,FSM,"Micronesia, Fed. Sts.",lower_middle_income,east_asia_pacific,NA,oceania,oceania,114164,3664.48684,2.711
+Moldova,MD,MDA,Moldova,upper_middle_income,europe_central_asia,NA,eastern europe,europe,2592477,15121.72433,1.806
+Mongolia,MN,MNG,Mongolia,lower_middle_income,east_asia_pacific,NA,east asia,asia,3398366,12875.62538,2.837
+Montenegro,ME,MNE,Montenegro,upper_middle_income,europe_central_asia,NA,eastern europe,europe,616159,24511.26207,1.75
+Morocco,MA,MAR,Morocco,lower_middle_income,middle_east_north_africa,NA,north africa,africa,37457971,8900.478516,2.328
+Mozambique,MZ,MOZ,Mozambique,low_income,sub_saharan_africa,hipc,east africa,africa,32969518,1359.310603,4.644
+Myanmar,MM,MMR,Myanmar,lower_middle_income,east_asia_pacific,NA,southeast asia,asia,54179306,4539.509365,2.151
+Namibia,NA,NAM,"Namibia",upper_middle_income,sub_saharan_africa,NA,southern africa,africa,2889662,9709.1,3.3
+Nepal,NP,NPL,Nepal,lower_middle_income,south_asia,NA,south asia,asia,30547580,4252.375175,2.029
+Netherlands,NL,NLD,Netherlands,high_income,europe_central_asia,euro_area,western europe,europe,17703090,67693.32643,1.62
+New Zealand,NZ,NZL,New Zealand,high_income,east_asia_pacific,NA,oceania,oceania,5124100,48555.55234,1.64
+Nicaragua,NI,NIC,Nicaragua,lower_middle_income,latin_america_caribbean,hipc,latin america,north america,6948392,6280.922846,2.321
+Niger,NE,NER,Niger,low_income,sub_saharan_africa,hipc,west africa,africa,26207977,1309.286286,6.82
+Nigeria,NG,NGA,Nigeria,lower_middle_income,sub_saharan_africa,NA,west africa,africa,218541212,5431.919211,5.237
+North Macedonia,MK,MKD,North Macedonia,upper_middle_income,europe_central_asia,NA,eastern europe,europe,2057679,19902.81983,1.6
+Norway,NO,NOR,Norway,high_income,europe_central_asia,NA,western europe,europe,5457127,86891.99649,1.55
+Oman,OM,OMN,Oman,high_income,middle_east_north_africa,NA,middle east,asia,4576298,37842.83976,2.623
+Pakistan,PK,PAK,Pakistan,lower_middle_income,south_asia,NA,south asia,asia,235824862,5774.903888,3.47
+Panama,PA,PAN,Panama,high_income,latin_america_caribbean,NA,latin america,north america,4408581,33563.66063,2.325
+Papua New Guinea,PG,PNG,Papua New Guinea,lower_middle_income,east_asia_pacific,NA,oceania,oceania,10142619,4014.285466,3.215
+Paraguay,PY,PRY,Paraguay,upper_middle_income,latin_america_caribbean,NA,latin america,south america,6780744,15091.3251,2.469
+Peru,PE,PER,Peru,upper_middle_income,latin_america_caribbean,NA,latin america,south america,34049588,13830.57026,2.192
+Philippines,PH,PHL,Philippines,lower_middle_income,east_asia_pacific,NA,southeast asia,asia,115559009,8933.133766,2.748
+Poland,PL,POL,Poland,high_income,europe_central_asia,NA,eastern europe,europe,37561599,40462.68871,1.33
+Portugal,PT,PRT,Portugal,high_income,europe_central_asia,euro_area,western europe,europe,10379007,38783.01156,1.38
+Qatar,QA,QAT,Qatar,high_income,middle_east_north_africa,NA,middle east,asia,2695122,102506.1263,1.801
+Romania,RO,ROU,Romania,high_income,europe_central_asia,NA,eastern europe,europe,18956666,37971.05455,1.8
+Russia,RU,RUS,Russian Federation,upper_middle_income,europe_central_asia,NA,eastern europe,europe,143555736,33185.66797,1.493
+Rwanda,RW,RWA,Rwanda,low_income,sub_saharan_africa,hipc,east africa,africa,13776698,2469.002988,3.821
+St. Lucia,LC,LCA,St. Lucia,upper_middle_income,latin_america_caribbean,NA,caribbean,north america,179857,14395.67763,1.399
+St. Vincent and the Grenadines,VC,VCT,St. Vincent and the Grenadines,upper_middle_income,latin_america_caribbean,NA,caribbean,north america,103948,15271.27028,1.797
+Samoa,WS,WSM,Samoa,lower_middle_income,east_asia_pacific,NA,oceania,oceania,222382,6107.162079,3.93
+São Tomé and Príncipe,ST,STP,São Tomé and Principe,lower_middle_income,sub_saharan_africa,hipc,central africa,africa,227380,3864.790929,3.823
+Saudi Arabia,SA,SAU,Saudi Arabia,high_income,middle_east_north_africa,NA,middle east,asia,36408820,51607.01136,2.427
+Senegal,SN,SEN,Senegal,lower_middle_income,sub_saharan_africa,hipc,west africa,africa,17316449,3874.945158,4.387
+Serbia,RS,SRB,NA,NA,NA,NA,eastern europe,europe,6760087,22575.4211,1.48
+Sierra Leone,SL,SLE,Sierra Leone,low_income,sub_saharan_africa,hipc,west africa,africa,8605718,1781.930343,3.978
+Singapore,SG,SGP,Singapore,high_income,east_asia_pacific,NA,southeast asia,asia,5637022,118887.8221,1.12
+Slovakia,SK,SVK,Slovak Republic,high_income,europe_central_asia,euro_area,eastern europe,europe,5431752,37794.99988,1.64
+Slovenia,SI,SVN,Slovenia,high_income,europe_central_asia,euro_area,eastern europe,europe,2108732,46502.09789,1.64
+Solomon Islands,SB,SLB,Solomon Islands,lower_middle_income,east_asia_pacific,NA,oceania,oceania,724273,2645.34556,3.983
+South Africa,ZA,ZAF,South Africa,upper_middle_income,sub_saharan_africa,NA,southern africa,africa,59893885,14717.69407,2.374
+South Sudan,SS,SSD,South Sudan,low_income,sub_saharan_africa,NA,east africa,africa,10913164,NA,4.469
+Spain,ES,ESP,Spain,high_income,europe_central_asia,euro_area,western europe,europe,47615034,43620.60406,1.19
+Sri Lanka,LK,LKA,Sri Lanka,lower_middle_income,south_asia,NA,south asia,asia,22181000,14621.51634,1.99
+Sudan,SD,SDN,Sudan,low_income,sub_saharan_africa,hipc,north africa,africa,46874204,4083.975098,4.457
+Suriname,SR,SUR,Suriname,upper_middle_income,latin_america_caribbean,NA,latin america,south america,618040,16343.58433,2.348
+Sweden,SE,SWE,Sweden,high_income,europe_central_asia,NA,western europe,europe,10486941,63375.04465,1.67
+Switzerland,CH,CHE,Switzerland,high_income,europe_central_asia,NA,western europe,europe,8769741,81603.20731,1.52
+Syria,SY,SYR,Syrian Arab Republic,low_income,middle_east_north_africa,NA,middle east,asia,22125249,NA,2.747
+Taiwan,TW,TWN,NA,NA,NA,NA,east asia,asia,NA,NA,NA
+Tajikistan,TJ,TJK,Tajikistan,lower_middle_income,europe_central_asia,NA,central asia,asia,9952787,4315.032204,3.186
+Tanzania,TZ,TZA,Tanzania,lower_middle_income,sub_saharan_africa,hipc,east africa,africa,65497748,2851.774902,4.726
+Thailand,TH,THA,Thailand,upper_middle_income,east_asia_pacific,NA,southeast asia,asia,71697030,18855.02327,1.331
+East Timor,TL,TLS,NA,NA,NA,NA,southeast asia,asia,1341296,5560.243896,3.149
+Togo,TG,TGO,Togo,low_income,sub_saharan_africa,hipc,west africa,africa,8848699,2351.313774,4.257
+Tonga,TO,TON,Tonga,upper_middle_income,east_asia_pacific,NA,oceania,oceania,106858,6778.503569,3.237
+Trinidad and Tobago,TT,TTO,Trinidad and Tobago,high_income,latin_america_caribbean,NA,caribbean,north america,1531044,25419.54592,1.626
+Tunisia,TN,TUN,Tunisia,lower_middle_income,middle_east_north_africa,NA,north africa,africa,12356117,11471.4562,2.086
+Turkmenistan,TM,TKM,Turkmenistan,upper_middle_income,europe_central_asia,NA,central asia,asia,6430770,NA,2.667
+Turkey,TR,TUR,Türkiye,upper_middle_income,europe_central_asia,NA,middle east,asia,85341241,31637.53054,1.889
+Uganda,UG,UGA,Uganda,low_income,sub_saharan_africa,hipc,east africa,africa,47249585,2478.824101,4.585
+Ukraine,UA,UKR,Ukraine,lower_middle_income,europe_central_asia,NA,eastern europe,europe,38000000,14289.04004,1.16
+United Arab Emirates,AE,ARE,United Arab Emirates,high_income,middle_east_north_africa,NA,middle east,asia,9441129,77272.99942,1.46
+Britain,GB,GBR,United Kingdom,high_income,europe_central_asia,NA,western europe,europe,66971411,52841.63459,1.56
+United States of America,US,USA,United States,high_income,north_america,NA,NA,north america,333287557,70219.47245,1.664
+Uruguay,UY,URY,Uruguay,high_income,latin_america_caribbean,NA,latin america,south america,3422794,25663.41061,1.493
+Uzbekistan,UZ,UZB,Uzbekistan,lower_middle_income,europe_central_asia,NA,central asia,asia,35648100,8607.52745,3.173
+Vanuatu,VU,VUT,Vanuatu,lower_middle_income,east_asia_pacific,NA,oceania,oceania,326740,3090.227958,3.735
+Venezuela,VE,VEN,"Venezuela, RB",low_income,latin_america_caribbean,NA,latin america,south america,28301696,NA,2.211
+Vietnam,VN,VNM,Viet Nam,lower_middle_income,east_asia_pacific,NA,southeast asia,asia,98186856,11727.79622,1.944
+Yemen,YE,YEM,NA,NA,NA,NA,middle east,asia,33696614,NA,3.795
+Zambia,ZM,ZMB,Zambia,lower_middle_income,sub_saharan_africa,hipc,east africa,africa,20017675,3627.531178,4.308
+Zimbabwe,ZW,ZWE,Zimbabwe,lower_middle_income,sub_saharan_africa,NA,east africa,africa,16320537,2333.973632,3.491

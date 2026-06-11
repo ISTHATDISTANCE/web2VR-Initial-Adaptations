@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-09T00:29:48.030Z",
+  "phase": "done",
+  "elapsed_ms": 23234,
+  "elapsed": "0m 23s",
+  "discovered": 30,
+  "queued": 0,
+  "active": 0,
+  "processed": 30,
+  "downloaded": 16,
+  "failed": 13,
+  "skipped": 81,
+  "skipped_by_robots": 1,
+  "skipped_by_limits": 0,
+  "skipped_by_relevance": 80,
+  "bytes_downloaded": 45728651,
+  "bytes_downloaded_human": "43.6 MB",
+  "max_depth": 3,
+  "max_candidates": 2000,
+  "output_root": "/Users/lutao/Desktop/web2vr_4/statue-of-liberty-torch-ar-ul_20260609T002924Z"
+}

@@ -1,0 +1,3606 @@
+[
+  {
+    "url": "https://5290727.fls.doubleclick.net/activityi;src=5290727;type=allpa0;cat=nyti-0;rcb=10;ord=1;num=2365889758807;npa=0;auiddc=1303834539.1773410816;u17=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2023%2F02%2F13%2Fsports%2Ffootball%2Fkadarius-toney-punt-return-super-bowl-chiefs.html;u5=;u18=sub;uaa=arm;uab=64;uafvl=Chromium%3B148.0.7778.216%7CGoogle%2520Chrome%3B148.0.7778.216%7CNot%252FA)Brand%3B99.0.0.0;uamb=0;uam=;uap=macOS;uapv=26.5.1;uaw=0;pscdl=noapi;frm=0;gpp=DBABLA~BVQqAAAAAABo.QA;gpp_sid=7;_tu=KJA;gtm=45fe6631h1v9181657669z872703797za20gzb72703797zd72703797xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tag_exp=0~115938466~115938468~118131810~118228215~119027224;epver=2;dc_random=1780944223_EnkSx3I3p_Ez5lwF01jiP27_Dg2GpAQecA;_dc_test=1;~oref=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2023%2F02%2F13%2Fsports%2Ffootball%2Fkadarius-toney-punt-return-super-bowl-chiefs.html?",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 908,
+    "encodedBodySize": 608,
+    "decodedBodySize": 1104,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://6a671d0e2eb63f87a06abfaffafb7176.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 3421,
+    "encodedBodySize": 3121,
+    "decodedBodySize": 7404,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2023%2F02%2F13%2Fsports%2Ffootball%2Fkadarius-toney-punt-return-super-bowl-chiefs.html&caller_id=nyt-vi&jkcb=1780944222695&referrer=&sourceApp=nyt-vi",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://a1.nyt.com/analytics/comscore-streaming.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 19017,
+    "encodedBodySize": 18717,
+    "decodedBodySize": 105675,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/comscore/i"
+  },
+  {
+    "url": "https://a1.nyt.com/analytics/show-ads.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 365,
+    "encodedBodySize": 65,
+    "decodedBodySize": 45,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[/?&_.-])(gpt|pubads|adslot|apstag|aps_csm|show-ads|grumi|partnerpixels|tqsmartpixel|gtm|rum|err_rep|uwt)([/?&_.=-]|$)/i"
+  },
+  {
+    "url": "https://ad.doubleclick.net/activity;src=5290727;type=allpa0;cat=nyti-0;rcb=10;ord=1;num=2365889758807;npa=0;auiddc=1303834539.1773410816;u17=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2023%2F02%2F13%2Fsports%2Ffootball%2Fkadarius-toney-punt-return-super-bowl-chiefs.html;u5=;u18=sub;uaa=arm;uab=64;uafvl=Chromium%3B148.0.7778.216%7CGoogle%2520Chrome%3B148.0.7778.216%7CNot%252FA)Brand%3B99.0.0.0;uamb=0;uam=;uap=macOS;uapv=26.5.1;uaw=0;pscdl=noapi;frm=0;gpp=DBABLA~BVQqAAAAAABo.QA;gpp_sid=7;_tu=KJA;gtm=45fe6631h1v9181657669z872703797za20gzb72703797zd72703797xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tag_exp=0~115938466~115938468~118131810~118228215~119027224;epver=2;dc_random=1780944223_EnkSx3I3p_Ez5lwF01jiP27_Dg2GpAQecA;~oref=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2023%2F02%2F13%2Fsports%2Ffootball%2Fkadarius-toney-punt-return-super-bowl-chiefs.html?",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 342,
+    "encodedBodySize": 42,
+    "decodedBodySize": 42,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=163427",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/pubmatic/i"
+  },
+  {
+    "url": "https://cdn.brandmetrics.com/scripts/bundle/65568.js?sid=4486dfe2-780e-4dfa-a60a-2a948887658f&toploc=www.nytimes.com",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/brandmetrics/i"
+  },
+  {
+    "url": "https://cdn.brandmetrics.com/tag/85a1ebf79602421aa1c2c2f24d32cb6c/nyt.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/brandmetrics/i"
+  },
+  {
+    "url": "https://collector.brandmetrics.com/c.js?siteid=4486dfe2-780e-4dfa-a60a-2a948887658f&toploc=www.nytimes.com&ms=-%3Bdecb7d4e8a55445a8ad0da8d7970cb34%3B138557005939%3A7268221600%2C34%3Bdecb7d4e8a55445a8ad0da8d7970cb34%2C34%7C&rnd=2306890",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/brandmetrics/i"
+  },
+  {
+    "url": "https://dd.nytimes.com/tags.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ep2.adtrafficquality.google/sodar/sodar2/254/runner.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://eus.rubiconproject.com/usync.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://js-sec.indexww.com/um/ixmatch.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://platform.iteratehq.com/loader.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/survey-prod|iteratehq/i"
+  },
+  {
+    "url": "https://platform.iteratehq.com/match-prod-bc547e1a55b71c8b82fa.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/survey-prod|iteratehq/i"
+  },
+  {
+    "url": "https://samizdat-graphql.nytimes.com/graphql/v2?operationName=RecirculationQuery&variables=%7B%22assetUri%22%3A%22nyt%3A%2F%2Finteractive%2Fc10686ca-8218-5e4d-bc9c-93ece14f0ef6%22%2C%22deviceType%22%3A%22DESKTOP%22%2C%22ids%22%3A%5B%22nyt%3A%2F%2Flegacycollection%2Fe4faf60b-6ec5-5421-8168-3f99ac26af54%22%2C%22nyt%3A%2F%2Flegacycollection%2Fb2f8e7a6-c0a1-55be-bd3d-e0a7fdfce7de%22%5D%2C%22originalReferrer%22%3Anull%2C%22referrer%22%3A%22https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2023%2F02%2F13%2Fsports%2Ffootball%2Fkadarius-toney-punt-return-super-bowl-chiefs.html%22%2C%22reorderSurface%22%3A%22eos-reordering%22%2C%22sectionName%22%3A%22nfl%22%2C%22url%22%3A%22https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2023%2F02%2F13%2Fsports%2Ffootball%2Fkadarius-toney-punt-return-super-bowl-chiefs.html%22%2C%22compId%22%3A%22end-of-story%22%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%2253f0ada8a3077c42ad7f2c72eb1a42368d5964d178eb2ed75a9e10ef7ddc9dae%22%7D%7D",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 35518,
+    "encodedBodySize": 35218,
+    "decodedBodySize": 186183,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/recirculation/i"
+  },
+  {
+    "url": "https://sb.scorecardresearch.com/cs/3005403/beacon.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/scorecardresearch/i"
+  },
+  {
+    "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202606020101/pubads_impl.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 193731,
+    "encodedBodySize": 193431,
+    "decodedBodySize": 615842,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 35640,
+    "encodedBodySize": 35340,
+    "decodedBodySize": 112541,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://static.chartbeat.com/js/chartbeat_video.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/chartbeat/i"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-facebookJumbo.jpg?year=2023&h=549&w=1050&s=747dd57a867e44e2d42b78ccf1b94069562325dbc970e4a94a545f84944974be&k=ZQJBKqZ0VN",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-mediumSquareAt3X.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-superJumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-videoSixteenByNine3000.jpg?year=2023&h=1690&w=3000&s=ac59f34f625a34add295fe05cc56e42c7c4b0abe27910616071c1846e3371697&k=ZQJBKqZ0VN&tw=1",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2023/02/13/sports/kadarius-toney-punt-return-super-bowl-chiefs-promo/kadarius-toney-punt-return-super-bowl-chiefs-promo-videoSixteenByNineJumbo1600.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/02/10/multimedia/10cul-sb-halftime-people-02-qwzc/10cul-sb-halftime-people-02-qwzc-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 29534,
+    "encodedBodySize": 29234,
+    "decodedBodySize": 29234,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/02/11/arts/11cul-olympics-tirico/11cul-olympics-tirico-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 26406,
+    "encodedBodySize": 26106,
+    "decodedBodySize": 26106,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/02/15/multimedia/15xp-tillman-jplt/15xp-tillman-jplt-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 26396,
+    "encodedBodySize": 26096,
+    "decodedBodySize": 26096,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/03/06/multimedia/04Holtz-hcwm-print3/04Holtz-hcwm-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 28744,
+    "encodedBodySize": 28444,
+    "decodedBodySize": 28444,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/03/10/multimedia/10Snell-vpfc/10Snell-vpfc-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 72510,
+    "encodedBodySize": 72210,
+    "decodedBodySize": 72210,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/05/21/t-magazine/27tmag-studio-supple-slide-VWJV/27tmag-studio-supple-slide-VWJV-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 47484,
+    "encodedBodySize": 47184,
+    "decodedBodySize": 47184,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/05/28/multimedia/00trav-lisbon-mzbk/00trav-lisbon-mzbk-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 35110,
+    "encodedBodySize": 34810,
+    "decodedBodySize": 34810,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/06/02/multimedia/02amplifier-nl-thmj/02amplifier-nl-thmj-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 23708,
+    "encodedBodySize": 23408,
+    "decodedBodySize": 23408,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/models/monkey.glb",
+    "source_type": "data_reference",
+    "source_types": [
+      "data_reference"
+    ],
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/build/js/app.html",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/build/js/freebird.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/build/js/main.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/polyfills.js",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "script",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/sprite-desktop.jpg",
+    "source_type": "inferred",
+    "source_types": [
+      "inferred"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/sprite-mobile.jpg",
+    "source_type": "inferred",
+    "source_types": [
+      "inferred"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/style.css",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "style",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/3d_moment_superbowl_2023-0014.glb",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 824968,
+    "encodedBodySize": 824668,
+    "decodedBodySize": 897524,
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "model_asset_extension"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0001_355x867_5471x4229.45d8a2a6.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0001_355x867_5471x4229.7005d4ca.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0001_355x867_5471x4229.d57638aa.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0002_356x861_5474x4225.04c9300a.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0002_356x861_5474x4225.42546c38.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0002_356x861_5474x4225.5035e773.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 670080,
+    "encodedBodySize": 669780,
+    "decodedBodySize": 669780,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0003_430x851_5534x4215.4a08f0dc.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0003_430x851_5534x4215.a1f18edc.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 682430,
+    "encodedBodySize": 682130,
+    "decodedBodySize": 682130,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0003_430x851_5534x4215.a5c70af9.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 115202,
+    "encodedBodySize": 114902,
+    "decodedBodySize": 114902,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0005_445x828_5553x4201.9d85e621.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 693092,
+    "encodedBodySize": 692792,
+    "decodedBodySize": 692792,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0005_445x828_5553x4201.a066127d.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0005_445x828_5553x4201.eb6c5cb8.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 116654,
+    "encodedBodySize": 116354,
+    "decodedBodySize": 116354,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0007_917x739_5902x4050.2586d689.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 677040,
+    "encodedBodySize": 676740,
+    "decodedBodySize": 676740,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0007_917x739_5902x4050.3b98e2d1.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0007_917x739_5902x4050.b3418eea.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 120670,
+    "encodedBodySize": 120370,
+    "decodedBodySize": 120370,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0009_1184x695_6108x3978.4b7bfb32.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 715354,
+    "encodedBodySize": 715054,
+    "decodedBodySize": 715054,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0009_1184x695_6108x3978.ab21e750.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 125240,
+    "encodedBodySize": 124940,
+    "decodedBodySize": 124940,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0009_1184x695_6108x3978.ee3d6d09.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0011_1367x702_6246x3963.2a60043d.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 126280,
+    "encodedBodySize": 125980,
+    "decodedBodySize": 125980,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0011_1367x702_6246x3963.3bf1d03f.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0011_1367x702_6246x3963.449aa79f.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 718368,
+    "encodedBodySize": 718068,
+    "decodedBodySize": 718068,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0013_1143x743_6081x4045.427b5e52.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 696432,
+    "encodedBodySize": 696132,
+    "decodedBodySize": 696132,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0013_1143x743_6081x4045.b3b5a781.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0013_1143x743_6081x4045.bf0787a8.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 120026,
+    "encodedBodySize": 119726,
+    "decodedBodySize": 119726,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0015_933x788_5926x4125.5f389227.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 117724,
+    "encodedBodySize": 117424,
+    "decodedBodySize": 117424,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0015_933x788_5926x4125.b03fddd9.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0015_933x788_5926x4125.fc0c467c.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 688814,
+    "encodedBodySize": 688514,
+    "decodedBodySize": 688514,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0017_798x934_5831x4316.2d7ae216.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0017_798x934_5831x4316.5989e54c.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 680894,
+    "encodedBodySize": 680594,
+    "decodedBodySize": 680594,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0017_798x934_5831x4316.e99a547c.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 112996,
+    "encodedBodySize": 112696,
+    "decodedBodySize": 112696,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0019_923x1178_5902x4536.0f8b11a1.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 103294,
+    "encodedBodySize": 102994,
+    "decodedBodySize": 102994,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0019_923x1178_5902x4536.29ddae52.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0019_923x1178_5902x4536.6b37f8ca.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 590558,
+    "encodedBodySize": 590258,
+    "decodedBodySize": 590258,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0021_1268x1362_6149x4677.38ed775b.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 595548,
+    "encodedBodySize": 595248,
+    "decodedBodySize": 595248,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0021_1268x1362_6149x4677.c7044fc3.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 105078,
+    "encodedBodySize": 104778,
+    "decodedBodySize": 104778,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0021_1268x1362_6149x4677.f94bcaff.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0023_1645x1512_6423x4768.d5f0774b.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 610516,
+    "encodedBodySize": 610216,
+    "decodedBodySize": 610216,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0023_1645x1512_6423x4768.dbe59c8c.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0023_1645x1512_6423x4768.e416a97e.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 107444,
+    "encodedBodySize": 107144,
+    "decodedBodySize": 107144,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0025_1842x1670_6507x4809.02724334.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0025_1842x1670_6507x4809.30aee309.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 620326,
+    "encodedBodySize": 620026,
+    "decodedBodySize": 620026,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0025_1842x1670_6507x4809.384ecbee.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 108804,
+    "encodedBodySize": 108504,
+    "decodedBodySize": 108504,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0027_2345x1810_6903x4889.96de75db.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 107910,
+    "encodedBodySize": 107610,
+    "decodedBodySize": 107610,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0027_2345x1810_6903x4889.d65a33d2.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 610146,
+    "encodedBodySize": 609846,
+    "decodedBodySize": 609846,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0027_2345x1810_6903x4889.ea498a91.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0029_2861x2009_7342x5033.46430c85.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0029_2861x2009_7342x5033.85ec4695.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 111762,
+    "encodedBodySize": 111462,
+    "decodedBodySize": 111462,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0029_2861x2009_7342x5033.f1be307e.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 622056,
+    "encodedBodySize": 621756,
+    "decodedBodySize": 621756,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0031_3706x2094_8101x5045.20395d0a.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0031_3706x2094_8101x5045.9933263d.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 102064,
+    "encodedBodySize": 101764,
+    "decodedBodySize": 101764,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0031_3706x2094_8101x5045.a4957966.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 524768,
+    "encodedBodySize": 524468,
+    "decodedBodySize": 524468,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0033_4777x2117_9126x5052.98cf5872.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 604972,
+    "encodedBodySize": 604672,
+    "decodedBodySize": 604672,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0033_4777x2117_9126x5052.d6835d82.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0033_4777x2117_9126x5052.eb4a0bce.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 108042,
+    "encodedBodySize": 107742,
+    "decodedBodySize": 107742,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0035_5519x2123_9909x5159.302dd290.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0035_5519x2123_9909x5159.84060c97.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 109740,
+    "encodedBodySize": 109440,
+    "decodedBodySize": 109440,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0035_5519x2123_9909x5159.ba139fcb.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 600772,
+    "encodedBodySize": 600472,
+    "decodedBodySize": 600472,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0037_5973x2156_10403x5243.0b115352.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 109094,
+    "encodedBodySize": 108794,
+    "decodedBodySize": 108794,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0037_5973x2156_10403x5243.61841d19.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0037_5973x2156_10403x5243.930a7fca.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 614594,
+    "encodedBodySize": 614294,
+    "decodedBodySize": 614294,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0039_6543x2226_11049x5257.4b596b4d.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 595046,
+    "encodedBodySize": 594746,
+    "decodedBodySize": 594746,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0039_6543x2226_11049x5257.5a866ed5.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0039_6543x2226_11049x5257.8d84ceca.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 106862,
+    "encodedBodySize": 106562,
+    "decodedBodySize": 106562,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0041_7296x2123_11938x5257.5753ef51.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 574970,
+    "encodedBodySize": 574670,
+    "decodedBodySize": 574670,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0041_7296x2123_11938x5257.e5c3feac.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0041_7296x2123_11938x5257.f6444f40.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 106636,
+    "encodedBodySize": 106336,
+    "decodedBodySize": 106336,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0043_8024x1976_12860x5257.6dbf0f61.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 105036,
+    "encodedBodySize": 104736,
+    "decodedBodySize": 104736,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0043_8024x1976_12860x5257.71e7a2e2.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0043_8024x1976_12860x5257.d276238d.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 579156,
+    "encodedBodySize": 578856,
+    "decodedBodySize": 578856,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0045_8505x1922_13501x5257.6e82b84b.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 588386,
+    "encodedBodySize": 588086,
+    "decodedBodySize": 588086,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0045_8505x1922_13501x5257.d9d2e284.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0045_8505x1922_13501x5257.fa4bb0e4.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 102880,
+    "encodedBodySize": 102580,
+    "decodedBodySize": 102580,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0047_8632x1937_13660x5257.58bce7e2.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 593680,
+    "encodedBodySize": 593380,
+    "decodedBodySize": 593380,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0047_8632x1937_13660x5257.dfc2406b.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 104286,
+    "encodedBodySize": 103986,
+    "decodedBodySize": 103986,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0047_8632x1937_13660x5257.e91749d0.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0049_8686x1923_13729x5257.01a5f2a0.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 611842,
+    "encodedBodySize": 611542,
+    "decodedBodySize": 611542,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0049_8686x1923_13729x5257.0c941c58.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0049_8686x1923_13729x5257.3d10ec68.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 104108,
+    "encodedBodySize": 103808,
+    "decodedBodySize": 103808,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0051_8694x1884_13744x5257.56e8d848.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 105974,
+    "encodedBodySize": 105674,
+    "decodedBodySize": 105674,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0051_8694x1884_13744x5257.61d26f0c.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0051_8694x1884_13744x5257.9b939c97.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 631010,
+    "encodedBodySize": 630710,
+    "decodedBodySize": 630710,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0053_8816x1833_13907x5257.36abcf36.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0053_8816x1833_13907x5257.71f3b143.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 610128,
+    "encodedBodySize": 609828,
+    "decodedBodySize": 609828,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0053_8816x1833_13907x5257.eaaae41e.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 102992,
+    "encodedBodySize": 102692,
+    "decodedBodySize": 102692,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0055_1224x692_6139x3973.293426c4.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0055_1224x692_6139x3973.5fccd23f.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 125702,
+    "encodedBodySize": 125402,
+    "decodedBodySize": 125402,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0055_1224x692_6139x3973.ea12ba97.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0057_8233x919_13212x4372.986a8b12.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 122154,
+    "encodedBodySize": 121854,
+    "decodedBodySize": 121854,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0057_8233x919_13212x4372.acf6264f.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0057_8233x919_13212x4372.ee63c78c.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 701150,
+    "encodedBodySize": 700850,
+    "decodedBodySize": 700850,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0063_8183x900_13135x4325.66070220.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 120896,
+    "encodedBodySize": 120596,
+    "decodedBodySize": 120596,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0063_8183x900_13135x4325.730fd88c.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0063_8183x900_13135x4325.cfa7ff8f.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 687640,
+    "encodedBodySize": 687340,
+    "decodedBodySize": 687340,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0069_8017x823_12918x4212.02520ab3.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0069_8017x823_12918x4212.252dbcb3.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 713568,
+    "encodedBodySize": 713268,
+    "decodedBodySize": 713268,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0069_8017x823_12918x4212.95c8ff32.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 122768,
+    "encodedBodySize": 122468,
+    "decodedBodySize": 122468,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0071_7993x788_12888x4170.4f64fd0b.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 718368,
+    "encodedBodySize": 718068,
+    "decodedBodySize": 718068,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0071_7993x788_12888x4170.d3493406.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 124026,
+    "encodedBodySize": 123726,
+    "decodedBodySize": 123726,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0071_7993x788_12888x4170.f31c5567.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0073_7981x753_12873x4131.28d129a1.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 749964,
+    "encodedBodySize": 749664,
+    "decodedBodySize": 749664,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0073_7981x753_12873x4131.c1ff2089.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 124086,
+    "encodedBodySize": 123786,
+    "decodedBodySize": 123786,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0073_7981x753_12873x4131.d7905fe7.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0075_7977x721_12867x4095.031a1b20.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 125250,
+    "encodedBodySize": 124950,
+    "decodedBodySize": 124950,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0075_7977x721_12867x4095.404c12e8.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0075_7977x721_12867x4095.a1e87ef1.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 734362,
+    "encodedBodySize": 734062,
+    "decodedBodySize": 734062,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0077_7951x693_12832x4058.67df2c24.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0077_7951x693_12832x4058.893b82b8.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 746076,
+    "encodedBodySize": 745776,
+    "decodedBodySize": 745776,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0077_7951x693_12832x4058.face36d9.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 127410,
+    "encodedBodySize": 127110,
+    "decodedBodySize": 127110,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0079_7888x652_12750x4002.00517d7e.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 128818,
+    "encodedBodySize": 128518,
+    "decodedBodySize": 128518,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0079_7888x652_12750x4002.3d612128.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0079_7888x652_12750x4002.a1e7f82e.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 758698,
+    "encodedBodySize": 758398,
+    "decodedBodySize": 758398,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0081_7851x610_12701x3945.078fd290.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 129338,
+    "encodedBodySize": 129038,
+    "decodedBodySize": 129038,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0081_7851x610_12701x3945.1c3e8b97.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 763082,
+    "encodedBodySize": 762782,
+    "decodedBodySize": 762782,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0081_7851x610_12701x3945.9d28f213.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0087_7953x457_12826x3782.38f53e8b.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 135614,
+    "encodedBodySize": 135314,
+    "decodedBodySize": 135314,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0087_7953x457_12826x3782.50a78313.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0087_7953x457_12826x3782.c5bba8a5.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 809844,
+    "encodedBodySize": 809544,
+    "decodedBodySize": 809544,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0093_8051x371_12953x3701.052db5f5.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 138910,
+    "encodedBodySize": 138610,
+    "decodedBodySize": 138610,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0093_8051x371_12953x3701.6549aa59.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0093_8051x371_12953x3701.bc966e1f.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 822050,
+    "encodedBodySize": 821750,
+    "decodedBodySize": 821750,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0099_8111x314_13043x3664.51e263be.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 809402,
+    "encodedBodySize": 809102,
+    "decodedBodySize": 809102,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0099_8111x314_13043x3664.5e12d44e.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0099_8111x314_13043x3664.98cf6f74.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 140530,
+    "encodedBodySize": 140230,
+    "decodedBodySize": 140230,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0105_8163x303_13115x3667.7452579f.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0105_8163x303_13115x3667.c61ab25e.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 140686,
+    "encodedBodySize": 140386,
+    "decodedBodySize": 140386,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0105_8163x303_13115x3667.cc6f2fda.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 828898,
+    "encodedBodySize": 828598,
+    "decodedBodySize": 828598,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0111_8445x275_13489x3677.69f98ca7.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 140232,
+    "encodedBodySize": 139932,
+    "decodedBodySize": 139932,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0111_8445x275_13489x3677.9ad62ce9.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0111_8445x275_13489x3677.eff43003.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 808334,
+    "encodedBodySize": 808034,
+    "decodedBodySize": 808034,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0117_8815x218_13999x3680.1b0e3321.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 828732,
+    "encodedBodySize": 828432,
+    "decodedBodySize": 828432,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0117_8815x218_13999x3680.346519cf.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 143086,
+    "encodedBodySize": 142786,
+    "decodedBodySize": 142786,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0117_8815x218_13999x3680.6347af70.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0123_9050x197_14336x3708.8b63cb12.webp",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0123_9050x197_14336x3708.c34c9342.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 143016,
+    "encodedBodySize": 142716,
+    "decodedBodySize": 142716,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/assets/kcp0123_9050x197_14336x3708.fe5ab6c4.webp",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 823106,
+    "encodedBodySize": 822806,
+    "decodedBodySize": 822806,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/data/doc.json",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "data",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/data/models.json",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "data",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/data/state.json",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "data",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/index.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nytimes.com/newsgraphics/2023-superbowl-pano-embed/3d/index/f50922be-9d37-4de3-8e04-c3906608593b/lib/draco/draco_wasm_wrapper.js",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 10917,
+    "encodedBodySize": 10617,
+    "decodedBodySize": 53604,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/statsig/config/client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb.json?k=client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb&st=js-on-device-eval-client&sv=3.32.3&t=1780944222703&sid=5f6d6dce-4d4e-4b7d-8dbc-7844b537730d",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 26832,
+    "encodedBodySize": 26532,
+    "decodedBodySize": 119728,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/statsig/config/client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb.json?k=client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb&st=js-on-device-eval-client&sv=3.32.3&t=1780944222759&sid=5f6d6dce-4d4e-4b7d-8dbc-7844b537730d",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 26832,
+    "encodedBodySize": 26532,
+    "decodedBodySize": 119728,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/statsig/config/client-BasfMtnVqHD0fEI7mV1O7VkykGye1bute6nczoac1oS.json?k=client-BasfMtnVqHD0fEI7mV1O7VkykGye1bute6nczoac1oS&st=js-on-device-eval-client&sv=3.32.3&t=1780944222692&sid=52746daf-3a32-43da-a9ff-f189e99b5a61",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 28163,
+    "encodedBodySize": 27863,
+    "decodedBodySize": 186119,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N5P6T9S&gtm=4e6631h1",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/googletagmanager\\.com/i"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/02/10/arts/music/bad-bunny-super-bowl-show-everyday-people.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/2026/02/11/arts/television/mike-tirico-nbc-super-bowl-winter-olympics.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/u002F/u002Fwww.nytimes.com/u002Finteractive/u002F2023/u002F02/u002F13/u002Fsports/u002Ffootball/u002Fkadarius-toney-punt-return-super-bowl-chiefs.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/u002Finteractive/u002F2023/u002F02/u002F13/u002Fsports/u002Ffootball/u002Fkadarius-toney-punt-return-super-bowl-chiefs.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/assets/favicon-NXM0N6-N.ico",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 1971,
+    "encodedBodySize": 1671,
+    "decodedBodySize": 1648,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/favicon|apple-touch-icon|homescreen|appicon|siteLogo|t_logo|icon-t-logo/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/assets/icon-round-check-BFOev_Ps.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 694,
+    "encodedBodySize": 394,
+    "decodedBodySize": 689,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/assets/icon-share-linkedin-circle-Bxl6wYIR.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 625,
+    "encodedBodySize": 325,
+    "decodedBodySize": 641,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/assets/icon-share-reddit-DnIkiSgp.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 834,
+    "encodedBodySize": 534,
+    "decodedBodySize": 1024,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/assets/icon-share-telegram-17x17-000-DeG8dDUX.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 726,
+    "encodedBodySize": 426,
+    "decodedBodySize": 684,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/assets/icon-share-x-Hv6G7L1r.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 538,
+    "encodedBodySize": 238,
+    "decodedBodySize": 313,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/assets/icon-whatsapp-17x17-000-D5Uq3WsS.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 945,
+    "encodedBodySize": 645,
+    "decodedBodySize": 1162,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/AlertIcon-BhrXzGmM.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 808,
+    "encodedBodySize": 508,
+    "decodedBodySize": 1157,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Button-CF846JGM.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 991,
+    "encodedBodySize": 691,
+    "decodedBodySize": 1357,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Card-BOCSnC2t.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2302,
+    "encodedBodySize": 2002,
+    "decodedBodySize": 5150,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/CaretDownIcon-CgnPZbox.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 792,
+    "encodedBodySize": 492,
+    "decodedBodySize": 970,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/CaretDownIcon-FXa9dzvP.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 791,
+    "encodedBodySize": 491,
+    "decodedBodySize": 970,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/CaretLeftIcon-G7Xo2bwk.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 794,
+    "encodedBodySize": 494,
+    "decodedBodySize": 974,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/CaretRightIcon-DJAUbhnt.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 781,
+    "encodedBodySize": 481,
+    "decodedBodySize": 971,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/CaretUpIcon-BlaNvuvO.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 789,
+    "encodedBodySize": 489,
+    "decodedBodySize": 975,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/CheckmarkIcon-13WJsUhR.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 807,
+    "encodedBodySize": 507,
+    "decodedBodySize": 979,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/CircularPlusButton-DNdBDNOL.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1169,
+    "encodedBodySize": 869,
+    "decodedBodySize": 1772,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/ClickOutside-D0qIhJXj.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 729,
+    "encodedBodySize": 429,
+    "decodedBodySize": 732,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/client-CBQjDtxk.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1738,
+    "encodedBodySize": 1438,
+    "decodedBodySize": 3140,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Close-BkTx5vrT.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 728,
+    "encodedBodySize": 428,
+    "decodedBodySize": 716,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Close-Bs-rK5WD.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 684,
+    "encodedBodySize": 384,
+    "decodedBodySize": 603,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/colorClass-DX898kal.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 689,
+    "encodedBodySize": 389,
+    "decodedBodySize": 585,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/CommentsPanelActual-C20EEATp.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 21995,
+    "encodedBodySize": 21695,
+    "decodedBodySize": 75367,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/\\/comments/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/constants-2LWsLf6s.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1127,
+    "encodedBodySize": 827,
+    "decodedBodySize": 1864,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/constants-CasAx0Qk.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2244,
+    "encodedBodySize": 1944,
+    "decodedBodySize": 4529,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/conversationsExperiment-D9m-jpTa.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2953,
+    "encodedBodySize": 2653,
+    "decodedBodySize": 7019,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/crops-BXMAH7oO.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1609,
+    "encodedBodySize": 1309,
+    "decodedBodySize": 3899,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/EmailSignup-C5pZdEL2.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2546,
+    "encodedBodySize": 2246,
+    "decodedBodySize": 4971,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/EmbeddedInteractive-D7YSK8xL.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 4347,
+    "encodedBodySize": 4047,
+    "decodedBodySize": 11006,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/FABActual-CiuPGcQs.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2960,
+    "encodedBodySize": 2660,
+    "decodedBodySize": 5908,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/fragments-DLZZaViW.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 500,
+    "encodedBodySize": 200,
+    "decodedBodySize": 261,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/getNewsletterProduct-Q74xm_Be.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 3686,
+    "encodedBodySize": 3386,
+    "decodedBodySize": 11451,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/GiftArticleMenu-DSld5Q7_.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 4202,
+    "encodedBodySize": 3902,
+    "decodedBodySize": 11897,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Icon-BNaS99u8.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1007,
+    "encodedBodySize": 707,
+    "decodedBodySize": 1436,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Icon-Bt3HEu05.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1060,
+    "encodedBodySize": 760,
+    "decodedBodySize": 1556,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/icon-t-logo-16x16-white-CI4Lw2x_.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 439,
+    "encodedBodySize": 139,
+    "decodedBodySize": 153,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/favicon|apple-touch-icon|homescreen|appicon|siteLogo|t_logo|icon-t-logo/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/ImageWithCredit-0cTN0G14.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1335,
+    "encodedBodySize": 1035,
+    "decodedBodySize": 2517,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/InfoIcon-DDolrctD.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 810,
+    "encodedBodySize": 510,
+    "decodedBodySize": 1156,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/InfoTip-DRtisvwG.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1975,
+    "encodedBodySize": 1675,
+    "decodedBodySize": 3791,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/isAndroid-DdxgtMDx.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 618,
+    "encodedBodySize": 318,
+    "decodedBodySize": 576,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/isNewerVersion-DdwAw1_3.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 565,
+    "encodedBodySize": 265,
+    "decodedBodySize": 419,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/LazyImage-DXHV1rxd.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2716,
+    "encodedBodySize": 2416,
+    "decodedBodySize": 7697,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/LoadingSpinner-DgUL9bgw.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1142,
+    "encodedBodySize": 842,
+    "decodedBodySize": 1820,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Modal-55cM2ivI.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2638,
+    "encodedBodySize": 2338,
+    "decodedBodySize": 5800,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/MoreHorizIcon-CiCWQMtP.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 721,
+    "encodedBodySize": 421,
+    "decodedBodySize": 1385,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/NewsletterProvider-yRmungTr.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2856,
+    "encodedBodySize": 2556,
+    "decodedBodySize": 6087,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/personalizationQuery-BTenWhIY.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 6406,
+    "encodedBodySize": 6106,
+    "decodedBodySize": 21761,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/PersonIcon-B5OBFGJ9.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 976,
+    "encodedBodySize": 676,
+    "decodedBodySize": 1373,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/PlusIcon-D-tFjs_p.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 746,
+    "encodedBodySize": 446,
+    "decodedBodySize": 911,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Recirculation-BAE9gxR9.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 9620,
+    "encodedBodySize": 9320,
+    "decodedBodySize": 27518,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/recirculation/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/recirculation-Cdhxxv8S.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1466,
+    "encodedBodySize": 1166,
+    "decodedBodySize": 3169,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/recirculation/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Rule-CW045L8w.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 840,
+    "encodedBodySize": 540,
+    "decodedBodySize": 1255,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/SearchIcon-CvlcJlpZ.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1025,
+    "encodedBodySize": 725,
+    "decodedBodySize": 1646,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/SiteIndexContent-D0OnbakY.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 4046,
+    "encodedBodySize": 3746,
+    "decodedBodySize": 11147,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/defaultSiteIndexData|siteIndexContent|weather-hp-modules|home-[a-f0-9]/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/SpanImage-BDvi_NVF.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1299,
+    "encodedBodySize": 999,
+    "decodedBodySize": 2199,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Spinner-D0Uf_RTE.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1286,
+    "encodedBodySize": 986,
+    "decodedBodySize": 2217,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/styled-BtiSxGen.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1333,
+    "encodedBodySize": 1033,
+    "decodedBodySize": 2332,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/styled-CDLYZiRi.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 496,
+    "encodedBodySize": 196,
+    "decodedBodySize": 215,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/styled-Dm6bkdIU.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 871,
+    "encodedBodySize": 571,
+    "decodedBodySize": 1304,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/styled-DmmLkagK.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1234,
+    "encodedBodySize": 934,
+    "decodedBodySize": 2429,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Timestamp-DsmvVSDy.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1161,
+    "encodedBodySize": 861,
+    "decodedBodySize": 1886,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/TimeToRead-CHOdcfFB.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 772,
+    "encodedBodySize": 472,
+    "decodedBodySize": 661,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/tracking-kWBC8tCy.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 2029,
+    "encodedBodySize": 1729,
+    "decodedBodySize": 3887,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/Typography-DJgROjb1.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 821,
+    "encodedBodySize": 521,
+    "decodedBodySize": 813,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/us-D4FYUxSk.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1423,
+    "encodedBodySize": 1123,
+    "decodedBodySize": 3245,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useCachedQuery-DVvlOA39.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 636,
+    "encodedBodySize": 336,
+    "decodedBodySize": 435,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useNewsletterAutoSignup-SLMoq48e.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1408,
+    "encodedBodySize": 1108,
+    "decodedBodySize": 2104,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useNewsletters-BJUp8nIi.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 924,
+    "encodedBodySize": 624,
+    "decodedBodySize": 1192,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useOffline-DX34Z03y.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 781,
+    "encodedBodySize": 481,
+    "decodedBodySize": 980,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/usePreferredColorScheme-Ck_J-TB-.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 631,
+    "encodedBodySize": 331,
+    "decodedBodySize": 542,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useSpinnerTracking-DLe7obuk.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 589,
+    "encodedBodySize": 289,
+    "decodedBodySize": 416,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useTargetingData-D2I3AvXc.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1431,
+    "encodedBodySize": 1131,
+    "decodedBodySize": 2012,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useTrackIntersect-BNLdWQaS.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 693,
+    "encodedBodySize": 393,
+    "decodedBodySize": 596,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/useUserDataForNewsletter-BwsJQKRY.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 563,
+    "encodedBodySize": 263,
+    "decodedBodySize": 331,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/util-BhjTFeMw.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 5726,
+    "encodedBodySize": 5426,
+    "decodedBodySize": 18129,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/utils-DCn8cP0m.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 775,
+    "encodedBodySize": 475,
+    "decodedBodySize": 860,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/utils-sj6_-pmH.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 879,
+    "encodedBodySize": 579,
+    "decodedBodySize": 999,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/vi-BwpmOywM.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1884,
+    "encodedBodySize": 1584,
+    "decodedBodySize": 3632,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/chunks/withNewsletters-CJB-l4xY.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 614,
+    "encodedBodySize": 314,
+    "decodedBodySize": 449,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  }
+]

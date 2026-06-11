@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      @font-face {
+        font-family: AmazonEmber;
+        src: url(//c.amazon-adsystem.com/aax2/Amazon_Ember.ttf)
+      }
+    </style>
+    <link rel="stylesheet" type="text/css" href="//c.amazon-adsystem.com/aax2/debug_app_v2.css">
+    <script type="text/javascript">
+      // Preload the images used for the status of the tests so they don't appear blank to the user
+      var images = [];
+      function preload(imageUrls) {
+        for (i = 0; i < imageUrls.length; i++) {
+          var img = new Image();
+          img.src = imageUrls[i];
+          images.push(img);
+        }
+      }
+      preload([
+        '//c.amazon-adsystem.com/aax2/icon_xmark.svg',
+        '//c.amazon-adsystem.com/aax2/icon_exclamation.svg',
+        '//c.amazon-adsystem.com/aax2/icon_checkmark.svg'
+      ]);
+    </script>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="titleBar">
+        <img class="logo" src="//c.amazon-adsystem.com/aax2/aps_logo.png" />
+        <span>Amazon Publisher Services Integration Analysis</span>
+        <span id="exitButton" class="exitButton">&times;</span>
+      </div>
+      <div class="navBar" id="navBar">
+        <div class="navItem selected">
+          <div class="navItemTitle">apstag Script</div>
+        </div>
+      </div>
+      <div class="tabBody" id="results"></div>
+    </div>
+
+    <script src="//c.amazon-adsystem.com/aax2/debug_app_v2.js"></script>
+  </body>
+</html>

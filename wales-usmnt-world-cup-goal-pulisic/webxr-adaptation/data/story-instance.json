@@ -1,0 +1,490 @@
+{
+  "id": "wales-usmnt-world-cup-goal-pulisic-webxr",
+  "title": "How Pulisic Crafted the U.S. Goal in Its World Cup Opener",
+  "byline": "By Chloe Desaulles, Alexandre Devaux, Or Fleisher, Malika Khurana, Allison McCann, Mark McKeague, Scott Reinhard and Bedel Saget\nNov. 21, 2022",
+  "sourceUrl": "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html",
+  "sourceTitle": "How Christian Pulisic Crafted the U.S. Goal in Its World Cup Opener Against Wales - The New York Times",
+  "assetRoot": "/wales-usmnt-world-cup-goal-pulisic/captures/active",
+  "colors": {
+    "field": "#286344",
+    "line": "#f6f2e9",
+    "usaBlue": "#244c9a",
+    "usaWhite": "#f4f6f8",
+    "walesRed": "#c91f37",
+    "route": "#ffd23f",
+    "pass": "#ffffff",
+    "weah": "#64b5ff",
+    "shot": "#ff5c5c",
+    "neutral": "#f8f1e7"
+  },
+  "assets": {
+    "mainModel": "models/world-cup-main-scene-v1-24d29cd21d82.glb",
+    "annotationModel": "models/FieldAnnotations_USA_Wales2-ffaa28078101.glb",
+    "heroImage": "textures/wales-usmnt-world-cup-goal-pulisic-promo-videoSixteenByNine3000-749cf282e282.jpg",
+    "socialImage": "textures/wales-usmnt-world-cup-goal-pulisic-promo-facebookJumbo-de6b2e3edc3f.jpg"
+  },
+  "assetRoles": [
+    "world-cup-main-scene GLB: primary WebXR reconstruction of the goal moment, including U.S. players, Wales defenders, the ball and goalkeeper.",
+    "FieldAnnotations_USA_Wales2 GLB: field lines, goal, open-space patch and arrow annotations retained from the source visual system.",
+    "player_usa_passer: staged as Christian Pulisic, the carrier and passer who creates the goal.",
+    "player_usa_21: staged as Tim Weah, the diagonal runner and one-touch scorer.",
+    "ball_texture and ArrowBall: used to anchor the through ball and finish.",
+    "Frame textures: retained captured sequence frames for provenance and visual reference.",
+    "Doc and story-structure metadata: source of the seven ordered scroll beats and exact source text."
+  ],
+  "modelNodes": [
+    "player_usa_passer",
+    "player_usa_21",
+    "ball_texture",
+    "player_wales_3",
+    "player_wales_4",
+    "player_wales_5",
+    "player_wales_back",
+    "player_wales_bottom",
+    "player_wales_goalkeeper",
+    "player_wales_top",
+    "OpenSpace",
+    "LowPolyGoal",
+    "ArrowPlayer",
+    "ArrowBall",
+    "FieldLines_Merged"
+  ],
+  "keyPlayers": {
+    "pulisic": {
+      "label": "Pulisic",
+      "nodeName": "player_usa_passer",
+      "role": "Christian Pulisic carries through the central lane and threads the final pass."
+    },
+    "weah": {
+      "label": "Weah",
+      "nodeName": "player_usa_21",
+      "role": "Tim Weah times the diagonal run and scores with one touch."
+    },
+    "ball": {
+      "label": "Ball",
+      "nodeName": "ball_texture",
+      "role": "The ball anchors the layoff, through pass and one-touch shot."
+    },
+    "goalkeeper": {
+      "label": "Hennessey",
+      "nodeName": "player_wales_goalkeeper",
+      "role": "Wayne Hennessey is the outstretched Wales goalkeeper beaten by the finish."
+    }
+  },
+  "storyPath": [
+    {
+      "id": "start",
+      "label": "Sargent layoff",
+      "x": 2.42,
+      "y": 0.04,
+      "z": 0.18,
+      "role": "Josh Sargent keeps the ball alive and draws a Welsh defender out of the center."
+    },
+    {
+      "id": "lane",
+      "label": "Open lane",
+      "x": 2.68,
+      "y": 0.04,
+      "z": 0.12,
+      "role": "Pulisic receives with open space in front of him."
+    },
+    {
+      "id": "carry",
+      "label": "Central carry",
+      "x": 3.02,
+      "y": 0.04,
+      "z": 0.24,
+      "role": "Pulisic drives through the central channel past multiple Welsh defenders."
+    },
+    {
+      "id": "release",
+      "label": "Release point",
+      "x": 3.28,
+      "y": 0.04,
+      "z": 0.45,
+      "role": "Pulisic shapes the pass between the two central defenders."
+    },
+    {
+      "id": "weah-run",
+      "label": "Weah run",
+      "x": 3.58,
+      "y": 0.04,
+      "z": 0.77,
+      "role": "Weah's diagonal run arrives behind the last line."
+    },
+    {
+      "id": "finish",
+      "label": "One touch",
+      "x": 4.02,
+      "y": 0.04,
+      "z": 0.58,
+      "role": "Weah meets the pass and shoots with the outside of his right foot."
+    },
+    {
+      "id": "goal",
+      "label": "U.S. 1-0",
+      "x": 4.46,
+      "y": 0.04,
+      "z": 0.48,
+      "role": "The shot beats Wayne Hennessey and gives the United States a 1-0 lead."
+    }
+  ],
+  "routes": {
+    "pulisic": {
+      "label": "Pulisic carry",
+      "color": "#ffd23f",
+      "points": [
+        {
+          "x": 2.42,
+          "y": 0.052,
+          "z": 0.18
+        },
+        {
+          "x": 2.68,
+          "y": 0.052,
+          "z": 0.12
+        },
+        {
+          "x": 3.02,
+          "y": 0.052,
+          "z": 0.24
+        },
+        {
+          "x": 3.28,
+          "y": 0.052,
+          "z": 0.45
+        }
+      ]
+    },
+    "weah": {
+      "label": "Weah diagonal run",
+      "color": "#64b5ff",
+      "points": [
+        {
+          "x": 2.55,
+          "y": 0.06,
+          "z": -0.35
+        },
+        {
+          "x": 2.96,
+          "y": 0.06,
+          "z": 0.02
+        },
+        {
+          "x": 3.42,
+          "y": 0.06,
+          "z": 0.54
+        },
+        {
+          "x": 3.84,
+          "y": 0.06,
+          "z": 0.76
+        }
+      ]
+    },
+    "pass": {
+      "label": "Through ball",
+      "color": "#ffffff",
+      "points": [
+        {
+          "x": 3.28,
+          "y": 0.075,
+          "z": 0.45
+        },
+        {
+          "x": 3.52,
+          "y": 0.08,
+          "z": 0.59
+        },
+        {
+          "x": 3.84,
+          "y": 0.075,
+          "z": 0.76
+        }
+      ]
+    },
+    "shot": {
+      "label": "One-touch finish",
+      "color": "#ff5c5c",
+      "points": [
+        {
+          "x": 3.84,
+          "y": 0.085,
+          "z": 0.76
+        },
+        {
+          "x": 4.1,
+          "y": 0.075,
+          "z": 0.58
+        },
+        {
+          "x": 4.46,
+          "y": 0.07,
+          "z": 0.48
+        }
+      ]
+    }
+  },
+  "labels": [
+    {
+      "text": "Pulisic",
+      "nodeName": "player_usa_passer",
+      "color": "#ffd23f",
+      "offset": {
+        "x": -0.12,
+        "y": 0.42,
+        "z": -0.1
+      }
+    },
+    {
+      "text": "Weah",
+      "nodeName": "player_usa_21",
+      "color": "#64b5ff",
+      "offset": {
+        "x": 0.08,
+        "y": 0.42,
+        "z": 0.08
+      }
+    },
+    {
+      "text": "Open Space",
+      "nodeName": "OpenSpace",
+      "color": "#ffd23f",
+      "offset": {
+        "x": 0,
+        "y": 0.28,
+        "z": -0.1
+      }
+    },
+    {
+      "text": "Goal",
+      "nodeName": "LowPolyGoal",
+      "color": "#f8f1e7",
+      "offset": {
+        "x": 0,
+        "y": 0.55,
+        "z": 0
+      }
+    }
+  ],
+  "markers": [
+    {
+      "text": "Pulisic",
+      "type": "regular",
+      "id": "pulisic-label-3d"
+    },
+    {
+      "text": "Weah",
+      "type": "regular",
+      "id": "weah-label-3d"
+    },
+    {
+      "text": "Open Space",
+      "type": "regular",
+      "id": "openspace-label-3d"
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat-01-usa-goal-1",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "usa-goal-1",
+      "sourceProgress": 0.05,
+      "section": "Setup",
+      "title": "The U.S. attack ran through Pulisic",
+      "verbatimText": "AL RAYYAN, Qatar — The United States played its opening game of the World Cup against Wales on Monday, a critical match in its quest to advance to the round of 16. Throughout the first half, the United States dominated possession, with Christian Pulisic serving as the creative engine of the team’s attack.",
+      "routeProgress": 0.06,
+      "visualMode": "full-field-context",
+      "highlightNodes": [
+        "player_usa_passer",
+        "OpenSpace"
+      ],
+      "showRoutes": [
+        "pulisic"
+      ],
+      "readerAction": "Stay in place and advance through the guided replay as the highlighted route and player labels explain the goal.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: usa-goal-1 at scroll percentage 0.05.",
+        "The captured World Cup GLB provides the static player, ball, field and goal reconstruction; route lines restage the movement for WebXR clarity.",
+        "The adaptation preserves the original slide narration verbatim and adds only spatial labels and beat titles.",
+        "Highlighted GLB nodes: player_usa_passer, OpenSpace."
+      ]
+    },
+    {
+      "id": "beat-02-usa-goal-2",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "usa-goal-2",
+      "sourceProgress": 0.12,
+      "section": "Release",
+      "title": "Sargent opens the lane",
+      "verbatimText": "In the 36th minute, Josh Sargent kept a hold of a bouncing ball, dragging a Welsh defender out of position in the center of the field. Sargent laid the ball off for Pulisic, who had a wide-open lane.",
+      "routeProgress": 0.19,
+      "visualMode": "sargent-layoff",
+      "highlightNodes": [
+        "player_usa_passer",
+        "ball_texture",
+        "player_wales_4"
+      ],
+      "showRoutes": [
+        "pulisic"
+      ],
+      "readerAction": "Stay in place and advance through the guided replay as the highlighted route and player labels explain the goal.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: usa-goal-2 at scroll percentage 0.12.",
+        "The captured World Cup GLB provides the static player, ball, field and goal reconstruction; route lines restage the movement for WebXR clarity.",
+        "The adaptation preserves the original slide narration verbatim and adds only spatial labels and beat titles.",
+        "Highlighted GLB nodes: player_usa_passer, ball_texture, player_wales_4."
+      ]
+    },
+    {
+      "id": "beat-03-usa-goal-3",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "usa-goal-3",
+      "sourceProgress": 0.2,
+      "section": "Carry",
+      "title": "Pulisic carries through midfield",
+      "verbatimText": "Pulisic pierced through the center of the field, carrying the ball past multiple Welsh defenders.",
+      "routeProgress": 0.37,
+      "visualMode": "pulisic-carry",
+      "highlightNodes": [
+        "player_usa_passer",
+        "player_wales_3",
+        "player_wales_4",
+        "player_wales_back"
+      ],
+      "showRoutes": [
+        "pulisic",
+        "weah"
+      ],
+      "readerAction": "Stay in place and advance through the guided replay as the highlighted route and player labels explain the goal.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: usa-goal-3 at scroll percentage 0.20.",
+        "The captured World Cup GLB provides the static player, ball, field and goal reconstruction; route lines restage the movement for WebXR clarity.",
+        "The adaptation preserves the original slide narration verbatim and adds only spatial labels and beat titles.",
+        "Highlighted GLB nodes: player_usa_passer, player_wales_3, player_wales_4, player_wales_back."
+      ]
+    },
+    {
+      "id": "beat-04-usa-goal-4",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "usa-goal-4",
+      "sourceProgress": 0.32,
+      "section": "Run",
+      "title": "Weah times the diagonal run",
+      "verbatimText": "Tim Weah made a perfectly timed diagonal run from the right, losing his defender and slipping behind the last remaining Welsh player.",
+      "routeProgress": 0.52,
+      "visualMode": "weah-run",
+      "highlightNodes": [
+        "player_usa_21",
+        "player_wales_top",
+        "player_wales_goalkeeper"
+      ],
+      "showRoutes": [
+        "pulisic",
+        "weah"
+      ],
+      "readerAction": "Stay in place and advance through the guided replay as the highlighted route and player labels explain the goal.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: usa-goal-4 at scroll percentage 0.32.",
+        "The captured World Cup GLB provides the static player, ball, field and goal reconstruction; route lines restage the movement for WebXR clarity.",
+        "The adaptation preserves the original slide narration verbatim and adds only spatial labels and beat titles.",
+        "Highlighted GLB nodes: player_usa_21, player_wales_top, player_wales_goalkeeper."
+      ]
+    },
+    {
+      "id": "beat-05-usa-goal-5",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "usa-goal-5",
+      "sourceProgress": 0.58,
+      "section": "Pass",
+      "title": "The through ball splits Wales",
+      "verbatimText": "Pulisic threaded a pass between the two central defenders and into Weah’s path.",
+      "routeProgress": 0.72,
+      "visualMode": "through-ball",
+      "highlightNodes": [
+        "player_usa_passer",
+        "player_usa_21",
+        "ball_texture",
+        "ArrowBall"
+      ],
+      "showRoutes": [
+        "pulisic",
+        "weah",
+        "pass"
+      ],
+      "readerAction": "Stay in place and advance through the guided replay as the highlighted route and player labels explain the goal.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: usa-goal-5 at scroll percentage 0.58.",
+        "The captured World Cup GLB provides the static player, ball, field and goal reconstruction; route lines restage the movement for WebXR clarity.",
+        "The adaptation preserves the original slide narration verbatim and adds only spatial labels and beat titles.",
+        "Highlighted GLB nodes: player_usa_passer, player_usa_21, ball_texture, ArrowBall."
+      ]
+    },
+    {
+      "id": "beat-06-usa-goal-6",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "usa-goal-6",
+      "sourceProgress": 0.7,
+      "section": "Finish",
+      "title": "Weah finishes with one touch",
+      "verbatimText": "Weah scored with just one touch, slotting the ball with the outside of his right foot past the outstretched Welsh goalkeeper Wayne Hennessey. The U.S. went ahead by 1-0.",
+      "routeProgress": 0.9,
+      "visualMode": "goal-finish",
+      "highlightNodes": [
+        "player_usa_21",
+        "ball_texture",
+        "player_wales_goalkeeper",
+        "LowPolyGoal"
+      ],
+      "showRoutes": [
+        "pulisic",
+        "weah",
+        "pass",
+        "shot"
+      ],
+      "readerAction": "Stay in place and advance through the guided replay as the highlighted route and player labels explain the goal.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: usa-goal-6 at scroll percentage 0.7.",
+        "The captured World Cup GLB provides the static player, ball, field and goal reconstruction; route lines restage the movement for WebXR clarity.",
+        "The adaptation preserves the original slide narration verbatim and adds only spatial labels and beat titles.",
+        "Highlighted GLB nodes: player_usa_21, ball_texture, player_wales_goalkeeper, LowPolyGoal."
+      ]
+    },
+    {
+      "id": "beat-07-usa-goal-7",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "usa-goal-7",
+      "sourceProgress": 0.85,
+      "section": "Aftermath",
+      "title": "The draw changes the path forward",
+      "verbatimText": "Despite a strong start, the game ended in a 1-1 draw after the U.S. conceded a late penalty and Gareth Bale converted from the spot. The Americans now face a difficult road forward to the knockout rounds, with their next game, against England on Friday, being their hardest in Group B.",
+      "routeProgress": 1,
+      "visualMode": "match-context",
+      "highlightNodes": [
+        "player_usa_passer",
+        "player_usa_21",
+        "LowPolyGoal"
+      ],
+      "showRoutes": [
+        "pulisic",
+        "weah",
+        "pass",
+        "shot"
+      ],
+      "readerAction": "Stay in place and advance through the guided replay as the highlighted route and player labels explain the goal.",
+      "transition": "hold-context",
+      "dataFacts": [
+        "Source slide: usa-goal-7 at scroll percentage 0.85.",
+        "The captured World Cup GLB provides the static player, ball, field and goal reconstruction; route lines restage the movement for WebXR clarity.",
+        "The adaptation preserves the original slide narration verbatim and adds only spatial labels and beat titles.",
+        "Highlighted GLB nodes: player_usa_passer, player_usa_21, LowPolyGoal."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "polar-vortex-extreme-cold-webxr",
+  "title": "A Closer Look at the Polar Vortex’s Dangerously Cold Winds",
+  "sourceUrl": "https://www.nytimes.com/interactive/2019/01/30/science/polar-vortex-extreme-cold.html",
+  "sourceTitle": "A Closer Look at the Polar Vortex’s Dangerously Cold Winds - The New York Times",
+  "sourceDescription": "Chicago will be as cold as the Arctic on Wednesday. We’ll show you why.",
+  "byline": "By Yuliya Parshina-Kottas, Karthik Patanjali, Jeremy White, Benjamin Wilhelm and Evan Grothjan",
+  "publishedAt": "2019-01-30T06:32:52.000Z",
+  "storySlug": "polar-vortex-extreme-cold",
+  "assetRoot": "/polar-vortex-extreme-cold/captures/active",
+  "colors": {
+    "night": "#07121b",
+    "panel": "#0f1b24",
+    "ice": "#87d8ff",
+    "arctic": "#d9f4ff",
+    "wind": "#f8f6eb",
+    "warm": "#f08c5a",
+    "cold": "#4bb7ff",
+    "alert": "#f4cf69",
+    "neutral": "#f3ead9"
+  },
+  "assets": {
+    "vortexModel": "models/vortex_190129_d-91cd3815cf18.glb",
+    "coverImage": "textures/polar-vortex-image-promo-videoSixteenByNineJumbo1600-v3-1e3506e8238b.jpg",
+    "coverSquare": "textures/polar-vortex-image-promo-superJumbo-v3-5dcc6fef193c.jpg",
+    "desktopCover": "textures/vortex_cover_d1-091df2054d1c.jpg",
+    "mobileCover": "textures/vortex_cover_m1-2b91d98efaad.jpg",
+    "windKey": "textures/wind-key-11dc2e4aa248.png",
+    "tempKey": "textures/temp-key-f7ac3b2b5aa2.png",
+    "windRamp": "textures/wind-ramp-4-f4fd71d411d5.png",
+    "defaultBase": "textures/base-default-a5a0663985ce.png"
+  },
+  "layers": {
+    "20181222-stratosphere": {
+      "key": "20181222-stratosphere",
+      "sourceShaderKey": "_20181222stratosphere",
+      "sourceBaseKey": "_20181222stratosphere",
+      "dataPath": "data/20181222-stratosphere-7116f67c6897.json",
+      "windTexture": "textures/20181222-stratosphere-ad7009922b48.png",
+      "baseTexture": "textures/base-20181222-stratosphere-2d873bc3244e.png",
+      "legendImage": "textures/wind-key-11dc2e4aa248.png",
+      "sourcePosition": 0,
+      "sourceDateLabel": "2018-12-22",
+      "dataDate": "2018-12-22T00:00Z",
+      "dataSource": "http://nomads.ncep.noaa.gov",
+      "width": 1440,
+      "height": 720,
+      "windBounds": {
+        "uMin": -68.2484,
+        "uMax": 87.0516,
+        "vMin": -72.1001,
+        "vMax": 69.7
+      }
+    },
+    "20190103-stratosphere": {
+      "key": "20190103-stratosphere",
+      "sourceShaderKey": "_20190103stratosphere",
+      "sourceBaseKey": "_20190103stratosphere",
+      "dataPath": "data/20190103-stratosphere-e3768db469f7.json",
+      "windTexture": "textures/20190103-stratosphere-b511209ecf93.png",
+      "baseTexture": "textures/base-20190103-stratosphere-b4f648ca2d4f.png",
+      "legendImage": "textures/wind-key-11dc2e4aa248.png",
+      "sourcePosition": 0.4,
+      "sourceDateLabel": "2019-01-03",
+      "dataDate": "2016-11-20T00:00Z",
+      "dataSource": "http://nomads.ncep.noaa.gov",
+      "width": 1440,
+      "height": 720,
+      "windBounds": {
+        "uMin": -43.489173889160156,
+        "uMax": 48.7208251953125,
+        "vMin": -34.43968200683594,
+        "vMax": 37.75031661987305
+      }
+    },
+    "20190129-troposphere": {
+      "key": "20190129-troposphere",
+      "sourceShaderKey": "_20190129troposphere",
+      "sourceBaseKey": "_20190129troposphere",
+      "dataPath": "data/20190129-troposphere-fa047612a1b6.json",
+      "windTexture": "textures/20190129-troposphere-901f786f197c.png",
+      "baseTexture": "textures/base-20190129-troposphere-36a36c566c9e.png",
+      "legendImage": "textures/temp-key-f7ac3b2b5aa2.png",
+      "sourcePosition": 0.8,
+      "sourceDateLabel": "2019-01-29",
+      "dataDate": "2019-01-20T00:00Z",
+      "dataSource": "http://nomads.ncep.noaa.gov",
+      "width": 1440,
+      "height": 720,
+      "windBounds": {
+        "uMin": -28.9477,
+        "uMax": 63.2523,
+        "vMin": -54.6351,
+        "vMax": 46.6649
+      }
+    }
+  },
+  "model": {
+    "key": "vortex",
+    "label": "Captured polar vortex model",
+    "path": "models/vortex_190129_d-91cd3815cf18.glb",
+    "targetSize": 1.46,
+    "role": "Core captured GLB from the original WebGL story; it carries the globe, jet-stream, warm-air and cold-air visual layers.",
+    "nodes": [
+      "globe",
+      "opacity_target_1",
+      "opacity_target_2",
+      "opacity_target_3",
+      "opacity_target_4",
+      "opacity_target_5"
+    ]
+  },
+  "beats": [
+    {
+      "id": "beat-00-opening",
+      "sourceSlideIndex": null,
+      "section": "Opening",
+      "title": "A Closer Look at the Polar Vortex’s Dangerously Cold Winds",
+      "verbatimText": "A Closer Look at the Polar Vortex’s Dangerously Cold Winds\n\nChicago will be as cold as the Arctic on Wednesday. We’ll show you why.\n\nBy Yuliya Parshina-Kottas, Karthik Patanjali, Jeremy White, Benjamin Wilhelm and Evan Grothjan. Jan. 30, 2019.\n\nTemperatures will plummet to minus 26 degrees Fahrenheit in Chicago and minus 31 degrees in Madison, Wis., on Wednesday night — the worst cold to grip the Upper Midwest in a generation . Parts of Alaska, on the other hand, are unseasonably warm.\n\nWhat is causing such extreme weather across the United States? The polar vortex, an ominous-sounding system of wind and cold air over the North Pole, broke apart this month. Here’s how it’s bringing dangerous cold nationwide.",
+      "layerKey": "20181222-stratosphere",
+      "panelImage": "textures/polar-vortex-image-promo-videoSixteenByNineJumbo1600-v3-1e3506e8238b.jpg",
+      "modelYaw": -18,
+      "orbitTilt": 8,
+      "particleMode": "overview",
+      "particleColor": "#d9f4ff",
+      "accentColor": "#f4cf69",
+      "nodeOpacities": {
+        "globe": 1,
+        "opacity_target_1": 0.42,
+        "opacity_target_2": 0.42,
+        "opacity_target_3": 0.34,
+        "opacity_target_4": 0.34,
+        "opacity_target_5": 0.42
+      },
+      "visualFocus": "A readable, room-scale version of the captured polar vortex model floats at eye level with the source weather layer beside it.",
+      "readerAction": "Advance when ready; no locomotion required.",
+      "transition": "fade-in",
+      "dataFacts": [
+        "The prototype preserves the source opening paragraphs before moving into the three captured WebGL beats.",
+        "The captured GLB contains a globe plus named opacity targets for wind, warm-air, cold-air and jet-stream layers.",
+        "Primary source model: models/vortex_190129_d-91cd3815cf18.glb"
+      ],
+      "sourceTextPreservation": "Headline, deck, byline/date and the two opening source paragraphs are preserved as the opening beat."
+    },
+    {
+      "id": "beat-01-vortex-forms",
+      "sourceSlideIndex": 0,
+      "section": "The Vortex Forms ...",
+      "title": "The Vortex Forms",
+      "verbatimText": "The Vortex Forms ...\n\nThe polar vortex spins to life every winter 10 miles above the ground, seen here on Dec. 22. Typically, it has a single center, surrounded by a wall of powerful winds. But sometimes it weakens —  shifting, and even breaking into pieces.",
+      "layerKey": "20181222-stratosphere",
+      "panelImage": "textures/base-20181222-stratosphere-2d873bc3244e.png",
+      "modelYaw": -6,
+      "orbitTilt": 16,
+      "particleMode": "single-center",
+      "particleColor": "#f8f6eb",
+      "accentColor": "#87d8ff",
+      "nodeOpacities": {
+        "globe": 1,
+        "opacity_target_1": 0.86,
+        "opacity_target_2": 0.36,
+        "opacity_target_3": 0.12,
+        "opacity_target_4": 0.12,
+        "opacity_target_5": 0.24
+      },
+      "visualFocus": "The stratospheric wind wall is staged as a single rotating crown above the North Pole.",
+      "readerAction": "Advance when ready; the scene changes in place.",
+      "transition": "slow-inspect",
+      "dataFacts": [
+        "Source WebGL slide 1: shader _20181222stratosphere, source scroll position 0.0.",
+        "Data: data/20181222-stratosphere-7116f67c6897.json; metadata date 2018-12-22T00:00Z.",
+        "Base layer: textures/base-20181222-stratosphere-2d873bc3244e.png.",
+        "Wind/temperature texture: textures/20181222-stratosphere-ad7009922b48.png."
+      ],
+      "sourceTextPreservation": "The WebGL slide subhead and annotation are preserved verbatim in this beat."
+    },
+    {
+      "id": "beat-02-splits-apart",
+      "sourceSlideIndex": 1,
+      "section": "… Splits Apart …",
+      "title": "Splits Apart",
+      "verbatimText": "… Splits Apart …\n\nOn Jan. 3, 2019, the polar vortex split into parts. It's a pattern that is happening more frequently and is often followed by severe cold and winter storms, said Judah Cohen, a climatologist at Atmospheric and Environmental Research, a weather risk-assessment firm.",
+      "layerKey": "20190103-stratosphere",
+      "panelImage": "textures/base-20190103-stratosphere-b4f648ca2d4f.png",
+      "modelYaw": 22,
+      "orbitTilt": 30,
+      "particleMode": "split",
+      "particleColor": "#f4cf69",
+      "accentColor": "#f08c5a",
+      "nodeOpacities": {
+        "globe": 1,
+        "opacity_target_1": 0.52,
+        "opacity_target_2": 0.68,
+        "opacity_target_3": 0.78,
+        "opacity_target_4": 0.36,
+        "opacity_target_5": 0.66
+      },
+      "visualFocus": "The centered vortex separates into two offset gyres while the jet stream begins to deform.",
+      "readerAction": "Advance when ready; the scene changes in place.",
+      "transition": "split-shift",
+      "dataFacts": [
+        "Source WebGL slide 2: shader _20190103stratosphere, source scroll position .4.",
+        "Data: data/20190103-stratosphere-e3768db469f7.json; metadata date 2016-11-20T00:00Z.",
+        "Base layer: textures/base-20190103-stratosphere-b4f648ca2d4f.png.",
+        "Wind/temperature texture: textures/20190103-stratosphere-b511209ecf93.png."
+      ],
+      "sourceTextPreservation": "The WebGL slide subhead and annotation are preserved verbatim in this beat."
+    },
+    {
+      "id": "beat-03-cold-arrives",
+      "sourceSlideIndex": 2,
+      "section": "… Then the Cold Arrives",
+      "title": "Then the Cold Arrives",
+      "verbatimText": "… Then the Cold Arrives\n\nThe split takes two weeks to affect the weather: It warps the polar jet stream, bringing freezing arctic air south and warm air north. Parts of the Midwest were expected on Tuesday night to have a wind chill of minus 60 degrees.",
+      "layerKey": "20190129-troposphere",
+      "panelImage": "textures/base-20190129-troposphere-36a36c566c9e.png",
+      "modelYaw": 38,
+      "orbitTilt": 38,
+      "particleMode": "southward-cold",
+      "particleColor": "#4bb7ff",
+      "accentColor": "#4bb7ff",
+      "nodeOpacities": {
+        "globe": 1,
+        "opacity_target_1": 0.36,
+        "opacity_target_2": 0.48,
+        "opacity_target_3": 0.74,
+        "opacity_target_4": 0.94,
+        "opacity_target_5": 0.82
+      },
+      "visualFocus": "Blue cold-air flow bends south while orange warm-air flow is held north of the fractured jet stream.",
+      "readerAction": "Advance when ready; the scene changes in place.",
+      "transition": "cold-drop",
+      "dataFacts": [
+        "Source WebGL slide 3: shader _20190129troposphere, source scroll position .8.",
+        "Data: data/20190129-troposphere-fa047612a1b6.json; metadata date 2019-01-20T00:00Z.",
+        "Base layer: textures/base-20190129-troposphere-36a36c566c9e.png.",
+        "Wind/temperature texture: textures/20190129-troposphere-901f786f197c.png."
+      ],
+      "sourceTextPreservation": "The WebGL slide subhead and annotation are preserved verbatim in this beat."
+    },
+    {
+      "id": "beat-04-aftereffects",
+      "sourceSlideIndex": null,
+      "section": "Aftereffects",
+      "title": "What Could Follow",
+      "verbatimText": "Dr. Cohen said extreme weather could continue for six to eight weeks after the split.\n\nThe effects of the polar vortex could become more frequent and severe. Scientists looking at links between climate change and the polar vortex believe that the rapidly warming Arctic could bring about more intense periods of cold snaps and storms, even as winters become shorter and warmer.",
+      "layerKey": "20190129-troposphere",
+      "panelImage": "textures/base-20190129-troposphere-36a36c566c9e.png",
+      "modelYaw": 62,
+      "orbitTilt": 26,
+      "particleMode": "aftereffects",
+      "particleColor": "#d9f4ff",
+      "accentColor": "#f4cf69",
+      "nodeOpacities": {
+        "globe": 1,
+        "opacity_target_1": 0.38,
+        "opacity_target_2": 0.46,
+        "opacity_target_3": 0.62,
+        "opacity_target_4": 0.7,
+        "opacity_target_5": 0.78
+      },
+      "visualFocus": "The same system remains visible while the story broadens from the event to possible recurring cold snaps and storms.",
+      "readerAction": "Advance/back through the closing context without moving around the room.",
+      "transition": "hold-context",
+      "dataFacts": [
+        "The closing beat preserves the post-visualization paragraphs about six-to-eight-week effects and possible links to a warming Arctic.",
+        "Sources: National Centers for Environmental Prediction; National Weather Service; National Oceanic and Atmospheric Administration; United States Department of Commerce; Judah Cohen of Atmospheric and Environmental Research; Mark Serreze of the National Snow and Ice Data Center; Zachary D. Lawrence of the New Mexico Tech Physics Department"
+      ],
+      "sourceTextPreservation": "The two source paragraphs immediately after the WebGL sequence are preserved as closing narration."
+    }
+  ],
+  "adaptationDeliverables": {
+    "concept": "A guided WebXR science room turns the source scroll graphic into a seated/standing polar-vortex briefing: the captured globe model floats at comfortable reading distance, source text advances one beat at a time, and dated wind/temperature layers appear as side panels while particle motion clarifies how a stable stratospheric vortex breaks apart and later drives Arctic air south.",
+    "storyBeatTransformationPlan": [
+      "Opening: preserve the headline, deck, byline/date and two lead paragraphs; stage the full captured model as the orienting object.",
+      "The Vortex Forms: map the Dec. 22 stratosphere slide to a single centered wind crown around the North Pole.",
+      "Splits Apart: map the Jan. 3 source slide to split gyres and more visible warm/jet-stream layers.",
+      "Then the Cold Arrives: map the Jan. 29 troposphere slide to southward blue cold-air flow and warped jet stream.",
+      "Aftereffects: preserve the two closing paragraphs and keep the system in view for causal continuity."
+    ],
+    "assetRolePlan": [
+      "models/vortex_190129_d-91cd3815cf18.glb: primary 3D story object.",
+      "Dated stratosphere/troposphere JSON and PNG layers: source evidence panels and beat metadata.",
+      "Wind and temperature key images: source legends for beat notes.",
+      "Cover imagery: opening context panel only; not a replacement for the model."
+    ],
+    "spatialLayoutPlan": "The reader stands at the center of a low-friction circular stage. The captured model sits ahead at eye level, a source layer panel sits to the right, the HTML HUD sits on desktop/mobile, and canvas text panels mirror narration inside immersive XR sessions.",
+    "interactionPlan": "Only Back, Replay, Pause, Notes and Next are exposed. XR controller select advances; squeeze pauses. There is no free locomotion.",
+    "transitionAndPacingPlan": "Each beat eases model yaw, layer opacity, particle behavior and source panel image over roughly one to two seconds. Motion is orbital or local to the model to avoid uncomfortable camera movement.",
+    "narrationAndTextPreservationPlan": "All important source narration is stored in beat.verbatimText: title/deck/byline, two opening paragraphs, all three WebGL slide annotations, and the two closing paragraphs.",
+    "webxrImplementationNotes": "The app uses Three.js, GLTFLoader and VRButton. It is built under the story container and is intended for secure-context serving from the package-root HTTPS server at the story-scoped URL.",
+    "ambiguitiesAssumptionsAndReview": [
+      "The captured data JSON for the Jan. 3 layer reports date 2016-11-20T00:00Z even though the source annotation says Jan. 3, 2019; the prototype keeps both by preserving source text and surfacing data metadata in notes.",
+      "Opacity target mesh names are generic in the GLB, so semantic roles are inferred from material names and source layering.",
+      "No unnecessary free exploration was added because the source is a short causal explainer."
+    ],
+    "generatedPrototype": "polar-vortex-extreme-cold/webxr-adaptation/"
+  }
+}

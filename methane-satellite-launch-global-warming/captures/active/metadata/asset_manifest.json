@@ -1,0 +1,496 @@
+[
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:54.739Z",
+    "asset_url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-facebookJumbo.jpg?year=2024&h=549&w=1050&s=abda4e246bba8bdc35c729d4eb6a3f96932875bfea7ed75d60cec2278bc6b592&k=ZQJBKqZ0VN",
+    "final_url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-facebookJumbo.jpg?year=2024&h=549&w=1050&s=abda4e246bba8bdc35c729d4eb6a3f96932875bfea7ed75d60cec2278bc6b592&k=ZQJBKqZ0VN",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/textures/2024-02-20-methanesat-3d-index-facebookJumbo-a6909fcbff1a.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 26867,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:56.284Z",
+    "asset_url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-googleFourByThree.jpg",
+    "final_url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-googleFourByThree.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/textures/2024-02-20-methanesat-3d-index-googleFourByThree-6eacab8b79b3.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 25943,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:56.359Z",
+    "asset_url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-mediumSquareAt3X.jpg",
+    "final_url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-mediumSquareAt3X.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/textures/2024-02-20-methanesat-3d-index-mediumSquareAt3X-5b37ef1c37e4.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 70837,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:54.909Z",
+    "asset_url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-videoSixteenByNine3000.jpg?year=2024&h=1690&w=3000&s=d359c22d89642ba7e236bf0181d092f8057b6e2f6134a821d2202136fbb49af9&k=ZQJBKqZ0VN&tw=1",
+    "final_url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-videoSixteenByNine3000.jpg?year=2024&h=1690&w=3000&s=d359c22d89642ba7e236bf0181d092f8057b6e2f6134a821d2202136fbb49af9&k=ZQJBKqZ0VN&tw=1",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/textures/2024-02-20-methanesat-3d-index-videoSixteenByNine3000-abd63ec6e3b4.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 133276,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:55.104Z",
+    "asset_url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-videoSixteenByNineJumbo1600.jpg",
+    "final_url": "https://static01.nyt.com/images/2024/03/03/multimedia/2024-02-20-methanesat-3d-index/2024-02-20-methanesat-3d-index-videoSixteenByNineJumbo1600.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/textures/2024-02-20-methanesat-3d-index-videoSixteenByNineJumbo1600-800fd3d7f3a6.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 84950,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:54.716Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/_big_assets/epic_1b_20240227022435_crop.png",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/_big_assets/epic_1b_20240227022435_crop.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/textures/epic_1b_20240227022435_crop-f779f03ea6dc.png",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 225023,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:54.630Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/_big_assets/methaneSAT_VRspec.glb",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/_big_assets/methaneSAT_VRspec.glb",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/models/methaneSAT_VRspec-7fb414f05a0c.glb",
+    "asset_type": "model",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 3357692,
+    "notes": [
+      "fetch",
+      "content_type:model/gltf-binary"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:56.271Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/env.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/env.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/scripts/env-22a64f32a06d.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 138,
+    "notes": [
+      "absolute URL in text",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:56.462Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/assets/_page.DfoImYCS.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/assets/_page.DfoImYCS.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/metadata/_page.DfoImYCS-0809fdc94f40.css",
+    "asset_type": "style",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 41911,
+    "notes": [
+      "absolute URL in text",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:54.958Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/assets/2.DfoImYCS.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/assets/2.DfoImYCS.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/metadata/2.DfoImYCS-4ae18131edfc.css",
+    "asset_type": "style",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 41911,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:54.957Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/assets/index.B915GTVN.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/assets/index.B915GTVN.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/metadata/index.B915GTVN-20fe6d6bb848.css",
+    "asset_type": "style",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 101,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:56.465Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/index.B0d3d2Mn.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/index.B0d3d2Mn.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/scripts/index.B0d3d2Mn-77e22604a2c7.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 934,
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:54.959Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/index.Di5b77lb.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/index.Di5b77lb.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/scripts/index.Di5b77lb-7dad49e3195c.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 2218,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:55.003Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/preload-helper.BQ24v_F8.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/preload-helper.BQ24v_F8.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/scripts/preload-helper.BQ24v_F8-c37630984db6.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 908,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:55.003Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/scheduler.B12crG6z.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/scheduler.B12crG6z.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/scripts/scheduler.B12crG6z-8748c4fc6958.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 9811,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:55.012Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/singletons.BUXixEOd.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/singletons.BUXixEOd.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/scripts/singletons.BUXixEOd-8725ca567078.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 3414,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:55.058Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/stores.B3Ybj1is.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/chunks/stores.B3Ybj1is.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/scripts/stores.B3Ybj1is-afb9625e9653.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 238,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:55.071Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/entry/app.BJHD5j28.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/entry/app.BJHD5j28.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/scripts/app.BJHD5j28-1b95c2b4561e.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 5230,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:55.054Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/entry/start.ISLdewqF.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/entry/start.ISLdewqF.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/scripts/start.ISLdewqF-e002e3db6cc9.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 28026,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:55.129Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/nodes/0.QMxLwvjh.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/nodes/0.QMxLwvjh.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/scripts/0.QMxLwvjh-ad34ac6dec83.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 595,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:54.330Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/nodes/1.CbRiI3is.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/nodes/1.CbRiI3is.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/scripts/1.CbRiI3is-63cc9530a093.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 784,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "script",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html",
+    "timestamp": "2026-06-08T15:17:54.478Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/nodes/2.Cbue5mpX.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/_app/immutable/nodes/2.Cbue5mpX.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active/scripts/2.Cbue5mpX-04989c88fb4e.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-02-20-methanesat-3d/6b0bff38-a706-477b-88be-10bd88854e60/_assets/",
+    "discovery_depth": 0,
+    "file_size": 1034147,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "other",
+      "content_type:application/javascript"
+    ]
+  }
+]

@@ -1,0 +1,1169 @@
+{
+  "input_file": "/Users/lutao/Desktop/web2vr_4/nyt_asset_discovery_carr-fire-ar-ul.json",
+  "output_root": "/Users/lutao/Desktop/web2vr_4/carr-fire-ar-ul_20260609T012803Z",
+  "story_url": "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html",
+  "filter_profile": "adaptation",
+  "story_prefixes": [],
+  "timestamp": "2026-06-09T01:28:25.877Z",
+  "collector_tool": "nyt-console-collector",
+  "collector_version": "1.0.0",
+  "candidates": [
+    {
+      "url": "https://static01.nyt.com/images/2018/08/03/us/promo-carr-arr/promo-carr-arr-facebookJumbo-v3.jpg?year=2018&h=549&w=1050&s=7e3c6793e4c70c1731f84e6c4fc2719d02834f91a94dcdd9c24f7cbf897aa057&k=ZQJBKqZ0VN",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/08/03/us/promo-carr-arr/promo-carr-arr-superJumbo-v3.jpg",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.611Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/08/03/us/promo-carr-arr/promo-carr-arr-videoSixteenByNineJumbo1600-v3.jpg",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.611Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/08/03/us/promo-carr-arr/promo-carr-arr-videoSixteenByNineJumbo1600-v3.jpg?year=2018&h=900&w=1600&s=3373b0bbc277e20c9003f07576863d5f5f849546dc5f8c72cac1db998c89b7e4&k=ZQJBKqZ0VN&tw=1",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/angel_cover_ar2.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/angel_cover_mobile2.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.616Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/angel_cover.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "css"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area2_after1-1200.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area2_after1-460.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area2_after1-600.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area2_after1-720.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area2_after1-990.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area2_after1-biggest.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area2_after1-little.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area2_beforer1-1200.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area2_beforer1-460.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area2_beforer1-600.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area2_beforer1-720.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area2_beforer1-990.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area2_beforer1-biggest.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area2_beforer1-little.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area3_after1-1200.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area3_after1-460.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area3_after1-600.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area3_after1-720.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area3_after1-990.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area3_after1-biggest.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area3_after1-little.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area3_before1-1200.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area3_before1-460.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area3_before1-600.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area3_before1-720.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area3_before1-990.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area3_before1-biggest.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/area3_before1-little.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/bed_wide.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/chimney_wide.png",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/field1200.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/first_after2-1200.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/first_after2-460.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/first_after2-600.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/first_after2-720.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/first_after2-990.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/first_after2-biggest.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/first_after2-little.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/first_before1-1200.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/first_before1-460.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/first_before1-600.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/first_before1-720.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/first_before1-990.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/first_before1-biggest.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/first_before1-little.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/slide_wide.png",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/fb/models/bed_webgl-anim-004.glb",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/fb/models/chimney_webgl-anim-008.glb",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/fb/models/slide_webgl-anim-023.glb",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/ui/dn_arrow.png",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "css"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.609Z"
+    },
+    {
+      "url": "https://www.nytimes.com/adx/bin/adxrun.html?jsonp=processAdx&page=www.nytimes.com%2Finteractive%2Fyr%2Fmo%2Fday%2Fus%2Fcarr-fire-ar-ul.html&positions=Inv1%2CInv2%2CInv3%2Cab1%2Cab2%2Cab3%2Cprop1%2Cprop2%2CAnchor%2CBar1%2CADX_CLIENTSIDE&autoconfirm=0&v=3&cpp=0&attributes=nyt5&keywords=Wildfires%2CAugmented+Reality+(Computers)%2CRedding+(Calif)&secureClientside=1",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.610Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/08/04/us/bed_webgl-anim-004.glb",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.611Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/08/04/us/bed_webgl-anim-mobile-005.glb",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.611Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.611Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/08/04/us/chimney_webgl-anim-008.glb",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.611Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/08/04/us/slide_webgl-anim-023.glb",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T01:28:03.611Z"
+    }
+  ],
+  "notes": [
+    "Collected from the browser page context without reading cookies, localStorage, sessionStorage, credentials, or private browser state.",
+    "Run NYTAssetCollector.export() again after scrolling if the story lazy-loads more assets."
+  ]
+}

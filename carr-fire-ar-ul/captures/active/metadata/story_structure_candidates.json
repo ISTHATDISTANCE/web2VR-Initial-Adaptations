@@ -1,0 +1,2066 @@
+{
+  "story_url": "https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html",
+  "timestamp": "2026-06-09T01:28:03.608Z",
+  "title": "A Fire Tornado Hit Their Neighborhood. This Is All That’s Left. - The New York Times",
+  "captions": [
+    {
+      "category": "caption",
+      "index": 0,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "span",
+      "id": "",
+      "className": "g-caption caption",
+      "text": "The remains of a row of houses on Menlo Way, a street in the Lake Keswick Estates area, which was devastated by the Carr fire."
+    }
+  ],
+  "scroll_steps": [],
+  "slides": [
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 0,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-athlete-name"
+      },
+      "text": ""
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 1,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-container"
+      },
+      "text": "Rotate the bed to investigate the fire’s aftermath."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 2,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide g-webgl-slide"
+      },
+      "text": "Rotate the bed to investigate the fire’s aftermath."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 3,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text"
+      },
+      "text": "Rotate the bed to investigate the fire’s aftermath."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 4,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-annotation-wrap"
+      },
+      "text": "Rotate the bed to investigate the fire’s aftermath."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 5,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-annotation"
+      },
+      "text": "Rotate the bed to investigate the fire’s aftermath."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 6,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-hotspot",
+        "data-index": "0"
+      },
+      "text": ""
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 7,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-athlete-name"
+      },
+      "text": ""
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 8,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-container"
+      },
+      "text": "Rotate the slide to explore the damage."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 9,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide g-webgl-slide"
+      },
+      "text": "Rotate the slide to explore the damage."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 10,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text"
+      },
+      "text": "Rotate the slide to explore the damage."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 11,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-annotation-wrap"
+      },
+      "text": "Rotate the slide to explore the damage."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 12,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-annotation"
+      },
+      "text": "Rotate the slide to explore the damage."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 13,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-hotspot",
+        "data-index": "0"
+      },
+      "text": ""
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 14,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-athlete-name"
+      },
+      "text": "undefined"
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 15,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-container"
+      },
+      "text": "Rotate the chimney. This was the only part of the home left standing."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 16,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide g-webgl-slide"
+      },
+      "text": "Rotate the chimney. This was the only part of the home left standing."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 17,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text"
+      },
+      "text": "Rotate the chimney. This was the only part of the home left standing."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 18,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-annotation-wrap"
+      },
+      "text": "Rotate the chimney. This was the only part of the home left standing."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 19,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-annotation"
+      },
+      "text": "Rotate the chimney. This was the only part of the home left standing."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 20,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-hotspot",
+        "data-index": "0"
+      },
+      "text": ""
+    }
+  ],
+  "headings": [
+    {
+      "category": "heading",
+      "index": 0,
+      "selector": "h1",
+      "tag": "h1",
+      "id": "",
+      "className": "story-heading interactive-headline",
+      "text": "A Fire Tornado Hit Their Neighborhood. This Is All That’s Left."
+    }
+  ],
+  "keyword_matches": [
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 305349,
+      "context": "ype\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathMobile\":\"bed_webgl-anim-mobile-005.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"1"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 305394,
+      "context": "\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathMobile\":\"bed_webgl-anim-mobile-005.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"v"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 305725,
+      "context": "}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the slide to explore the damage.\",\"position\":\".5\"}],\"models\":[{\"path\":\"slide_webgl-anim-023.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"v"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 306088,
+      "context": "alue\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the chimney. This was the only part of the home left standing.\",\"position\":\".5\"}],\"models\":[{\"path\":\"chimney_webgl-anim-008.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}}]; });\n  define('_nytg/201"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 100257,
+      "context": "family: nyt-franklin, Arial, helvetica, sans-serif;\n  font-weight: 400;\n  color: #ffffff;\n  opacity: .4;\n  width: 75%;\n  margin-left: auto;\n  margin-right: auto;\n}\n.g-ar-box .tiny-model {\n  position: absolute;\n  top: 5vh;\n  left: 0;\n  right: 0;\n  margin: 20px auto;\n  width: 240px;\n  bottom: 50vh;\n}\n.g-ar-box .tiny-model img {\n  -o-object-fit: contain;\n     object"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 100393,
+      "context": "to;\n  margin-right: auto;\n}\n.g-ar-box .tiny-model {\n  position: absolute;\n  top: 5vh;\n  left: 0;\n  right: 0;\n  margin: 20px auto;\n  width: 240px;\n  bottom: 50vh;\n}\n.g-ar-box .tiny-model img {\n  -o-object-fit: contain;\n     object-fit: contain;\n  width: 100%;\n  display: block;\n  margin: auto;\n  height: auto;\n  -o-object-position: 50% 50%;\n     object-position: 50%"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 193830,
+      "context": "a-template=\"{&quot;leadin_name&quot;:&quot;&quot;,&quot;leadin_sport&quot;:&quot;&quot;,&quot;leadin_prompt&quot;:&quot;Walk around the bed to explore the damage.&quot;,&quot;tiny_model&quot;:&quot;bed_tiny.png&quot;}\">\n    </div>\n\n    <div class=\"ar-progress\" id=\"ar-load-bar\"></div>\n\n    <div class=\"ar-skip-continue\">\n        CONTINUE READING ARTICLE\n        <di"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 244429,
+      "context": "ot;leadin_name&quot;:&quot;&quot;,&quot;leadin_sport&quot;:&quot;&quot;,&quot;leadin_prompt&quot;:&quot;Walk around the slide to investigate the fire’s aftermath.&quot;,&quot;tiny_model&quot;:&quot;slide_tiny.png&quot;}\">\n    </div>\n\n    <div class=\"ar-progress\" id=\"ar-load-bar\"></div>\n\n    <div class=\"ar-skip-continue\">\n        CONTINUE READING ARTICLE\n        <"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 295981,
+      "context": "uot;:&quot;&quot;,&quot;leadin_sport&quot;:&quot;&quot;,&quot;leadin_prompt&quot;:&quot;Walk around the chimney. This was the only part of the home left standing.&quot;,&quot;tiny_model&quot;:&quot;chimney_tiny.png&quot;}\">\n    </div>\n\n    <div class=\"ar-progress\" id=\"ar-load-bar\"></div>\n\n    <div class=\"ar-skip-continue\">\n        CONTINUE READING ARTICLE\n       "
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 305312,
+      "context": "webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathMobile\":\"bed_webgl-anim-mobile-005.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 305686,
+      "context": ",\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the slide to explore the damage.\",\"position\":\".5\"}],\"models\":[{\"path\":\"slide_webgl-anim-023.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 306047,
+      "context": "\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the chimney. This was the only part of the home left standing.\",\"position\":\".5\"}],\"models\":[{\"path\":\"chimney_webgl-anim-008.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 310947,
+      "context": "ng\":{\"placement\":\"0.25\",\"min\":\"0.30\",\"max\":\"1.0\",\"initial\":\"1.0\"},\"template\":{\"leadin_name\":\"\",\"leadin_sport\":\"\",\"leadin_prompt\":\"Walk around the bed to explore the damage.\",\"tiny_model\":\"bed_tiny.png\"},\"materialproperties\":{\"id\":\"main\",\"material\":\"main\",\"transparencymode\":\"2.0\"},\"sphere_of_interest\":{\"center\":{\"x\":\"0\",\"y\":\"0.5\",\"z\":\"0\"},\"radius\":\"1.5\"},\"hotspots"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 311959,
+      "context": ":\"0.25\",\"min\":\"0.30\",\"max\":\"1.0\",\"initial\":\"1.0\"},\"template\":{\"leadin_name\":\"\",\"leadin_sport\":\"\",\"leadin_prompt\":\"Walk around the slide to investigate the fire's aftermath.\",\"tiny_model\":\"slide_tiny.png\"},\"materialproperties\":{\"id\":\"main\",\"material\":\"main\",\"transparencymode\":\"2.0\"},\"sphere_of_interest\":{\"center\":{\"x\":\"0\",\"y\":\"0.5\",\"z\":\"0\"},\"radius\":\"1.5\"},\"hotspo"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 312993,
+      "context": ".30\",\"max\":\"1.0\",\"initial\":\"1.0\"},\"template\":{\"leadin_name\":\"\",\"leadin_sport\":\"\",\"leadin_prompt\":\"Walk around the chimney. This was the only part of the home left standing.\",\"tiny_model\":\"chimney_tiny.png\"},\"materialproperties\":{\"id\":\"main\",\"material\":\"main\",\"transparencymode\":\"2.0\"},\"sphere_of_interest\":{\"center\":{\"x\":\"0\",\"y\":\"0.5\",\"z\":\"0\"},\"radius\":\"1.5\"},\"hots"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 682,
+      "context": "e-40 viewport-large-41 viewport-large-50 viewport-large-51 viewport-large-60 viewport-large-70 viewport-large-80 has-js has-flexbox has-flexboxlegacy has-canvas has-canvastext has-webgl has-no-touch has-geolocation has-postmessage has-no-websqldatabase has-indexeddb has-hashchange has-history has-draganddrop has-websockets has-rgba has-hsla has-multiplebgs has-ba"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 112087,
+      "context": ".ar-bracket {\n  opacity: 0;\n}\nhtml.g-framing-mode .g-ar-box.ar-current-moment:before {\n  opacity: 0;\n}\nhtml.g-framing-mode .g-ar-box.ar-current-moment:after {\n  opacity: 0;\n}\nbody.webgl {\n  height: 100% !important;\n}\n.shell.webgl {\n  position: absolute;\n  height: 100%;\n  overflow: auto !important;\n  -webkit-overflow-scrolling: touch !important;\n}\n.g-webgl-window-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 112131,
+      "context": "-mode .g-ar-box.ar-current-moment:before {\n  opacity: 0;\n}\nhtml.g-framing-mode .g-ar-box.ar-current-moment:after {\n  opacity: 0;\n}\nbody.webgl {\n  height: 100% !important;\n}\n.shell.webgl {\n  position: absolute;\n  height: 100%;\n  overflow: auto !important;\n  -webkit-overflow-scrolling: touch !important;\n}\n.g-webgl-window-content {\n  visibility: hidden;\n  height: 10"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 112259,
+      "context": "\n}\nbody.webgl {\n  height: 100% !important;\n}\n.shell.webgl {\n  position: absolute;\n  height: 100%;\n  overflow: auto !important;\n  -webkit-overflow-scrolling: touch !important;\n}\n.g-webgl-window-content {\n  visibility: hidden;\n  height: 100%;\n}\n.g-webgl-background {\n  position: fixed;\n  top: 0;\n  left: 0;\n  height: 100vh;\n  width: 100vw;\n  z-index: -1;\n  background"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 112325,
+      "context": "tion: absolute;\n  height: 100%;\n  overflow: auto !important;\n  -webkit-overflow-scrolling: touch !important;\n}\n.g-webgl-window-content {\n  visibility: hidden;\n  height: 100%;\n}\n.g-webgl-background {\n  position: fixed;\n  top: 0;\n  left: 0;\n  height: 100vh;\n  width: 100vw;\n  z-index: -1;\n  background-color: transparent;\n  opacity: 0;\n  overflow: hidden;\n}\n#g-backdr"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 112954,
+      "context": "-select: none;\n       user-select: none;\n  background-color: #1a1a1a;\n}\n#g-backdrop-fallback.hide {\n  opacity: 0;\n}\n.g-slide-container {\n  height: 100%;\n  position: relative;\n}\n.g-webgl-slide {\n  position: absolute;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n  max-width: 1280px;\n  margin-left: auto;\n  marg"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 113160,
+      "context": "absolute;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n  max-width: 1280px;\n  margin-left: auto;\n  margin-right: auto;\n}\n.g-webgl-slide .g-slide-text {\n  position: relative;\n  height: auto;\n  top: 0vh;\n  left: 0;\n}\n.g-webgl-slide .g-slide-text .g-slide-text-annotation-wrap {\n  bottom: 0;\n  width: 100%;\n}\n.g-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 113254,
+      "context": "rection: column;\n  max-width: 1280px;\n  margin-left: auto;\n  margin-right: auto;\n}\n.g-webgl-slide .g-slide-text {\n  position: relative;\n  height: auto;\n  top: 0vh;\n  left: 0;\n}\n.g-webgl-slide .g-slide-text .g-slide-text-annotation-wrap {\n  bottom: 0;\n  width: 100%;\n}\n.g-webgl-slide .g-slide-hotspot {\n  position: relative;\n  height: auto;\n}\n.g-slide-text-athlete-n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 113345,
+      "context": "-slide .g-slide-text {\n  position: relative;\n  height: auto;\n  top: 0vh;\n  left: 0;\n}\n.g-webgl-slide .g-slide-text .g-slide-text-annotation-wrap {\n  bottom: 0;\n  width: 100%;\n}\n.g-webgl-slide .g-slide-hotspot {\n  position: relative;\n  height: auto;\n}\n.g-slide-text-athlete-name,\n.g-slide-text-athlete-description {\n  pointer-events: none;\n  display: none;\n}\n.g-slid"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 114692,
+      "context": "acing: 0.05em;\n  color: #e5e5e5;\n}\n.viewport-medium .g-slide-text-athlete-description {\n  font-size: 22px;\n  top: 87px;\n}\n.g-slide-text-annotation-wrap {\n  overflow: visible;\n}\n.g-webgl-slide .g-slide-text-annotation {\n  padding: 30px;\n  color: #efefef;\n  font-family: \"nyt-franklin\", arial, helvetica, sans-serif;\n  font-size: 17px;\n  line-height: 23px;\n  border-r"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 114894,
+      "context": "ext-annotation {\n  padding: 30px;\n  color: #efefef;\n  font-family: \"nyt-franklin\", arial, helvetica, sans-serif;\n  font-size: 17px;\n  line-height: 23px;\n  border-radius: 3px;\n}\n.g-webgl-slide .g-slide-text-annotation strong {\n  display: block;\n  font-size: 0.9em;\n  text-transform: uppercase;\n}\n@media (min-width: 736px) {\n  .g-webgl-slide .g-slide-text-annotation "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 115042,
+      "context": "3px;\n  border-radius: 3px;\n}\n.g-webgl-slide .g-slide-text-annotation strong {\n  display: block;\n  font-size: 0.9em;\n  text-transform: uppercase;\n}\n@media (min-width: 736px) {\n  .g-webgl-slide .g-slide-text-annotation {\n    margin-left: 15px !important;\n  }\n}\n.g-webgl-window {\n  position: relative;\n  display: none;\n  padding-top: 60vh;\n  padding-bottom: 70vh;\n}\n.g"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 115124,
+      "context": "splay: block;\n  font-size: 0.9em;\n  text-transform: uppercase;\n}\n@media (min-width: 736px) {\n  .g-webgl-slide .g-slide-text-annotation {\n    margin-left: 15px !important;\n  }\n}\n.g-webgl-window {\n  position: relative;\n  display: none;\n  padding-top: 60vh;\n  padding-bottom: 70vh;\n}\n.g-webgl-loader {\n  width: 100vw;\n  height: 100%;\n  opacity: 0;\n}\n.g-webgl-loader .g"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 115228,
+      "context": "slide .g-slide-text-annotation {\n    margin-left: 15px !important;\n  }\n}\n.g-webgl-window {\n  position: relative;\n  display: none;\n  padding-top: 60vh;\n  padding-bottom: 70vh;\n}\n.g-webgl-loader {\n  width: 100vw;\n  height: 100%;\n  opacity: 0;\n}\n.g-webgl-loader .g-webgl-loader-text {\n  font: 500 17px/22px nyt-franklin;\n  letter-spacing: 0.05em;\n  color: #e5e5e5;\n  p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 115294,
+      "context": "\n  }\n}\n.g-webgl-window {\n  position: relative;\n  display: none;\n  padding-top: 60vh;\n  padding-bottom: 70vh;\n}\n.g-webgl-loader {\n  width: 100vw;\n  height: 100%;\n  opacity: 0;\n}\n.g-webgl-loader .g-webgl-loader-text {\n  font: 500 17px/22px nyt-franklin;\n  letter-spacing: 0.05em;\n  color: #e5e5e5;\n  position: fixed;\n  text-align: left;\n  height: 20px;\n  width: 100px"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 115310,
+      "context": "window {\n  position: relative;\n  display: none;\n  padding-top: 60vh;\n  padding-bottom: 70vh;\n}\n.g-webgl-loader {\n  width: 100vw;\n  height: 100%;\n  opacity: 0;\n}\n.g-webgl-loader .g-webgl-loader-text {\n  font: 500 17px/22px nyt-franklin;\n  letter-spacing: 0.05em;\n  color: #e5e5e5;\n  position: fixed;\n  text-align: left;\n  height: 20px;\n  width: 100px;\n  margin-left:"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 115537,
+      "context": "ranklin;\n  letter-spacing: 0.05em;\n  color: #e5e5e5;\n  position: fixed;\n  text-align: left;\n  height: 20px;\n  width: 100px;\n  margin-left: calc(50% - 31px);\n  top: calc(50%);\n}\n.g-webgl-fake-camera {\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100vw;\n  height: 100vh;\n  z-index: -1;\n}\n.g-webgl-progress-indicator {\n  position: fixed;\n  display: -ms-flexbox;\n  "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 115650,
+      "context": "th: 100px;\n  margin-left: calc(50% - 31px);\n  top: calc(50%);\n}\n.g-webgl-fake-camera {\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100vw;\n  height: 100vh;\n  z-index: -1;\n}\n.g-webgl-progress-indicator {\n  position: fixed;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n  width: 10px;\n  height: 10vh;\n  right"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 115936,
+      "context": "n: column;\n      flex-direction: column;\n  width: 10px;\n  height: 10vh;\n  right: 10px;\n  top: 45vh;\n  background-color: transparent;\n  opacity: 0;\n  display: none !important;\n}\n.g-webgl-progress-indicator-dot-container {\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n  -ms-flex-align: center;\n      align-items"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 116236,
+      "context": "ex-direction: column;\n  -ms-flex-align: center;\n      align-items: center;\n  -ms-flex-pack: center;\n      justify-content: center;\n  -ms-flex-positive: 1;\n      flex-grow: 1;\n}\n.g-webgl-progress-indicator-dot {\n  opacity: .4;\n  height: 6px;\n  width: 6px;\n  border-radius: 3px;\n  background-color: #cccccc;\n}\n.g-slide-text-annotation {\n  left: 0;\n  pointer-events: n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 134847,
+      "context": "r-spacing: 1.5px;\n}\n@media screen and (max-width: 768px) {\n  h1.story-heading.interactive-headline:before {\n    letter-spacing: 1px;\n    font: 100 14px/30px nyt-franklin;\n  }\n}\n.g-webgl-slide {\n  max-width: 1600px;\n}\n.g-slide-text-annotation {\n  margin: auto;\n}\n.viewport-small-20 .g-slide-text-annotation {\n  right: auto;\n}\n.g-slide-text-annotation img.g-important"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 138368,
+      "context": "build.js\" as=\"script\">\n\n\n\n\n<div class=\"g-fake-camera g-ar-supported-only\"></div>\n<div id=\"g-backdrop-fallback\" class=\"g-ar-fallback-only\" style=\"opacity: 0.0412583;\"><div class=\"g-webgl-background\"></div><canvas width=\"6880\" height=\"2704\" style=\"width: 3440px; height: 1352px; opacity: 1;\"></canvas></div>\n<div id=\"g-cover-fallback\" class=\"g-ar-fallback-only\" style"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 140403,
+      "context": "you want to skip it for now, you can <a href=\"https://www.stg.nytimes.com/interactive/2018/08/29/style/fashion-week-test-ar-ul.html?nytapp=true&amp;forceFallbackMode=true&amp;mode=webgl\">view an alternate immersive experience instead.</a></p>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-note g-ar-fallback-only\">\n    \n\n      \n\n      <p>We’re i"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 194672,
+      "context": "div>\n    <div class=\"ar-bracket ar-bracket-br\"></div>\n</div>\n\n\n<div class=\"ar-trigger g-ar-out g-ar-out-0\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block; height: 100vh;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-\" data-index=\"\" style=\"visibility: visible;\">\n  <div class=\"g"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 194761,
+      "context": "r-out g-ar-out-0\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block; height: 100vh;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-\" data-index=\"\" style=\"visibility: visible;\">\n  <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">\n   "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 194784,
+      "context": ">\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block; height: 100vh;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-\" data-index=\"\" style=\"visibility: visible;\">\n  <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">\n    \n    \t<div class=\"g-sl"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 194975,
+      "context": "-\" data-index=\"\" style=\"visibility: visible;\">\n  <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">\n    \n    \t<div class=\"g-slide g-webgl-slide\" style=\"top: 50%;\">\n\t\t\t\t <div class=\"g-slide-text\">\n           <div class=\"g-slide-text-annotation-wrap\">\n             <div class=\"g-slide-text-annotation\">Rotate the bed to"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 195345,
+      "context": "stigate the fire’s aftermath.</div>\n           </div>\n         </div>\n         <div class=\"g-slide-hotspot\" data-index=\"0\"></div>\n\t\t\t</div>\n    \n\t</div>\n</div>\n\n\n    <div class=\"g-webgl-loader\" style=\"opacity: 0; display: none;\"><div class=\"g-webgl-loader-text\">Loading..</div></div></div>\n\n    \n\n    <div class=\"g-item g-section\">\n\n      \n\n      \n\n    \n\n    \n\n    "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 195408,
+      "context": "</div>\n         <div class=\"g-slide-hotspot\" data-index=\"0\"></div>\n\t\t\t</div>\n    \n\t</div>\n</div>\n\n\n    <div class=\"g-webgl-loader\" style=\"opacity: 0; display: none;\"><div class=\"g-webgl-loader-text\">Loading..</div></div></div>\n\n    \n\n    <div class=\"g-item g-section\">\n\n      \n\n      \n\n    \n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-text \">\n    \n\n      \n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 245273,
+      "context": "div>\n    <div class=\"ar-bracket ar-bracket-br\"></div>\n</div>\n\n\n<div class=\"ar-trigger g-ar-out g-ar-out-1\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block; height: 100vh;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-\" data-index=\"\" style=\"visibility: visible;\">\n  <div class=\"g"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 245362,
+      "context": "r-out g-ar-out-1\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block; height: 100vh;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-\" data-index=\"\" style=\"visibility: visible;\">\n  <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">\n   "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 245385,
+      "context": ">\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block; height: 100vh;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-\" data-index=\"\" style=\"visibility: visible;\">\n  <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">\n    \n    \t<div class=\"g-sl"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 245576,
+      "context": "-\" data-index=\"\" style=\"visibility: visible;\">\n  <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">\n    \n    \t<div class=\"g-slide g-webgl-slide\" style=\"top: 50%;\">\n\t\t\t\t <div class=\"g-slide-text\">\n           <div class=\"g-slide-text-annotation-wrap\">\n             <div class=\"g-slide-text-annotation\">Rotate the slide "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 245934,
+      "context": " slide to explore the damage.</div>\n           </div>\n         </div>\n         <div class=\"g-slide-hotspot\" data-index=\"0\"></div>\n\t\t\t</div>\n    \n\t</div>\n</div>\n\n\n    <div class=\"g-webgl-loader\" style=\"opacity: 0; display: none;\"><div class=\"g-webgl-loader-text\">Loading...</div></div></div>\n\n    \n\n    <div class=\"g-item g-section\">\n\n      \n\n      \n\n    \n\n    \n\n   "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 245997,
+      "context": "</div>\n         <div class=\"g-slide-hotspot\" data-index=\"0\"></div>\n\t\t\t</div>\n    \n\t</div>\n</div>\n\n\n    <div class=\"g-webgl-loader\" style=\"opacity: 0; display: none;\"><div class=\"g-webgl-loader-text\">Loading...</div></div></div>\n\n    \n\n    <div class=\"g-item g-section\">\n\n      \n\n      \n\n    \n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-text \">\n    \n\n      "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 296827,
+      "context": "div>\n    <div class=\"ar-bracket ar-bracket-br\"></div>\n</div>\n\n\n<div class=\"ar-trigger g-ar-out g-ar-out-2\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block; height: 100vh;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-\" data-index=\"\" style=\"visibility: visible;\">\n  <div class=\"g"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 296916,
+      "context": "r-out g-ar-out-2\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block; height: 100vh;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-\" data-index=\"\" style=\"visibility: visible;\">\n  <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"><span>undefined</span></div>\n\t<div class=\"g"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 296939,
+      "context": ">\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block; height: 100vh;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-\" data-index=\"\" style=\"visibility: visible;\">\n  <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"><span>undefined</span></div>\n\t<div class=\"g-slide-container\">\n    "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 297152,
+      "context": "=\"visibility: visible;\">\n  <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"><span>undefined</span></div>\n\t<div class=\"g-slide-container\">\n    \n    \t<div class=\"g-slide g-webgl-slide\" style=\"top: 50%;\">\n\t\t\t\t <div class=\"g-slide-text\">\n           <div class=\"g-slide-text-annotation-wrap\">\n             <div class=\"g-slide-text-annotation\">Rotate the chimne"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 297540,
+      "context": "rt of the home left standing.</div>\n           </div>\n         </div>\n         <div class=\"g-slide-hotspot\" data-index=\"0\"></div>\n\t\t\t</div>\n    \n\t</div>\n</div>\n\n\n    <div class=\"g-webgl-loader\" style=\"opacity: 0; display: none;\"><div class=\"g-webgl-loader-text\">Loading...</div></div></div>\n\n    \n\n    <div class=\"g-item g-section\">\n\n      \n\n      \n\n    \n\n    \n\n   "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 297603,
+      "context": "</div>\n         <div class=\"g-slide-hotspot\" data-index=\"0\"></div>\n\t\t\t</div>\n    \n\t</div>\n</div>\n\n\n    <div class=\"g-webgl-loader\" style=\"opacity: 0; display: none;\"><div class=\"g-webgl-loader-text\">Loading...</div></div></div>\n\n    \n\n    <div class=\"g-item g-section\">\n\n      \n\n      \n\n    \n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-text \">\n    \n\n      "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 304727,
+      "context": "  <div class=\"g-escape-indicator-screen\">\n    <div class=\"g-escape-indicator\"></div>\n  </div>\n</div>\n\n\n\n<script>\n  window.ImageBitmap = window.ImageBitmap || function() {}; // for webgl VideoTexture, needs to be defined\n  var _gaq = _gaq || [];\n  define('_nytg/2018-ar-project/assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 305132,
+      "context": "8/'; });\n  define('_nytg/2018-ar-project/big-assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/'; });\n  define('_nytg/2018-ar-project/webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"model"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 305175,
+      "context": "g-assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/'; });\n  define('_nytg/2018-ar-project/webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathM"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 305334,
+      "context": ") { return [{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathMobile\":\"bed_webgl-anim-mobile-005.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 305372,
+      "context": "lue\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathMobile\":\"bed_webgl-anim-mobile-005.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"typ"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 305561,
+      "context": "m-mobile-005.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the slide to explore the damage.\",\"position\":\".5\"}],\"models\":[{\"path\":\"slide_webgl-anim-023.glb\",\"rotateOnScroll\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 305710,
+      "context": "\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the slide to explore the damage.\",\"position\":\".5\"}],\"models\":[{\"path\":\"slide_webgl-anim-023.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"web"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 305892,
+      "context": "bgl-anim-023.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the chimney. This was the only part of the home left standing.\",\"position\":\".5\"}],\"models\":[{\"path\":\"chimney_webg"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 306073,
+      "context": "ebgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the chimney. This was the only part of the home left standing.\",\"position\":\".5\"}],\"models\":[{\"path\":\"chimney_webgl-anim-008.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}}]; });\n  defi"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 323555,
+      "context": "viewport-item last-item\">\n        <a href=\"https://www.nytimes.com/subscription?campaignId=37WXW\">Subscriptions</a>\n      </li>\n    </ul>\n  </nav>\n</footer>\n  </div>\n<div class=\"g-webgl-loader\"></div></div>\n<script>\nrequire(['foundation/main'], function () {\n  require(['interactive/main']);\n  require(['jquery/nyt', 'foundation/views/page-manager'], function ($, p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 369724,
+      "context": "isually-hidden\">Close this modal window</span></button>\n<div class=\"modal-pointer modal-pointer-left-top\"><div class=\"modal-pointer-conceal\"></div></div>\n</div></div><div class=\"g-webgl-fake-camera\"></div><div id=\"user-settings-modal\" class=\"modal-container user-settings-modal-container\" style=\"display: none;\"><div class=\"overlay\" style=\"display: none;\"></div>\n<d"
+    },
+    {
+      "source": "page_html",
+      "keyword": "three",
+      "index": 302086,
+      "context": "3d-ul.html\">\n\t\t<div class=\"wide-thumb\">\n\t\t\t<img src=\"https://static01.nyt.com/images/2018/05/01/science/exploring-mars-ar-3d-ul-1525117240747/exploring-mars-ar-3d-ul-1525117240747-threeByTwoSmallAt2X.jpg\">\n\t\t</div>\n\t\t<h2 class=\"story-heading\">Explore InSight, NASA’s Latest Mission to Mars</h2>\n\t</a>\n</article>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "three",
+      "index": 302704,
+      "context": "m/images/2018/03/22/arts/design/bowie-costumes-ar-3d-ul-1521581553549/bowie-costumes-ar-3d-ul-1521581553549-videoLarge-v2.jpg\">\n\t\t</div>\n\t\t<h2 class=\"story-heading\">David Bowie in Three Dimensions</h2>\n\t</a>\n</article>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-custom-related \">\n    \n\n      \n\n      <article class=\"story theme-summary \">\n\t<a"
+    },
+    {
+      "source": "page_html",
+      "keyword": "three",
+      "index": 303753,
+      "context": "ide-thumb\">\n\t\t\t<img src=\"https://static01.nyt.com/images/2018/02/02/sports/olympics/nyt-ar-augmented-reality-guide-1517541633448/nyt-ar-augmented-reality-guide-1517541633448-mediumThreeByTwo440.png\">\n\t\t</div>\n\t\t<h2 class=\"story-heading\">Your Guide to Augmented Reality in The Times</h2>\n\t</a>\n</article>\n\n\n    </div>\n\n    \n\n    \n\n      \n\n      \n\n    </div>\n\n    \n  "
+    },
+    {
+      "source": "page_html",
+      "keyword": "scene",
+      "index": 301022,
+      "context": "-reality-ar-ul-1529877138805/douma-syria-chemical-attack-augmented-reality-ar-ul-1529877138805-videoLarge.jpg\">\n\t\t</div>\n\t\t<h2 class=\"story-heading\">How We Created a Virtual Crime Scene to Investigate Syria’s Chemical Attack</h2>\n\t</a>\n</article>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-custom-related \">\n    \n\n      \n\n      <article class"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 15203,
+      "context": "ent=\"[object Object]\"><meta data-rh=\"true\" name=\"adtargeting\" content=\"{&quot;adBlocker&quot;:false,&quot;adTargeting&quot;:{}}\"><link data-rh=\"true\" rel=\"shortcut icon\" href=\"/vi-assets/static-assets/favicon-d2483f10ef688e6f89e23806b9700298.ico\"><link data-rh=\"true\" rel=\"apple-touch-icon\" href=\"/vi-assets/static-assets/apple-touch-icon-28865b72953380a40aa4331810"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 15217,
+      "context": "bject]\"><meta data-rh=\"true\" name=\"adtargeting\" content=\"{&quot;adBlocker&quot;:false,&quot;adTargeting&quot;:{}}\"><link data-rh=\"true\" rel=\"shortcut icon\" href=\"/vi-assets/static-assets/favicon-d2483f10ef688e6f89e23806b9700298.ico\"><link data-rh=\"true\" rel=\"apple-touch-icon\" href=\"/vi-assets/static-assets/apple-touch-icon-28865b72953380a40aa43318108876cb.png\"><l"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 15324,
+      "context": "t;:{}}\"><link data-rh=\"true\" rel=\"shortcut icon\" href=\"/vi-assets/static-assets/favicon-d2483f10ef688e6f89e23806b9700298.ico\"><link data-rh=\"true\" rel=\"apple-touch-icon\" href=\"/vi-assets/static-assets/apple-touch-icon-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"144×144\" href=\"/vi-assets/static-assets/ios-ip"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 15338,
+      "context": "data-rh=\"true\" rel=\"shortcut icon\" href=\"/vi-assets/static-assets/favicon-d2483f10ef688e6f89e23806b9700298.ico\"><link data-rh=\"true\" rel=\"apple-touch-icon\" href=\"/vi-assets/static-assets/apple-touch-icon-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"144×144\" href=\"/vi-assets/static-assets/ios-ipad-144x144-288"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 15482,
+      "context": "touch-icon\" href=\"/vi-assets/static-assets/apple-touch-icon-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"144×144\" href=\"/vi-assets/static-assets/ios-ipad-144x144-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"114×114\" href=\"/vi-assets/static-assets/ios-ip"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 15496,
+      "context": "ef=\"/vi-assets/static-assets/apple-touch-icon-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"144×144\" href=\"/vi-assets/static-assets/ios-ipad-144x144-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"114×114\" href=\"/vi-assets/static-assets/ios-iphone-114x144-0"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 15640,
+      "context": "s=\"144×144\" href=\"/vi-assets/static-assets/ios-ipad-144x144-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"114×114\" href=\"/vi-assets/static-assets/ios-iphone-114x144-080e7ec6514fdc62bcbb7966d9b257d2.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" href=\"/vi-assets/static-assets/ios-default-homescre"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 15654,
+      "context": "ef=\"/vi-assets/static-assets/ios-ipad-144x144-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"114×114\" href=\"/vi-assets/static-assets/ios-iphone-114x144-080e7ec6514fdc62bcbb7966d9b257d2.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" href=\"/vi-assets/static-assets/ios-default-homescreen-57x57-43808"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 15784,
+      "context": "composed\" sizes=\"114×114\" href=\"/vi-assets/static-assets/ios-iphone-114x144-080e7ec6514fdc62bcbb7966d9b257d2.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" href=\"/vi-assets/static-assets/ios-default-homescreen-57x57-43808a4cd5333b648057a01624d84960.png\">\n<link id=\"legacy-zam5nzz\" rel=\"stylesheet\" type=\"text/css\" href=\"https://typeface.nyt.com/css/za"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 15798,
+      "context": "s=\"114×114\" href=\"/vi-assets/static-assets/ios-iphone-114x144-080e7ec6514fdc62bcbb7966d9b257d2.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" href=\"/vi-assets/static-assets/ios-default-homescreen-57x57-43808a4cd5333b648057a01624d84960.png\">\n<link id=\"legacy-zam5nzz\" rel=\"stylesheet\" type=\"text/css\" href=\"https://typeface.nyt.com/css/zam5nzz.css\" med"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 16057,
+      "context": "k id=\"legacy-zam5nzz\" rel=\"stylesheet\" type=\"text/css\" href=\"https://typeface.nyt.com/css/zam5nzz.css\" media=\"all\">\n<link rel=\"stylesheet\" type=\"text/css\" media=\"screen\" href=\"/vi-assets/static-assets/nyt5/20190823-143533-mbipe/css/styles.css\">\n\n<style>.interactive-graphic > iframe { margin-left: auto !important; margin-right: auto !important; }</style>\n\n      <s"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 16071,
+      "context": "am5nzz\" rel=\"stylesheet\" type=\"text/css\" href=\"https://typeface.nyt.com/css/zam5nzz.css\" media=\"all\">\n<link rel=\"stylesheet\" type=\"text/css\" media=\"screen\" href=\"/vi-assets/static-assets/nyt5/20190823-143533-mbipe/css/styles.css\">\n\n<style>.interactive-graphic > iframe { margin-left: auto !important; margin-right: auto !important; }</style>\n\n      <script>\n      ("
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 34351,
+      "context": "js');\n\n        window.apstag.init({\n            pubID: '3030',\n            adServer: 'googletag'\n        });\n      }\n    }\n})();\n</script>\n<script>\nvar require = {\n  baseUrl: '/vi-assets/static-assets/nyt5/decom-userinfo/js/',\n  waitSeconds: 20,\n  paths: {\n    'videoFactory': 'https://static01.nyt.com/js2/build/video/2.0/videofactoryrequire',\n    'videoPlaylist':"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 34365,
+      "context": " window.apstag.init({\n            pubID: '3030',\n            adServer: 'googletag'\n        });\n      }\n    }\n})();\n</script>\n<script>\nvar require = {\n  baseUrl: '/vi-assets/static-assets/nyt5/decom-userinfo/js/',\n  waitSeconds: 20,\n  paths: {\n    'videoFactory': 'https://static01.nyt.com/js2/build/video/2.0/videofactoryrequire',\n    'videoPlaylist': 'https://stat"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 35055,
+      "context": "dow.NYT_PLATFORM = 'nyt5';\nwindow.NYT_CONTEXT = 'inline';\nwindow.NYT_ENVIRONMENT = 'prd';\n\n</script>\n\n<!--[if (gte IE 9)|!(IE)]> <!-->\n<script data-main=\"foundation/main\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/framework.js\"></script>\n<!--<![endif]-->\n<!--[if lt IE 9]>\n<script>require.map = { '*': { 'foundation/main': 'foundation/legacy_main' } };</s"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 35069,
+      "context": "RM = 'nyt5';\nwindow.NYT_CONTEXT = 'inline';\nwindow.NYT_ENVIRONMENT = 'prd';\n\n</script>\n\n<!--[if (gte IE 9)|!(IE)]> <!-->\n<script data-main=\"foundation/main\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/framework.js\"></script>\n<!--<![endif]-->\n<!--[if lt IE 9]>\n<script>require.map = { '*': { 'foundation/main': 'foundation/legacy_main' } };</script>\n<script"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 35299,
+      "context": "pt>\n<!--<![endif]-->\n<!--[if lt IE 9]>\n<script>require.map = { '*': { 'foundation/main': 'foundation/legacy_main' } };</script>\n<script data-main=\"foundation/legacy_main\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/framework.js\"></script>\n<![endif]-->\n<script>\nrequire(['foundation/main'], function () {\n  require(['auth/mtr']);\n});\n</script>\n<style>\n.nyt-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 35313,
+      "context": "if]-->\n<!--[if lt IE 9]>\n<script>require.map = { '*': { 'foundation/main': 'foundation/legacy_main' } };</script>\n<script data-main=\"foundation/legacy_main\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/framework.js\"></script>\n<![endif]-->\n<script>\nrequire(['foundation/main'], function () {\n  require(['auth/mtr']);\n});\n</script>\n<style>\n.nyt-hide-shell #ma"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 54621,
+      "context": "g:f.props&&f.props.adTargeting||{}},f}()}();</script>\n<script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodule=\"foundation/main\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/foundation/main.js\"></script><script src=\"https://config.aps.amazon-adsystem.com/configs/3030\" type=\"text/javascript\" async=\"async\"></script>"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 54635,
+      "context": "rops.adTargeting||{}},f}()}();</script>\n<script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodule=\"foundation/main\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/foundation/main.js\"></script><script src=\"https://config.aps.amazon-adsystem.com/configs/3030\" type=\"text/javascript\" async=\"async\"></script><script src=\"h"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 55214,
+      "context": "com/js/mtr.js\"></script><script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodule=\"shared/interactive/instances/app-communicator\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/shared/interactive/instances/app-communicator.js\"></script><script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" da"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 55228,
+      "context": "></script><script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodule=\"shared/interactive/instances/app-communicator\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/shared/interactive/instances/app-communicator.js\"></script><script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodu"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 55778,
+      "context": "69c0f6ce0df658df1c1bef12f1d4a5878/build.js\"></script><script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodule=\"interactive/main\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/interactive/main.js\"></script><script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodule=\"shared/inte"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 55792,
+      "context": "df1c1bef12f1d4a5878/build.js\"></script><script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodule=\"interactive/main\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/interactive/main.js\"></script><script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodule=\"shared/interactive/views/"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 56004,
+      "context": "teractive/main.js\"></script><script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodule=\"shared/interactive/views/app-communicator\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/shared/interactive/views/app-communicator.js\"></script><meta http-equiv=\"origin-trial\" content=\"AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 56018,
+      "context": ".js\"></script><script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodule=\"shared/interactive/views/app-communicator\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/shared/interactive/views/app-communicator.js\"></script><meta http-equiv=\"origin-trial\" content=\"AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvB"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 58085,
+      "context": "101/gpt\" rel=\"compression-dictionary\"><script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodule=\"foundation/lib/underscore/1.6.0\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/foundation/lib/underscore/1.6.0.js\"></script><script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodu"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 58099,
+      "context": "compression-dictionary\"><script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodule=\"foundation/lib/underscore/1.6.0\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/foundation/lib/underscore/1.6.0.js\"></script><script type=\"text/javascript\" charset=\"utf-8\" async=\"\" data-requirecontext=\"_\" data-requiremodule=\"https://ww"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 61234,
+      "context": "y-hidden\">The New York Times</span>\n        <svg class=\"nyt-logo\" width=\"163\" height=\"30\" role=\"img\" aria-label=\"The New York Times\"><image width=\"163\" height=\"30\" xlink:href=\"/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-white-163x30.svg\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-white-163x"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 61248,
+      "context": "New York Times</span>\n        <svg class=\"nyt-logo\" width=\"163\" height=\"30\" role=\"img\" aria-label=\"The New York Times\"><image width=\"163\" height=\"30\" xlink:href=\"/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-white-163x30.svg\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-white-163x30.png\" alt=\"T"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 61335,
+      "context": "aria-label=\"The New York Times\"><image width=\"163\" height=\"30\" xlink:href=\"/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-white-163x30.svg\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-white-163x30.png\" alt=\"The New York Times\" border=\"0\"></image></svg><img src=\"/vi-assets/static-assets/nyt5/dec"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 61349,
+      "context": "e New York Times\"><image width=\"163\" height=\"30\" xlink:href=\"/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-white-163x30.svg\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-white-163x30.png\" alt=\"The New York Times\" border=\"0\"></image></svg><img src=\"/vi-assets/static-assets/nyt5/decom-userinfo/im"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 61491,
+      "context": "te-163x30.svg\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-white-163x30.png\" alt=\"The New York Times\" border=\"0\"></image></svg><img src=\"/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-163x30.png\" class=\"nyt-logo-print\" alt=\"The New York Times\"></a>\n      </h2>\n      <script>\n        window.magn"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 61505,
+      "context": " src=\"/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-white-163x30.png\" alt=\"The New York Times\" border=\"0\"></image></svg><img src=\"/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-163x30.png\" class=\"nyt-logo-print\" alt=\"The New York Times\"></a>\n      </h2>\n      <script>\n        window.magnum.writeLogo('"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 61703,
+      "context": "userinfo/images/foundation/logos/nyt-logo-163x30.png\" class=\"nyt-logo-print\" alt=\"The New York Times\"></a>\n      </h2>\n      <script>\n        window.magnum.writeLogo('small', '/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/', 'us', 'masthead-theme-transparent-ffffff', 'standard', 'branding-heading-link', 'interactive');\n      </script>\n     "
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 61717,
+      "context": "s/foundation/logos/nyt-logo-163x30.png\" class=\"nyt-logo-print\" alt=\"The New York Times\"></a>\n      </h2>\n      <script>\n        window.magnum.writeLogo('small', '/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/', 'us', 'masthead-theme-transparent-ffffff', 'standard', 'branding-heading-link', 'interactive');\n      </script>\n      <h3 class=\"br"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 82852,
+      "context": "text-align: center;\n}\n.story.theme-main .story-footer .interactive-byline .byline-dateline .byline {\n  font-family: \"nyt-franklin\", arial, sans-serif;\n  font-weight: 500;\n}\n/* top asset */\n.g-top-asset {\n  margin-left: auto;\n  margin-right: auto;\n  margin-bottom: 20px;\n}\n.g-top-asset img {\n  width: 100%;\n}\n/* body text */\n.g-body {\n  max-width: 570px;\n  margin-le"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 82868,
+      "context": "er;\n}\n.story.theme-main .story-footer .interactive-byline .byline-dateline .byline {\n  font-family: \"nyt-franklin\", arial, sans-serif;\n  font-weight: 500;\n}\n/* top asset */\n.g-top-asset {\n  margin-left: auto;\n  margin-right: auto;\n  margin-bottom: 20px;\n}\n.g-top-asset img {\n  width: 100%;\n}\n/* body text */\n.g-body {\n  max-width: 570px;\n  margin-left: auto;\n  marg"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 82951,
+      "context": "{\n  font-family: \"nyt-franklin\", arial, sans-serif;\n  font-weight: 500;\n}\n/* top asset */\n.g-top-asset {\n  margin-left: auto;\n  margin-right: auto;\n  margin-bottom: 20px;\n}\n.g-top-asset img {\n  width: 100%;\n}\n/* body text */\n.g-body {\n  max-width: 570px;\n  margin-left: auto;\n  margin-right: auto;\n}\n.viewport-medium .g-body {\n  font-size: 17px;\n  line-height: 1.6;"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 83874,
+      "context": "-bottom: 56.25%;\n  /* 16:9 */\n  height: 0;\n}\n.g-youtube-container iframe {\n  position: absolute;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n}\n/* sources and credits */\n.g-asset-source {\n  font: 400 11px/16px \"nyt-cheltenham-sh\", georgia, \"times new roman\", times, serif;\n  padding-top: 5px;\n  color: #999;\n}\n.g-asset-source .g-pipe {\n  margin: 0 6px 0 3px;"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 84014,
+      "context": "t: 100%;\n}\n/* sources and credits */\n.g-asset-source {\n  font: 400 11px/16px \"nyt-cheltenham-sh\", georgia, \"times new roman\", times, serif;\n  padding-top: 5px;\n  color: #999;\n}\n.g-asset-source .g-pipe {\n  margin: 0 6px 0 3px;\n  font-size: 12px;\n  line-height: 12px;\n  color: #ddd;\n}\n.g-asset-source .g-caption {\n  font-weight: 300;\n  font-size: 13px;\n  line-height:"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 84120,
+      "context": " \"times new roman\", times, serif;\n  padding-top: 5px;\n  color: #999;\n}\n.g-asset-source .g-pipe {\n  margin: 0 6px 0 3px;\n  font-size: 12px;\n  line-height: 12px;\n  color: #ddd;\n}\n.g-asset-source .g-caption {\n  font-weight: 300;\n  font-size: 13px;\n  line-height: 17px;\n  color: #666;\n}\n.g-asset-source .g-credit {\n  display: inline-block;\n}\n/* graphics */\n.g-item-ai2h"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 84226,
+      "context": " 0 6px 0 3px;\n  font-size: 12px;\n  line-height: 12px;\n  color: #ddd;\n}\n.g-asset-source .g-caption {\n  font-weight: 300;\n  font-size: 13px;\n  line-height: 17px;\n  color: #666;\n}\n.g-asset-source .g-credit {\n  display: inline-block;\n}\n/* graphics */\n.g-item-ai2html {\n  margin: 25px auto;\n}\np.g-asset-hed {\n  font: 700 16px/18px 'nyt-franklin', arial, sans-serif;\n  ma"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 84338,
+      "context": "t: 300;\n  font-size: 13px;\n  line-height: 17px;\n  color: #666;\n}\n.g-asset-source .g-credit {\n  display: inline-block;\n}\n/* graphics */\n.g-item-ai2html {\n  margin: 25px auto;\n}\np.g-asset-hed {\n  font: 700 16px/18px 'nyt-franklin', arial, sans-serif;\n  margin-bottom: 0;\n}\n.g-map-key {\n  float: none;\n  clear: both;\n  overflow: hidden;\n  margin: 10px auto 4px auto;\n}"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 86721,
+      "context": "width: 0;\n  display: inline-block;\n  margin-right: 3px;\n}\n.viewport-medium .g-column-container .g-column-col:last-child {\n  margin-right: 0;\n}\n.g-column-container .g-column-col .g-asset-source .g-credit {\n  margin-bottom: 0;\n}\n.g-column-container .g-column-asset {\n  margin-bottom: 5px;\n}\n.g-column-container .g-column-image img {\n  width: 100%;\n}\n/* tables */\n.g-t"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 86798,
+      "context": "-column-container .g-column-col:last-child {\n  margin-right: 0;\n}\n.g-column-container .g-column-col .g-asset-source .g-credit {\n  margin-bottom: 0;\n}\n.g-column-container .g-column-asset {\n  margin-bottom: 5px;\n}\n.g-column-container .g-column-image img {\n  width: 100%;\n}\n/* tables */\n.g-table {\n  margin: 0 auto;\n  margin-bottom: 25px;\n}\n.g-table tr {\n  border-bott"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 93466,
+      "context": "rge-30 .story-header.interactive-header,\n.viewport-large-30 .story.theme-main .story-footer,\n.viewport-large-30 .related-coverage {\n  max-width: 1050px;\n}\n\n.g-body, .g-map-key, .g-asset-source, .g-table-container, .g-column-container, .g-asset-hed {\n  padding-left: 10px;\n  padding-right: 10px;\n}\n\n.viewport-large .g-body,\n.viewport-large .g-map-key,\n.viewport-larg"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 93524,
+      "context": "0 .story.theme-main .story-footer,\n.viewport-large-30 .related-coverage {\n  max-width: 1050px;\n}\n\n.g-body, .g-map-key, .g-asset-source, .g-table-container, .g-column-container, .g-asset-hed {\n  padding-left: 10px;\n  padding-right: 10px;\n}\n\n.viewport-large .g-body,\n.viewport-large .g-map-key,\n.viewport-large .g-asset-source,\n.viewport-large .g-table-container,\n.vi"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 93656,
+      "context": "ce, .g-table-container, .g-column-container, .g-asset-hed {\n  padding-left: 10px;\n  padding-right: 10px;\n}\n\n.viewport-large .g-body,\n.viewport-large .g-map-key,\n.viewport-large .g-asset-source,\n.viewport-large .g-table-container,\n.viewport-large .g-column-container,\n.viewport-large .g-asset-hed {\n  padding-left: 0;\n  padding-right: 0;\n}\n\n.story.theme-main:not(.in"
+    },
+    {
+      "source": "inline_script_15",
+      "keyword": "asset",
+      "index": 33,
+      "context": "\nvar require = {\n  baseUrl: '/vi-assets/static-assets/nyt5/decom-userinfo/js/',\n  waitSeconds: 20,\n  paths: {\n    'videoFactory': 'https://static01.nyt.com/js2/build/video/2.0/videofactoryrequire',\n    'videoPlaylist':"
+    },
+    {
+      "source": "inline_script_15",
+      "keyword": "asset",
+      "index": 47,
+      "context": "\nvar require = {\n  baseUrl: '/vi-assets/static-assets/nyt5/decom-userinfo/js/',\n  waitSeconds: 20,\n  paths: {\n    'videoFactory': 'https://static01.nyt.com/js2/build/video/2.0/videofactoryrequire',\n    'videoPlaylist': 'https://stat"
+    },
+    {
+      "source": "inline_script_15",
+      "keyword": "layers",
+      "index": 262,
+      "context": "waitSeconds: 20,\n  paths: {\n    'videoFactory': 'https://static01.nyt.com/js2/build/video/2.0/videofactoryrequire',\n    'videoPlaylist': 'https://static01.nyt.com/js2/build/video/players/extended/2.0/appRequire',\n    'auth/mtr': 'https://static01.nyt.com/js/mtr',\n    'auth/growl': 'https://static01.nyt.com/js/auth/growl/default',\n    'vhs': 'https://static01.nyt.c"
+    },
+    {
+      "source": "inline_script_18",
+      "keyword": "position",
+      "index": 11207,
+      "context": "unction(e){r[e]&&r[e][t]&&delete r[e][t]})}}),f.initializeAd=function(a,e){var t,n,r,i,o,l,d,s,c,u,p,g,v;f.props?(u=f.props,r=u.adUnitPath,i=u.sizeMapping,o=u.hideTopAd,l=e.id,d=e.position,u=e.sizeKey,s=e.lazyLoad,c=e.truePosition,p=(u=u||d)in i?i[u]:i.default,\"top\"===d&&o||!l||!r||!p||null!=a&&null!==(t=a.classList)&&void 0!==t&&t.contains(\"placed-ad\")||null!=a&&nu"
+    },
+    {
+      "source": "inline_script_18",
+      "keyword": "position",
+      "index": 11249,
+      "context": "}}),f.initializeAd=function(a,e){var t,n,r,i,o,l,d,s,c,u,p,g,v;f.props?(u=f.props,r=u.adUnitPath,i=u.sizeMapping,o=u.hideTopAd,l=e.id,d=e.position,u=e.sizeKey,s=e.lazyLoad,c=e.truePosition,p=(u=u||d)in i?i[u]:i.default,\"top\"===d&&o||!l||!r||!p||null!=a&&null!==(t=a.classList)&&void 0!==t&&t.contains(\"placed-ad\")||null!=a&&null!==(n=a.parentNode)&&void 0!==n&&null!=="
+    },
+    {
+      "source": "inline_script_18",
+      "keyword": "position",
+      "index": 12565,
+      "context": "lot:e,AdSlotElement:a,sizes:p,viewabilityObserver:null,viewable:!1,viewabilityTimeout:null,potentiallyViewable:!1};f.events.publish({name:\"AdDefined\",value:{id:l,pos:n,sizes:p,truePosition:c,timeDefined:k(l,\"timeDefined\",\"responseStart\"),slot:e},scope:l}),s&&!_(a,0,0,0,0,h)||(f.events.publish({name:\"AdCalled\",value:{id:l,slot:e,timeCalled:k(l,\"timeCalled\",\"responseS"
+    },
+    {
+      "source": "inline_script_18",
+      "keyword": "position",
+      "index": 13175,
+      "context": "a,e)}})},f.fillPlacements=function(e){var t=document.querySelectorAll(\".place-ad:not(.placed-ad)\");if(t&&0!==t.length)for(var n=0;n<t.length;n++){var i=t[n],o=i.id,a=i.dataset,r=a.position,l=a.sizeKey,d=a.lazyLoad,s=a.slotId,c=\"false\"!==d,u=i,a=r,d=s&&s!==o;(o||s)&&r&&(d&&!e||!d)&&(d&&(a=s,(d=document.createElement(\"div\")).id=s,d.setAttribute(\"style\",\"display: block"
+    },
+    {
+      "source": "inline_script_18",
+      "keyword": "position",
+      "index": 13448,
+      "context": "!e||!d)&&(d&&(a=s,(d=document.createElement(\"div\")).id=s,d.setAttribute(\"style\",\"display: block; text-align: center; height: 100%\"),u=d,i.appendChild(d)),f.initializeAd(u,{id:u.id,position:a,sizeKey:l,lazyLoad:c}),i.classList.add(\"placed-ad\"))}},f.updateAdReq=function(n,i){window.googletag.cmd.push(function(){var t=f.props&&f.props.adTargeting||{};i||Object.keys(n)."
+    },
+    {
+      "source": "inline_script_32",
+      "keyword": "asset",
+      "index": 47,
+      "context": "\n        window.magnum.writeLogo('small', '/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/', 'us', 'masthead-theme-transparent-ffffff', 'standard', 'branding-heading-link', 'interactive');\n      "
+    },
+    {
+      "source": "inline_script_34",
+      "keyword": "position",
+      "index": 2284,
+      "context": "ulated\n\t\t\t\t\t//\t (above) -- otherwise all artboard images are display:block and the\n\t\t\t\t\t//\t calculated height of the graphic is huge.\n\t\t\t\t\t// TODO: Consider making artboard images position:absolute and setting\n\t\t\t\t\t//\t height as a padding % (calculated from the aspect ratio of the graphic).\n\t\t\t\t\t//\t This will correctly set the initial height of the graphic before\n\t\t"
+    },
+    {
+      "source": "inline_script_35",
+      "keyword": "position",
+      "index": 2284,
+      "context": "ulated\n\t\t\t\t\t//\t (above) -- otherwise all artboard images are display:block and the\n\t\t\t\t\t//\t calculated height of the graphic is huge.\n\t\t\t\t\t// TODO: Consider making artboard images position:absolute and setting\n\t\t\t\t\t//\t height as a padding % (calculated from the aspect ratio of the graphic).\n\t\t\t\t\t//\t This will correctly set the initial height of the graphic before\n\t\t"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "position",
+      "index": 2284,
+      "context": "ulated\n\t\t\t\t\t//\t (above) -- otherwise all artboard images are display:block and the\n\t\t\t\t\t//\t calculated height of the graphic is huge.\n\t\t\t\t\t// TODO: Consider making artboard images position:absolute and setting\n\t\t\t\t\t//\t height as a padding % (calculated from the aspect ratio of the graphic).\n\t\t\t\t\t//\t This will correctly set the initial height of the graphic before\n\t\t"
+    },
+    {
+      "source": "inline_script_37",
+      "keyword": "position",
+      "index": 2284,
+      "context": "ulated\n\t\t\t\t\t//\t (above) -- otherwise all artboard images are display:block and the\n\t\t\t\t\t//\t calculated height of the graphic is huge.\n\t\t\t\t\t// TODO: Consider making artboard images position:absolute and setting\n\t\t\t\t\t//\t height as a padding % (calculated from the aspect ratio of the graphic).\n\t\t\t\t\t//\t This will correctly set the initial height of the graphic before\n\t\t"
+    },
+    {
+      "source": "inline_script_38",
+      "keyword": "position",
+      "index": 2284,
+      "context": "ulated\n\t\t\t\t\t//\t (above) -- otherwise all artboard images are display:block and the\n\t\t\t\t\t//\t calculated height of the graphic is huge.\n\t\t\t\t\t// TODO: Consider making artboard images position:absolute and setting\n\t\t\t\t\t//\t height as a padding % (calculated from the aspect ratio of the graphic).\n\t\t\t\t\t//\t This will correctly set the initial height of the graphic before\n\t\t"
+    },
+    {
+      "source": "inline_script_39",
+      "keyword": "position",
+      "index": 2284,
+      "context": "ulated\n\t\t\t\t\t//\t (above) -- otherwise all artboard images are display:block and the\n\t\t\t\t\t//\t calculated height of the graphic is huge.\n\t\t\t\t\t// TODO: Consider making artboard images position:absolute and setting\n\t\t\t\t\t//\t height as a padding % (calculated from the aspect ratio of the graphic).\n\t\t\t\t\t//\t This will correctly set the initial height of the graphic before\n\t\t"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "glb",
+      "index": 690,
+      "context": "ype\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathMobile\":\"bed_webgl-anim-mobile-005.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"1"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "glb",
+      "index": 735,
+      "context": "\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathMobile\":\"bed_webgl-anim-mobile-005.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"v"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "glb",
+      "index": 1066,
+      "context": "}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the slide to explore the damage.\",\"position\":\".5\"}],\"models\":[{\"path\":\"slide_webgl-anim-023.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"v"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "glb",
+      "index": 1429,
+      "context": "alue\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the chimney. This was the only part of the home left standing.\",\"position\":\".5\"}],\"models\":[{\"path\":\"chimney_webgl-anim-008.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}}]; });\n  define('_nytg/201"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "model",
+      "index": 653,
+      "context": "webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathMobile\":\"bed_webgl-anim-mobile-005.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\""
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "model",
+      "index": 1027,
+      "context": ",\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the slide to explore the damage.\",\"position\":\".5\"}],\"models\":[{\"path\":\"slide_webgl-anim-023.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "model",
+      "index": 1388,
+      "context": "\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the chimney. This was the only part of the home left standing.\",\"position\":\".5\"}],\"models\":[{\"path\":\"chimney_webgl-anim-008.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "model",
+      "index": 6288,
+      "context": "ng\":{\"placement\":\"0.25\",\"min\":\"0.30\",\"max\":\"1.0\",\"initial\":\"1.0\"},\"template\":{\"leadin_name\":\"\",\"leadin_sport\":\"\",\"leadin_prompt\":\"Walk around the bed to explore the damage.\",\"tiny_model\":\"bed_tiny.png\"},\"materialproperties\":{\"id\":\"main\",\"material\":\"main\",\"transparencymode\":\"2.0\"},\"sphere_of_interest\":{\"center\":{\"x\":\"0\",\"y\":\"0.5\",\"z\":\"0\"},\"radius\":\"1.5\"},\"hotspots"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "model",
+      "index": 7300,
+      "context": ":\"0.25\",\"min\":\"0.30\",\"max\":\"1.0\",\"initial\":\"1.0\"},\"template\":{\"leadin_name\":\"\",\"leadin_sport\":\"\",\"leadin_prompt\":\"Walk around the slide to investigate the fire's aftermath.\",\"tiny_model\":\"slide_tiny.png\"},\"materialproperties\":{\"id\":\"main\",\"material\":\"main\",\"transparencymode\":\"2.0\"},\"sphere_of_interest\":{\"center\":{\"x\":\"0\",\"y\":\"0.5\",\"z\":\"0\"},\"radius\":\"1.5\"},\"hotspo"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "model",
+      "index": 8334,
+      "context": ".30\",\"max\":\"1.0\",\"initial\":\"1.0\"},\"template\":{\"leadin_name\":\"\",\"leadin_sport\":\"\",\"leadin_prompt\":\"Walk around the chimney. This was the only part of the home left standing.\",\"tiny_model\":\"chimney_tiny.png\"},\"materialproperties\":{\"id\":\"main\",\"material\":\"main\",\"transparencymode\":\"2.0\"},\"sphere_of_interest\":{\"center\":{\"x\":\"0\",\"y\":\"0.5\",\"z\":\"0\"},\"radius\":\"1.5\"},\"hots"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "webgl",
+      "index": 68,
+      "context": "\n  window.ImageBitmap = window.ImageBitmap || function() {}; // for webgl VideoTexture, needs to be defined\n  var _gaq = _gaq || [];\n  define('_nytg/2018-ar-project/assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "webgl",
+      "index": 473,
+      "context": "8/'; });\n  define('_nytg/2018-ar-project/big-assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/'; });\n  define('_nytg/2018-ar-project/webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"model"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "webgl",
+      "index": 516,
+      "context": "g-assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/'; });\n  define('_nytg/2018-ar-project/webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathM"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "webgl",
+      "index": 675,
+      "context": ") { return [{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathMobile\":\"bed_webgl-anim-mobile-005.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\""
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "webgl",
+      "index": 713,
+      "context": "lue\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathMobile\":\"bed_webgl-anim-mobile-005.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"typ"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "webgl",
+      "index": 902,
+      "context": "m-mobile-005.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the slide to explore the damage.\",\"position\":\".5\"}],\"models\":[{\"path\":\"slide_webgl-anim-023.glb\",\"rotateOnScroll\""
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "webgl",
+      "index": 1051,
+      "context": "\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the slide to explore the damage.\",\"position\":\".5\"}],\"models\":[{\"path\":\"slide_webgl-anim-023.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"web"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "webgl",
+      "index": 1233,
+      "context": "bgl-anim-023.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the chimney. This was the only part of the home left standing.\",\"position\":\".5\"}],\"models\":[{\"path\":\"chimney_webg"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "webgl",
+      "index": 1414,
+      "context": "ebgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the chimney. This was the only part of the home left standing.\",\"position\":\".5\"}],\"models\":[{\"path\":\"chimney_webgl-anim-008.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}}]; });\n  defi"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "asset",
+      "index": 165,
+      "context": "\n  window.ImageBitmap = window.ImageBitmap || function() {}; // for webgl VideoTexture, needs to be defined\n  var _gaq = _gaq || [];\n  define('_nytg/2018-ar-project/assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/'; });\n  define('_nytg/2018-ar-project/big-assets', fun"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "asset",
+      "index": 338,
+      "context": "roject/assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/'; });\n  define('_nytg/2018-ar-project/big-assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/'; });\n  define('_nytg/2018-ar-project/webgl-data', function() { return [{\"type\":\"webgl-w"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "asset",
+      "index": 427,
+      "context": "r-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/'; });\n  define('_nytg/2018-ar-project/big-assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/'; });\n  define('_nytg/2018-ar-project/webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate t"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "texture",
+      "index": 79,
+      "context": "\n  window.ImageBitmap = window.ImageBitmap || function() {}; // for webgl VideoTexture, needs to be defined\n  var _gaq = _gaq || [];\n  define('_nytg/2018-ar-project/assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "slide",
+      "index": 563,
+      "context": "1.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/'; });\n  define('_nytg/2018-ar-project/webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathMobile\":\"bed_webgl-anim-mobile-005.glb\",\"rotateO"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "slide",
+      "index": 949,
+      "context": "rm\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the slide to explore the damage.\",\"position\":\".5\"}],\"models\":[{\"path\":\"slide_webgl-anim-023.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\""
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "slide",
+      "index": 978,
+      "context": "\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the slide to explore the damage.\",\"position\":\".5\"}],\"models\":[{\"path\":\"slide_webgl-anim-023.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\""
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "slide",
+      "index": 1045,
+      "context": "\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the slide to explore the damage.\",\"position\":\".5\"}],\"models\":[{\"path\":\"slide_webgl-anim-023.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "slide",
+      "index": 1280,
+      "context": "rm\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the chimney. This was the only part of the home left standing.\",\"position\":\".5\"}],\"models\":[{\"path\":\"chimney_webgl-anim-008.glb\",\"rotateOnScroll\":\"0\",\"transform"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "slide",
+      "index": 6919,
+      "context": ",\"min_angle\":\"136\",\"max_angle\":\"315\",\"ignore_sphere_of_interest\":\"true\"}]}},{\"type\":\"ar\",\"value\":{\"src_android\":\"https://int.nyt.com/newsgraphics/2018/2018-08-04-carr-fire/android/slide/\",\"src_ios\":\"https://int.nyt.com/newsgraphics/2018/2018-08-04-carr-fire/ios/slide-05.zip\",\"lightestimation\":{\"intensitymultiplier\":\"1.0\",\"colortemperaturemultiplier\":\"1.0\"},\"scali"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "slide",
+      "index": 7001,
+      "context": "\":\"ar\",\"value\":{\"src_android\":\"https://int.nyt.com/newsgraphics/2018/2018-08-04-carr-fire/android/slide/\",\"src_ios\":\"https://int.nyt.com/newsgraphics/2018/2018-08-04-carr-fire/ios/slide-05.zip\",\"lightestimation\":{\"intensitymultiplier\":\"1.0\",\"colortemperaturemultiplier\":\"1.0\"},\"scaling\":{\"placement\":\"0.25\",\"min\":\"0.30\",\"max\":\"1.0\",\"initial\":\"1.0\"},\"template\":{\"lea"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "slide",
+      "index": 7250,
+      "context": "mperaturemultiplier\":\"1.0\"},\"scaling\":{\"placement\":\"0.25\",\"min\":\"0.30\",\"max\":\"1.0\",\"initial\":\"1.0\"},\"template\":{\"leadin_name\":\"\",\"leadin_sport\":\"\",\"leadin_prompt\":\"Walk around the slide to investigate the fire's aftermath.\",\"tiny_model\":\"slide_tiny.png\"},\"materialproperties\":{\"id\":\"main\",\"material\":\"main\",\"transparencymode\":\"2.0\"},\"sphere_of_interest\":{\"center\":{"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "slide",
+      "index": 7308,
+      "context": "\"min\":\"0.30\",\"max\":\"1.0\",\"initial\":\"1.0\"},\"template\":{\"leadin_name\":\"\",\"leadin_sport\":\"\",\"leadin_prompt\":\"Walk around the slide to investigate the fire's aftermath.\",\"tiny_model\":\"slide_tiny.png\"},\"materialproperties\":{\"id\":\"main\",\"material\":\"main\",\"transparencymode\":\"2.0\"},\"sphere_of_interest\":{\"center\":{\"x\":\"0\",\"y\":\"0.5\",\"z\":\"0\"},\"radius\":\"1.5\"},\"hotspots\":[{\"s"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "nytg",
+      "index": 144,
+      "context": "\n  window.ImageBitmap = window.ImageBitmap || function() {}; // for webgl VideoTexture, needs to be defined\n  var _gaq = _gaq || [];\n  define('_nytg/2018-ar-project/assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/'; });\n  define('_nytg/2018-ar-pr"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "nytg",
+      "index": 313,
+      "context": "  define('_nytg/2018-ar-project/assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/'; });\n  define('_nytg/2018-ar-project/big-assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/'; });\n  define('_nytg/2018-ar-project/webgl-data', function() "
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "nytg",
+      "index": 452,
+      "context": "658df1c1bef12f1d4a5878/'; });\n  define('_nytg/2018-ar-project/big-assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/'; });\n  define('_nytg/2018-ar-project/webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"p"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "nytg",
+      "index": 1604,
+      "context": "-008.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}}]; });\n  define('_nytg/2018-ar-project/ad-data', function() { return ; });\n  define('_nytg/2018-ar-project/interface-text', function() { return {\"button_camera\":\"Allow Camera Access\",\"button_camera_arco"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "nytg",
+      "index": 1672,
+      "context": "\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}}]; });\n  define('_nytg/2018-ar-project/ad-data', function() { return ; });\n  define('_nytg/2018-ar-project/interface-text', function() { return {\"button_camera\":\"Allow Camera Access\",\"button_camera_arcore\":\"Allow Camera Access and Install ARCore\",\"button_sub\":\"\",\"prebut"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "nytg",
+      "index": 2696,
+      "context": "ent\":\"Tap to place\",\"no_permission_placeholder\":\"Please enable camera permissions for the AR experience.\",\"open_camera_settings_button_ios\":\"Open Camera Settings\"}; });\n  define('_nytg/2018-ar-project/unsupported', function() { return {\"prefix_ios\":\"<b>You are viewing the mobile web version of this article.</b> You can get the full AR experience if you have iOS "
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "nytg",
+      "index": 5135,
+      "context": "n Android device <a href=\\\"https://developers.google.com/ar/discover/#supported_devices\\\">that supports ARCore</a>\",\"os_status_android\":\"Google ARCore up to date\"}; });\n  define('_nytg/2018-ar-project/troubleshooting', function() { return {\"insufficientfeatures\":\"We are having trouble finding a surface. Try adjusting with <a href=\\\"https://www.nytimes.com/intera"
+    },
+    {
+      "source": "inline_script_40",
+      "keyword": "nytg",
+      "index": 5771,
+      "context": " href=\\\"https://www.nytimes.com/interactive/2018/02/01/sports/olympics/nyt-ar-augmented-reality-guide.html\\\">these tips</a>.\",\"msg\":\"Generic or catch-all message\"}; });\n  define('_nytg/2018-ar-project/ar-data', function() { return [{\"type\":\"ar\",\"value\":{\"src_android\":\"https://int.nyt.com/newsgraphics/2018/2018-08-04-carr-fire/android/bed/\",\"src_ios\":\"https://int"
+    },
+    {
+      "source": "inline_script_42",
+      "keyword": "asset",
+      "index": 3327,
+      "context": "teners(){\n        d.documentElement.addEventListener('resizedcontent', sendResizeMessage.bind(null, null));\n    }\n    // always resize at least once\n    // @see https://a1.nyt.com/assets/interactive/20170123-034410/js/shared/interactive/views/app-communicator.js\n    function initializeResizeFallback(){\n        if (!hasResized) {\n            setTimeout(sendResizeM"
+    },
+    {
+      "source": "inline_script_56",
+      "keyword": "slide",
+      "index": 4570,
+      "context": "_et(\"send\",{subject:\"interaction\",gtm:google_tag_manager[\"rm\"][\"7453004\"](65),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\""
+    },
+    {
+      "source": "inline_script_56",
+      "keyword": "slide",
+      "index": 4603,
+      "context": ",gtm:google_tag_manager[\"rm\"][\"7453004\"](65),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](66),nyt_et(\"send\",b)),d"
+    },
+    {
+      "source": "inline_script_56",
+      "keyword": "slide",
+      "index": 4645,
+      "context": "5),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](66),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extrac"
+    },
+    {
+      "source": "inline_script_56",
+      "keyword": "slide",
+      "index": 4686,
+      "context": "ll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](66),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extractGACustom=function(){var a=c.getData(\"dat"
+    },
+    {
+      "source": "inline_script_56",
+      "keyword": "slide",
+      "index": 4803,
+      "context": "n\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](66),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extractGACustom=function(){var a=c.getData(\"data.hit\"),b,d;a.hitType&&\"event\"==a.hitType||c.getData(\"eventData.hit\");this.customMetrics=this.customMetrics||[];this."
+    },
+    {
+      "source": "inline_script_56",
+      "keyword": "slides",
+      "index": 4570,
+      "context": "_et(\"send\",{subject:\"interaction\",gtm:google_tag_manager[\"rm\"][\"7453004\"](65),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7"
+    },
+    {
+      "source": "inline_script_56",
+      "keyword": "slides",
+      "index": 4603,
+      "context": ",gtm:google_tag_manager[\"rm\"][\"7453004\"](65),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](66),nyt_et(\"send\",b)),da"
+    },
+    {
+      "source": "inline_script_56",
+      "keyword": "slides",
+      "index": 4645,
+      "context": "5),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](66),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extract"
+    },
+    {
+      "source": "inline_script_56",
+      "keyword": "slides",
+      "index": 4686,
+      "context": "ll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](66),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extractGACustom=function(){var a=c.getData(\"data"
+    },
+    {
+      "source": "inline_script_56",
+      "keyword": "slides",
+      "index": 4803,
+      "context": "n\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](66),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extractGACustom=function(){var a=c.getData(\"data.hit\"),b,d;a.hitType&&\"event\"==a.hitType||c.getData(\"eventData.hit\");this.customMetrics=this.customMetrics||[];this.c"
+    }
+  ],
+  "downloaded_text_matches": [
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 305312,
+      "context": "webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathMobile\":\"bed_webgl-anim-mobile-005.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\","
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 305686,
+      "context": ",\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the slide to explore the damage.\",\"position\":\".5\"}],\"models\":[{\"path\":\"slide_webgl-anim-023.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 306047,
+      "context": "\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the chimney. This was the only part of the home left standing.\",\"position\":\".5\"}],\"models\":[{\"path\":\"chimney_webgl-anim-008.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 90647,
+      "context": "t-franklin\", arial, sans-serif;\n  color: #bfbfbf;\n  text-transform: uppercase;\n  margin-bottom: 7px;\n}\n.ad.top-ad {\n  border: none;\n  margin-left: auto;\n  margin-right: auto;\n}\n/* slideshow */\n.g-item.g-slideshow {\n  margin-bottom: 25px;\n}\n.g-slideshow-container {\n  position: relative;\n  margin-bottom: 10px;\n  overflow: hidden;\n  margin: 0 auto;\n}\n.g-slideshow-con"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 90670,
+      "context": "s-serif;\n  color: #bfbfbf;\n  text-transform: uppercase;\n  margin-bottom: 7px;\n}\n.ad.top-ad {\n  border: none;\n  margin-left: auto;\n  margin-right: auto;\n}\n/* slideshow */\n.g-item.g-slideshow {\n  margin-bottom: 25px;\n}\n.g-slideshow-container {\n  position: relative;\n  margin-bottom: 10px;\n  overflow: hidden;\n  margin: 0 auto;\n}\n.g-slideshow-container img {\n  width: 1"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 90710,
+      "context": "orm: uppercase;\n  margin-bottom: 7px;\n}\n.ad.top-ad {\n  border: none;\n  margin-left: auto;\n  margin-right: auto;\n}\n/* slideshow */\n.g-item.g-slideshow {\n  margin-bottom: 25px;\n}\n.g-slideshow-container {\n  position: relative;\n  margin-bottom: 10px;\n  overflow: hidden;\n  margin: 0 auto;\n}\n.g-slideshow-container img {\n  width: 100%;\n}\n.g-slideshow-slide {\n  position: "
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 90820,
+      "context": ";\n}\n/* slideshow */\n.g-item.g-slideshow {\n  margin-bottom: 25px;\n}\n.g-slideshow-container {\n  position: relative;\n  margin-bottom: 10px;\n  overflow: hidden;\n  margin: 0 auto;\n}\n.g-slideshow-container img {\n  width: 100%;\n}\n.g-slideshow-slide {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  background-color: #fff;\n}\n.g-slideshow-placholder {\n  opacity: 0;\n "
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 90866,
+      "context": "rgin-bottom: 25px;\n}\n.g-slideshow-container {\n  position: relative;\n  margin-bottom: 10px;\n  overflow: hidden;\n  margin: 0 auto;\n}\n.g-slideshow-container img {\n  width: 100%;\n}\n.g-slideshow-slide {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  background-color: #fff;\n}\n.g-slideshow-placholder {\n  opacity: 0;\n  z-index: -1;\n  pointer-events: none;\n}\n.g-sli"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 90968,
+      "context": " hidden;\n  margin: 0 auto;\n}\n.g-slideshow-container img {\n  width: 100%;\n}\n.g-slideshow-slide {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  background-color: #fff;\n}\n.g-slideshow-placholder {\n  opacity: 0;\n  z-index: -1;\n  pointer-events: none;\n}\n.g-slide-fade {\n  opacity: 0;\n  transition: opacity 0.8s ease-in-out;\n  -webkit-transition: opacity 0.8s eas"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 91182,
+      "context": "0;\n  z-index: -1;\n  pointer-events: none;\n}\n.g-slide-fade {\n  opacity: 0;\n  transition: opacity 0.8s ease-in-out;\n  -webkit-transition: opacity 0.8s ease-in-out;\n}\n.g-slide-fade.g-slideshow-slide-active {\n  opacity: 1;\n}\n/* no effect styles */\n.g-slide-none {\n  display: none;\n}\n.g-slide-none.g-slideshow-slide-active {\n  display: block;\n}\n/* text styles */\n.g-slide"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 91297,
+      "context": " -webkit-transition: opacity 0.8s ease-in-out;\n}\n.g-slide-fade.g-slideshow-slide-active {\n  opacity: 1;\n}\n/* no effect styles */\n.g-slide-none {\n  display: none;\n}\n.g-slide-none.g-slideshow-slide-active {\n  display: block;\n}\n/* text styles */\n.g-slideshow-slide .g-hed {\n  font-family: \"nyt-franklin\", arial, sans-serif;\n  font-weight: 700;\n  font-size: 18px;\n  text"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 91363,
+      "context": "lideshow-slide-active {\n  opacity: 1;\n}\n/* no effect styles */\n.g-slide-none {\n  display: none;\n}\n.g-slide-none.g-slideshow-slide-active {\n  display: block;\n}\n/* text styles */\n.g-slideshow-slide .g-hed {\n  font-family: \"nyt-franklin\", arial, sans-serif;\n  font-weight: 700;\n  font-size: 18px;\n  text-align: center;\n  margin: 10px 0 8px;\n}\n.g-slideshow-slide .g-text"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 91526,
+      "context": "ext styles */\n.g-slideshow-slide .g-hed {\n  font-family: \"nyt-franklin\", arial, sans-serif;\n  font-weight: 700;\n  font-size: 18px;\n  text-align: center;\n  margin: 10px 0 8px;\n}\n.g-slideshow-slide .g-text {\n  font-family: \"nyt-franklin\", arial, sans-serif;\n  text-align: center;\n}\n.g-text-box {\n  width: auto;\n  position: absolute;\n  top: 0px;\n  right: 0px;\n  color: "
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 305222,
+      "context": "1.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/'; });\n  define('_nytg/2018-ar-project/webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the bed to investigate the fire’s aftermath.\",\"position\":\".5\"}],\"models\":[{\"path\":\"bed_webgl-anim-004.glb\",\"pathMobile\":\"bed_webgl-anim-mobile-005.glb\",\"rotateOn"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 305608,
+      "context": "rm\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the slide to explore the damage.\",\"position\":\".5\"}],\"models\":[{\"path\":\"slide_webgl-anim-023.glb\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 305939,
+      "context": "rm\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"100\",\"y\":\"100\",\"z\":\"100\"}}}]}},{\"type\":\"webgl-window\",\"value\":{\"shouldDisplay\":\"true\",\"slides\":[{\"text\":\"Rotate the chimney. This was the only part of the home left standing.\",\"position\":\".5\"}],\"models\":[{\"path\":\"chimney_webgl-anim-008.glb\",\"rotateOnScroll\":\"0\",\"transform\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 414880,
+      "context": "_et(\"send\",{subject:\"interaction\",gtm:google_tag_manager[\"rm\"][\"7453004\"](65),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 414913,
+      "context": ",gtm:google_tag_manager[\"rm\"][\"7453004\"](65),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](66),nyt_et(\"send\",b)),da"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 414955,
+      "context": "5),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](66),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extract"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 414996,
+      "context": "ll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](66),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extractGACustom=function(){var a=c.getData(\"data"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 415113,
+      "context": "n\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](66),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extractGACustom=function(){var a=c.getData(\"data.hit\"),b,d;a.hitType&&\"event\"==a.hitType||c.getData(\"eventData.hit\");this.customMetrics=this.customMetrics||[];this.c"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 84136,
+      "context": "n\", times, serif;\n  padding-top: 5px;\n  color: #999;\n}\n.g-asset-source .g-pipe {\n  margin: 0 6px 0 3px;\n  font-size: 12px;\n  line-height: 12px;\n  color: #ddd;\n}\n.g-asset-source .g-caption {\n  font-weight: 300;\n  font-size: 13px;\n  line-height: 17px;\n  color: #666;\n}\n.g-asset-source .g-credit {\n  display: inline-block;\n}\n/* graphics */\n.g-item-ai2html {\n  margin: 25"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 126164,
+      "context": "source .g-credit {\n  display: inline;\n  letter-spacing: 0.05em;\n  color: #efefef;\n  -webkit-font-smoothing: antialiased;\n  -moz-osx-font-smoothing: grayscale;\n}\n.g-asset-source .g-caption {\n  display: inline;\n  color: #efefef;\n  font-family: nyt-cheltenham-sh, georgia, times new roman, times, serif;\n}\n.g-ad-sponsorTile {\n  position: absolute;\n  left: 20px;\n  width:"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 133710,
+      "context": " (min-width: 767px) {\n  .g-mobile {\n    display: block;\n  }\n  .g-desktop {\n    display: none;\n  }\n  .g-image-group {\n    height: auto;\n    margin: 40px auto;\n  }\n  .g-image-group .caption {\n    padding: 0 40px;\n  }\n  .g-image-group .g-img-wrap {\n    display: inline-block;\n    height: auto;\n    margin: 20px;\n    opacity: 1;\n    padding: 0;\n    position: static;\n    "
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 144302,
+      "context": "00.jpg\" src=\"https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/field1200.jpg\">\n\n\n  \n<div class=\"g-asset-source\">\n  <span class=\"g-caption caption\">The remains of a row of houses on Menlo Way, a street in the Lake Keswick Estates area, which was devastated by the Carr fire.</span>\n  <span class=\"g-credit credit\">Niko"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 144310,
+      "context": "src=\"https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/452d10269c0f6ce0df658df1c1bef12f1d4a5878/field1200.jpg\">\n\n\n  \n<div class=\"g-asset-source\">\n  <span class=\"g-caption caption\">The remains of a row of houses on Menlo Way, a street in the Lake Keswick Estates area, which was devastated by the Carr fire.</span>\n  <span class=\"g-credit credit\">Niko Koppel/"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 304411,
+      "context": "><feComposite in=\"SourceGraphic\" in2=\"gooey\" operator=\"atop\"></feComposite></filter></defs></svg>\n</div>\n\n<div class=\"g-ar-interface g-ar-supported-only\">\n  <div class=\"g-hotspots-caption-container\">\n    <div class=\"g-hotspots-caption\">\n      <div class=\"g-hotspots-caption-inner\">\n      </div>\n    </div>\n  </div>\n\n  <div class=\"g-escape-indicator-screen\">\n    <div "
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 304458,
+      "context": "erator=\"atop\"></feComposite></filter></defs></svg>\n</div>\n\n<div class=\"g-ar-interface g-ar-supported-only\">\n  <div class=\"g-hotspots-caption-container\">\n    <div class=\"g-hotspots-caption\">\n      <div class=\"g-hotspots-caption-inner\">\n      </div>\n    </div>\n  </div>\n\n  <div class=\"g-escape-indicator-screen\">\n    <div class=\"g-escape-indicator\"></div>\n  </div>\n</di"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 304497,
+      "context": "defs></svg>\n</div>\n\n<div class=\"g-ar-interface g-ar-supported-only\">\n  <div class=\"g-hotspots-caption-container\">\n    <div class=\"g-hotspots-caption\">\n      <div class=\"g-hotspots-caption-inner\">\n      </div>\n    </div>\n  </div>\n\n  <div class=\"g-escape-indicator-screen\">\n    <div class=\"g-escape-indicator\"></div>\n  </div>\n</div>\n\n\n\n<script>\n  window.ImageBitmap = w"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 46970,
+      "context": "unction(e){r[e]&&r[e][t]&&delete r[e][t]})}}),f.initializeAd=function(a,e){var t,n,r,i,o,l,d,s,c,u,p,g,v;f.props?(u=f.props,r=u.adUnitPath,i=u.sizeMapping,o=u.hideTopAd,l=e.id,d=e.position,u=e.sizeKey,s=e.lazyLoad,c=e.truePosition,p=(u=u||d)in i?i[u]:i.default,\"top\"===d&&o||!l||!r||!p||null!=a&&null!==(t=a.classList)&&void 0!==t&&t.contains(\"placed-ad\")||null!=a&&nu"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 47012,
+      "context": "}}),f.initializeAd=function(a,e){var t,n,r,i,o,l,d,s,c,u,p,g,v;f.props?(u=f.props,r=u.adUnitPath,i=u.sizeMapping,o=u.hideTopAd,l=e.id,d=e.position,u=e.sizeKey,s=e.lazyLoad,c=e.truePosition,p=(u=u||d)in i?i[u]:i.default,\"top\"===d&&o||!l||!r||!p||null!=a&&null!==(t=a.classList)&&void 0!==t&&t.contains(\"placed-ad\")||null!=a&&null!==(n=a.parentNode)&&void 0!==n&&null!=="
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 48328,
+      "context": "lot:e,AdSlotElement:a,sizes:p,viewabilityObserver:null,viewable:!1,viewabilityTimeout:null,potentiallyViewable:!1};f.events.publish({name:\"AdDefined\",value:{id:l,pos:n,sizes:p,truePosition:c,timeDefined:k(l,\"timeDefined\",\"responseStart\"),slot:e},scope:l}),s&&!_(a,0,0,0,0,h)||(f.events.publish({name:\"AdCalled\",value:{id:l,slot:e,timeCalled:k(l,\"timeCalled\",\"responseS"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 48938,
+      "context": "a,e)}})},f.fillPlacements=function(e){var t=document.querySelectorAll(\".place-ad:not(.placed-ad)\");if(t&&0!==t.length)for(var n=0;n<t.length;n++){var i=t[n],o=i.id,a=i.dataset,r=a.position,l=a.sizeKey,d=a.lazyLoad,s=a.slotId,c=\"false\"!==d,u=i,a=r,d=s&&s!==o;(o||s)&&r&&(d&&!e||!d)&&(d&&(a=s,(d=document.createElement(\"div\")).id=s,d.setAttribute(\"style\",\"display: block"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 49211,
+      "context": "!e||!d)&&(d&&(a=s,(d=document.createElement(\"div\")).id=s,d.setAttribute(\"style\",\"display: block; text-align: center; height: 100%\"),u=d,i.appendChild(d)),f.initializeAd(u,{id:u.id,position:a,sizeKey:l,lazyLoad:c}),i.classList.add(\"placed-ad\"))}},f.updateAdReq=function(n,i){window.googletag.cmd.push(function(){var t=f.props&&f.props.adTargeting||{};i||Object.keys(n)."
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 60318,
+      "context": ">\n      </div>\n    </div>\n  </div>\n</div>\n<div id=\"shell\" class=\"shell\">\n  <header id=\"masthead\" class=\"masthead masthead-theme-transparent-ffffff in-content\" role=\"banner\" style=\"position: fixed;\">\n  <div class=\"container\">\n    <div class=\"quick-navigation button-group\">\n      <button class=\"button sections-button\"><i class=\"icon sprite-icon\"></i><span class=\"butto"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 83665,
+      "context": "er text box */\n/* images */\n.g-item-image {\n  margin: 25px auto;\n}\n.g-item-image img {\n  width: 100%;\n}\n/* video */\n.g-item-video {\n  margin: 25px auto;\n}\n.g-youtube-container {\n  position: relative;\n  padding-bottom: 56.25%;\n  /* 16:9 */\n  height: 0;\n}\n.g-youtube-container iframe {\n  position: absolute;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n}\n/* sourc"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 83771,
+      "context": " video */\n.g-item-video {\n  margin: 25px auto;\n}\n.g-youtube-container {\n  position: relative;\n  padding-bottom: 56.25%;\n  /* 16:9 */\n  height: 0;\n}\n.g-youtube-container iframe {\n  position: absolute;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n}\n/* sources and credits */\n.g-asset-source {\n  font: 400 11px/16px \"nyt-cheltenham-sh\", georgia, \"times new roman\","
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 87833,
+      "context": "l,\n.g-chart .g-chart-bar {\n  padding-top: 3px;\n}\n.g-chart .g-chart-label.not-first {\n  margin-left: 20px;\n}\n.g-chart .g-chart-bar {\n  height: 100%;\n  background: lightsteelblue;\n  position: relative;\n}\n.g-chart .g-chart-bar-label {\n  padding-left: 6px;\n}\n.g-chart .g-chart-bar-neg .g-chart-bar {\n  float: right;\n}\n.g-chart .g-chart-bar-neg .g-chart-bar-label {\n  text-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 88407,
+      "context": "play: none;\n}\n.g-chart .g-bold {\n  font-weight: bold;\n}\n/* grid */\n.g-grid {\n  margin-bottom: 15px;\n}\n.g-grid .g-grid-item-container {\n  margin: 0 auto;\n}\n.g-grid .g-grid-item {\n  position: relative;\n  display: inline-block;\n  min-width: calc(50% - 5px);\n}\n.viewport-small-20 .g-grid .g-grid-item {\n  min-width: calc(33% - 5px);\n}\n.viewport-medium .g-grid .g-grid-item"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 88699,
+      "context": "item {\n  min-width: calc(33% - 5px);\n}\n.viewport-medium .g-grid .g-grid-item {\n  min-width: 0;\n}\n.g-grid .g-grid-item p {\n  font: 500 15px/1.4 'nyt-franklin', arial, sans-serif;\n  position: absolute;\n  bottom: 10px;\n  left: 10px;\n  color: #fff;\n  margin-bottom: 0;\n}\n/* lazy images */\n.g-freebird-lazy {\n  display: block;\n  width: 100%;\n  height: auto;\n}\n.g-freebird-l"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 89432,
+      "context": "tory-meta .kicker-container {\n  margin-bottom: 12px;\n}\n/* Override the moving sharetools on mobile */\n.story.theme-main .story-header .story-meta .kicker-container .sharetools {\n  position: relative;\n  float: right;\n  /*right: 0px;*/\n  bottom: auto;\n  left: auto;\n  width: auto;\n  margin-top: -6px;\n  clear: none;\n}\n/* Maintain the proper space with the section name a"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 90734,
+      "context": "-bottom: 7px;\n}\n.ad.top-ad {\n  border: none;\n  margin-left: auto;\n  margin-right: auto;\n}\n/* slideshow */\n.g-item.g-slideshow {\n  margin-bottom: 25px;\n}\n.g-slideshow-container {\n  position: relative;\n  margin-bottom: 10px;\n  overflow: hidden;\n  margin: 0 auto;\n}\n.g-slideshow-container img {\n  width: 100%;\n}\n.g-slideshow-slide {\n  position: absolute;\n  width: 100%;\n "
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 90886,
+      "context": "\n.g-slideshow-container {\n  position: relative;\n  margin-bottom: 10px;\n  overflow: hidden;\n  margin: 0 auto;\n}\n.g-slideshow-container img {\n  width: 100%;\n}\n.g-slideshow-slide {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  background-color: #fff;\n}\n.g-slideshow-placholder {\n  opacity: 0;\n  z-index: -1;\n  pointer-events: none;\n}\n.g-slide-fade {\n  opacity: 0"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 91657,
+      "context": "  text-align: center;\n  margin: 10px 0 8px;\n}\n.g-slideshow-slide .g-text {\n  font-family: \"nyt-franklin\", arial, sans-serif;\n  text-align: center;\n}\n.g-text-box {\n  width: auto;\n  position: absolute;\n  top: 0px;\n  right: 0px;\n  color: #fff;\n  text-shadow: 1px 1px 8px #000;\n}\n.g-text-box .g-text {\n  background-color: rgba(0, 0, 0, 0.3);\n  padding: 5px 7px;\n}\n/* Cente"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 94716,
+      "context": ".story-meta .kicker {\n  margin-bottom: 24px;\n}\n\n/* Override the moving sharetools on mobile */\n.story.theme-interactive .story-header .story-meta .kicker-container .sharetools {\n  position: relative;\n  left: auto;\n  bottom: auto;\n  width: auto;\n  margin-top: -6px;\n  float: right;\n  clear: none;\n}\n\n/* Maintain the proper space with the section name and kicker next to"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 96399,
+      "context": "argin-left: 28px;\n}\n\n.viewport-medium-30 .page-footer nav.last-nav {\n  float: none;\n}\n\n.viewport-medium-30 .page-footer nav.last-nav ul {\n  margin-left: 239px;\n}\n*/\n\n.abs-fill {\n  position: absolute;\n  top: 0;\n  bottom: 0;\n  left: 0;\n  right: 0;\n  width: 100%;\n  min-height: 100%;\n  height: 100%;\n}\n.abs-center {\n  position: absolute;\n  top: 50%;\n  bottom: auto;\n  tra"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 96534,
+      "context": " {\n  margin-left: 239px;\n}\n*/\n\n.abs-fill {\n  position: absolute;\n  top: 0;\n  bottom: 0;\n  left: 0;\n  right: 0;\n  width: 100%;\n  min-height: 100%;\n  height: 100%;\n}\n.abs-center {\n  position: absolute;\n  top: 50%;\n  bottom: auto;\n  transform: translateY(-50%);\n}\n.unselectable {\n  -webkit-user-select: none;\n  -moz-user-select: none;\n  -ms-user-select: none;\n  user-sele"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 97313,
+      "context": "tch\">\n  Label\n  <input type=\"checkbox\">\n  <span></span>\n</div>\n*/\n/* The switch - the box around the slider */\n/* The switch - the box around the slider */\n.ar-lifesize-button {\n  position: relative;\n  display: inline-block;\n  width: 60px;\n  height: calc(37px);\n  /* Hide default HTML checkbox */\n  /* The slider */\n}\n.ar-lifesize-button input {\n  display: none;\n}\n.ar"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 97529,
+      "context": "e-block;\n  width: 60px;\n  height: calc(37px);\n  /* Hide default HTML checkbox */\n  /* The slider */\n}\n.ar-lifesize-button input {\n  display: none;\n}\n.ar-lifesize-button > span {\n  position: absolute;\n  cursor: pointer;\n  top: 0;\n  left: 0;\n  right: 0;\n  bottom: 0;\n  border: solid 2px #ccc;\n  transition: .4s;\n  border-radius: 36px;\n}\n.ar-lifesize-button > span:before"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 97722,
+      "context": "olute;\n  cursor: pointer;\n  top: 0;\n  left: 0;\n  right: 0;\n  bottom: 0;\n  border: solid 2px #ccc;\n  transition: .4s;\n  border-radius: 36px;\n}\n.ar-lifesize-button > span:before {\n  position: absolute;\n  content: \"\";\n  height: calc(26px);\n  width: calc(26px);\n  left: calc(30px);\n  bottom: 2px;\n  background-color: white;\n  transition: .4s;\n  border-radius: 50%;\n}\n.ar-l"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 98467,
+      "context": " }\n}\n@keyframes ripple {\n  0% {\n    box-shadow: 0 0 0 0em rgba(255, 255, 255, 0.8);\n  }\n  100% {\n    box-shadow: 0 0 0 1em rgba(255, 255, 255, 0);\n  }\n}\n.g-ar {\n  height: 100vh;\n  position: relative;\n}\n.g-ar h3 {\n  color: #ffffff;\n  font-family: nyt-franklin;\n  font-weight: 700;\n  font-size: 22px;\n  line-height: 1.2;\n  text-align: center;\n  margin: 100px auto;\n  max"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 98831,
+      "context": " max-width: 80%;\n}\n.g-ar h2 {\n  width: 60%;\n  text-align: center;\n  margin: 100px auto 20px;\n  text-transform: uppercase;\n  font: 400 13px/28px nyt-franklin;\n}\n.g-ar .g-ar-box {\n  position: relative;\n  height: 100%;\n  transition: background .2s;\n}\n.g-ar .g-ar-box .ar-container {\n  background: rgba(0, 0, 0, 0.24);\n}\n.g-ar .g-ar-box.ar-current-moment .ar-container {\n "
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 99185,
+      "context": "-container {\n  background: rgba(0, 0, 0, 0);\n}\n.g-ar .g-ar-box.ar-current-moment .ar-container.g-supported {\n  background: rgba(0, 0, 0, 0.24);\n}\n.g-ar-interact,\n.ar-container {\n  position: relative;\n  top: 0;\n  left: 0;\n  right: 0;\n  bottom: 0;\n  transition: top .2s;\n  height: 100%;\n}\n.g-ar-box .ar-view {\n  color: #ffffff;\n  text-align: center;\n  min-height: 90vh;\n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 99422,
+      "context": "ttom: 0;\n  transition: top .2s;\n  height: 100%;\n}\n.g-ar-box .ar-view {\n  color: #ffffff;\n  text-align: center;\n  min-height: 90vh;\n  margin: 0px;\n  height: 100vh;\n  width: 100%;\n  position: relative;\n}\n.g-ar-box.ar-hide .ar-hotspot {\n  opacity: 0;\n}\n.g-ar-box svg {\n  overflow: visible;\n}\n.g-ar-box .g-button {\n  color: #000000;\n  background: #ffffff;\n  position: rela"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 99596,
+      "context": "0%;\n  position: relative;\n}\n.g-ar-box.ar-hide .ar-hotspot {\n  opacity: 0;\n}\n.g-ar-box svg {\n  overflow: visible;\n}\n.g-ar-box .g-button {\n  color: #000000;\n  background: #ffffff;\n  position: relative;\n  margin: 40px auto 20px;\n  width: 70%;\n  cursor: pointer;\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n  font-size: 1.1em;\n  line-height: 1.3;\n  font-wei"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 99924,
+      "context": "e: 1.1em;\n  line-height: 1.3;\n  font-weight: 700;\n  text-align: center;\n  border-radius: 4px;\n  padding: 20px 10px;\n  border: 1px solid #ffffff;\n}\n.g-ar-box .g-button.ar-reset {\n  position: relative;\n  margin: 20px auto 20px;\n  margin-top: calc(100vh - 15px);\n}\n.g-ar-box .g-button-sub {\n  font-size: 1em;\n  line-height: 1.2;\n  font-family: nyt-franklin, Arial, helvet"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 100267,
+      "context": "t-franklin, Arial, helvetica, sans-serif;\n  font-weight: 400;\n  color: #ffffff;\n  opacity: .4;\n  width: 75%;\n  margin-left: auto;\n  margin-right: auto;\n}\n.g-ar-box .tiny-model {\n  position: absolute;\n  top: 5vh;\n  left: 0;\n  right: 0;\n  margin: 20px auto;\n  width: 240px;\n  bottom: 50vh;\n}\n.g-ar-box .tiny-model img {\n  -o-object-fit: contain;\n     object-fit: contain"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 100534,
+      "context": "0px;\n  bottom: 50vh;\n}\n.g-ar-box .tiny-model img {\n  -o-object-fit: contain;\n     object-fit: contain;\n  width: 100%;\n  display: block;\n  margin: auto;\n  height: auto;\n  -o-object-position: 50% 50%;\n     object-position: 50% 50%;\n  position: absolute;\n  top: 0;\n  bottom: 0;\n  left: 0;\n  right: 0;\n}\n.g-ar-box .ar-pre-msg {\n  width: 80%;\n  margin: 5% auto 20px;\n  font"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 100565,
+      "context": "x .tiny-model img {\n  -o-object-fit: contain;\n     object-fit: contain;\n  width: 100%;\n  display: block;\n  margin: auto;\n  height: auto;\n  -o-object-position: 50% 50%;\n     object-position: 50% 50%;\n  position: absolute;\n  top: 0;\n  bottom: 0;\n  left: 0;\n  right: 0;\n}\n.g-ar-box .ar-pre-msg {\n  width: 80%;\n  margin: 5% auto 20px;\n  font-family: nyt-cheltenham, Georgi"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 100586,
+      "context": " -o-object-fit: contain;\n     object-fit: contain;\n  width: 100%;\n  display: block;\n  margin: auto;\n  height: auto;\n  -o-object-position: 50% 50%;\n     object-position: 50% 50%;\n  position: absolute;\n  top: 0;\n  bottom: 0;\n  left: 0;\n  right: 0;\n}\n.g-ar-box .ar-pre-msg {\n  width: 80%;\n  margin: 5% auto 20px;\n  font-family: nyt-cheltenham, Georgia, \"Times New Roman\","
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 101731,
+      "context": "\n}\n.g-ar-box .ar-in-order-msg p {\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n}\n.g-ar-box .ar-in-order-msg span {\n  font-weight: bold;\n}\n.g-ar-box .ar-infostack {\n  position: absolute;\n  width: 100%;\n  top: 0;\n  left: 0;\n  right: 0;\n  bottom: 0;\n  padding-bottom: 60px;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-d"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 102142,
+      "context": "   justify-content: flex-end;\n}\n.g-ar-box .ar-skip-continue {\n  color: #ffffff;\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n  font-weight: 300;\n  font-size: 14px;\n  position: absolute;\n  text-align: center;\n  bottom: 5%;\n  width: 95%;\n  left: 0%;\n  right: 0%;\n  margin-left: auto;\n  margin-right: auto;\n  letter-spacing: .12em;\n  z-index: 200;\n}\n.g-ar-b"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 102366,
+      "context": "bottom: 5%;\n  width: 95%;\n  left: 0%;\n  right: 0%;\n  margin-left: auto;\n  margin-right: auto;\n  letter-spacing: .12em;\n  z-index: 200;\n}\n.g-ar-box .ar-down {\n  padding-top: 5px;\n  position: relative;\n  opacity: 1;\n  margin: 0 auto;\n  width: 24px;\n  height: 24px;\n  background: url('https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/ui/dn_arrow.png') no"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 102608,
+      "context": "4px;\n  height: 24px;\n  background: url('https://static01.nyt.com/newsgraphics/2018/08/03/carr-fire/assets/ui/dn_arrow.png') no-repeat center;\n  background-size: 12px;\n  background-position-y: 14px;\n}\n.g-ar-box .ar-down .ar-down-bg {\n  pointer-events: none;\n}\n.g-ar-box .ar-down .ar-down-bg svg {\n  opacity: 0;\n  fill: #f7f7f7;\n}\n.g-ar-box .ar-find {\n  width: 100%;\n  h"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 102831,
+      "context": "down-bg {\n  pointer-events: none;\n}\n.g-ar-box .ar-down .ar-down-bg svg {\n  opacity: 0;\n  fill: #f7f7f7;\n}\n.g-ar-box .ar-find {\n  width: 100%;\n  height: 66%;\n  margin: 10px auto;\n  position: absolute;\n  top: 5%;\n  overflow: visible;\n  pointer-events: none;\n}\n.g-ar-box .ar-info-msg {\n  position: absolute;\n  top: 5%;\n  opacity: 1;\n  width: 80%;\n  left: 5%;\n  font-famil"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 102936,
+      "context": "\n.g-ar-box .ar-find {\n  width: 100%;\n  height: 66%;\n  margin: 10px auto;\n  position: absolute;\n  top: 5%;\n  overflow: visible;\n  pointer-events: none;\n}\n.g-ar-box .ar-info-msg {\n  position: absolute;\n  top: 5%;\n  opacity: 1;\n  width: 80%;\n  left: 5%;\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n  font-size: .9em;\n  font-weight: 700;\n  padding: 15px 20p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 103370,
+      "context": "\n  transition: opacity .4s;\n  border-radius: 4px;\n  background: rgba(0, 0, 0, 0.2);\n  opacity: 0;\n}\n.g-ar-box .ar-info-msg.ar-show-info {\n  opacity: 1;\n}\n.g-ar-box .ar-hotspot {\n  position: absolute;\n  bottom: 15%;\n  opacity: 1;\n  width: 80%;\n  max-width: 500px;\n  left: 0%;\n  right: 0%;\n  margin-left: auto;\n  margin-right: auto;\n  font-family: nyt-franklin, Arial, h"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 104147,
+      "context": "spot .ar-hotspot-image-content span {\n  font-size: 15px;\n  line-height: 19px;\n  display: block;\n  padding-top: 60px;\n  z-index: 2;\n  text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.8);\n  position: absolute;\n  bottom: 20px;\n}\n.g-ar-box .ar-hotspot .ar-hotspot-image-box {\n  position: absolute;\n  overflow: hidden;\n  bottom: 0px;\n  right: 0px;\n  left: 0px;\n  top: 0;\n  border-r"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 104233,
+      "context": "y: block;\n  padding-top: 60px;\n  z-index: 2;\n  text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.8);\n  position: absolute;\n  bottom: 20px;\n}\n.g-ar-box .ar-hotspot .ar-hotspot-image-box {\n  position: absolute;\n  overflow: hidden;\n  bottom: 0px;\n  right: 0px;\n  left: 0px;\n  top: 0;\n  border-radius: 5px;\n  background-size: cover;\n  background-position: center bottom;\n  backgrou"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 104386,
+      "context": " .ar-hotspot-image-box {\n  position: absolute;\n  overflow: hidden;\n  bottom: 0px;\n  right: 0px;\n  left: 0px;\n  top: 0;\n  border-radius: 5px;\n  background-size: cover;\n  background-position: center bottom;\n  background-repeat: no-repeat;\n}\n.g-ar-box .ar-hotspot.ar-hide-hs {\n  opacity: 0;\n}\n.ar-msg {\n  width: 100%;\n  max-width: calc(100% - 2em);\n  position: absolute;\n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 104554,
+      "context": " background-position: center bottom;\n  background-repeat: no-repeat;\n}\n.g-ar-box .ar-hotspot.ar-hide-hs {\n  opacity: 0;\n}\n.ar-msg {\n  width: 100%;\n  max-width: calc(100% - 2em);\n  position: absolute;\n  margin: 20px;\n  bottom: 14%;\n  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);\n}\n.ar-msg h2 {\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n  font-weight: 7"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 105608,
+      "context": "in-prompt {\n  opacity: 1;\n  transition: opacity 1s;\n}\n.ar-msg .ar-leadin-prompt.ar-hide {\n  opacity: 0;\n}\n.ar-notify {\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n  position: absolute;\n  width: 100%;\n  height: calc(32px);\n  font-size: 12px;\n  background-color: #4a89e6;\n  top: 0px;\n  left: 0px;\n  display: none;\n}\n.ar-notify span {\n  font-weight: bold;\n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 105929,
+      "context": "none;\n}\n.ar-notify span {\n  font-weight: bold;\n}\n.ar-notify.ar-show {\n  display: block;\n  opacity: 0;\n  animation: fadeOut 15s;\n}\n.ar-notify .ar-notify-msg {\n  text-align: left;\n  position: relative;\n  width: calc(68%);\n  margin: 20px;\n}\n.ar-progress {\n  width: 40%;\n  margin: auto;\n  position: absolute;\n  left: 0px;\n  right: 0px;\n  opacity: 0;\n  max-width: 200px;\n  "
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 106034,
+      "context": "nimation: fadeOut 15s;\n}\n.ar-notify .ar-notify-msg {\n  text-align: left;\n  position: relative;\n  width: calc(68%);\n  margin: 20px;\n}\n.ar-progress {\n  width: 40%;\n  margin: auto;\n  position: absolute;\n  left: 0px;\n  right: 0px;\n  opacity: 0;\n  max-width: 200px;\n  height: 40%;\n  padding: 0;\n  max-height: 200px;\n  top: 0;\n  bottom: 0;\n  transition: opacity 0.8s;\n}\n.g-a"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 106470,
+      "context": ".g-ar-state-supported .ar-progress,\n.g-ar-state-camera-granted .ar-progress {\n  display: none;\n}\n.ar-progress.show {\n  opacity: 1;\n}\n@keyframes candystripe {\n  to {\n    background-position: 20px 0;\n  }\n}\n.ar-indicator {\n  opacity: .1;\n  transition: opacity .2s;\n  position: absolute;\n  top: 20px;\n  left: 20px;\n  font-family: nyt-franklin, Arial, helvetica, sans-serif"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 106554,
+      "context": "lay: none;\n}\n.ar-progress.show {\n  opacity: 1;\n}\n@keyframes candystripe {\n  to {\n    background-position: 20px 0;\n  }\n}\n.ar-indicator {\n  opacity: .1;\n  transition: opacity .2s;\n  position: absolute;\n  top: 20px;\n  left: 20px;\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n  font-weight: 700;\n  font-size: 12px;\n  border: 0px solid #ffffff;\n  overflow: vi"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 106980,
+      "context": "ground-color: #d3c300;\n}\n.ar-indicator.ar-status-ar .ar-inner {\n  background-color: unset;\n}\n.ar-lifesize-button {\n  opacity: .1;\n  transition: opacity .2s;\n  overflow: visible;\n  position: absolute;\n  top: 20px;\n  right: 28px;\n}\n.ar-lifesize-button svg {\n  width: 60px;\n}\n.ar-lifesize-button .g-circle-toggle {\n  transform: translateX(-24px);\n  transition: transform "
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 108184,
+      "context": "size-button.ar-hide {\n  display: none;\n}\n.ar-current-moment .ar-indicator {\n  opacity: 1;\n}\n.ar-current-moment .ar-lifesize-button {\n  opacity: 1;\n}\n.g-escape-indicator-screen {\n  position: fixed;\n  top: 0;\n  bottom: 0;\n  left: 0;\n  right: 0;\n  pointer-events: none;\n}\n.g-escape-indicator-screen .g-escape-indicator {\n  position: absolute;\n}\n.ar-container.g-unsupporte"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 108324,
+      "context": "ty: 1;\n}\n.g-escape-indicator-screen {\n  position: fixed;\n  top: 0;\n  bottom: 0;\n  left: 0;\n  right: 0;\n  pointer-events: none;\n}\n.g-escape-indicator-screen .g-escape-indicator {\n  position: absolute;\n}\n.ar-container.g-unsupported h3 {\n  display: block;\n  padding-top: 60px;\n}\n.ar-container.g-unsupported .g-button {\n  z-index: 1;\n  color: #333;\n  color: #ffffff;\n  bac"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 109249,
+      "context": "ar-interact,\n  .g-ar-contents {\n    height: 100%;\n  }\n  .ar-msg {\n    bottom: 15%;\n  }\n  .ar-skip-continue {\n    bottom: 3%;\n  }\n}\n#g-backdrop {\n  margin: 0;\n  overflow: hidden;\n  position: fixed;\n  top: 0px;\n  left: 0px;\n  right: 0px;\n  bottom: 0px;\n  min-width: 100%;\n  min-height: 100vh;\n  -webkit-user-select: none;\n  -moz-user-select: none;\n   -ms-user-select: no"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 109818,
+      "context": " 1s ease-in;\n}\n.g-fake-camera .g-fake-camera-inner canvas {\n  min-height: 100vh;\n}\n.g-fake-camera.g-hidden {\n  opacity: 0;\n}\n.g-ar {\n  padding-top: 2rem;\n  padding-bottom: 4rem;\n  position: relative;\n}\n.g-ar .g-ar-contents {\n  position: relative;\n}\n.g-ar .g-ar-leadin {\n  font-family: nyt-franklin;\n  line-height: 1;\n  max-width: 90%;\n  margin: 0 auto;\n  text-align: c"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 109865,
+      "context": "ner canvas {\n  min-height: 100vh;\n}\n.g-fake-camera.g-hidden {\n  opacity: 0;\n}\n.g-ar {\n  padding-top: 2rem;\n  padding-bottom: 4rem;\n  position: relative;\n}\n.g-ar .g-ar-contents {\n  position: relative;\n}\n.g-ar .g-ar-leadin {\n  font-family: nyt-franklin;\n  line-height: 1;\n  max-width: 90%;\n  margin: 0 auto;\n  text-align: center;\n}\n.g-ar .g-ar-leadin.g-name {\n  font-siz"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 110708,
+      "context": " 442px;\n}\n.viewport-medium-10 .g-ad.g-sponsor-ad {\n  min-height: 322px;\n}\n.ar-spacer {\n  height: 100vh;\n}\nhtml.g-framing-mode .g-ar-box:before {\n  content: \"\";\n  display: block;\n  position: absolute;\n  top: 0;\n  left: 0;\n  right: 0;\n  width: 100%;\n  border-top: 1px dashed #ffffff;\n  opacity: .4;\n  margin: auto;\n}\nhtml.g-framing-mode .g-ar-box:after {\n  content: \"\";\n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 110916,
+      "context": ";\n  left: 0;\n  right: 0;\n  width: 100%;\n  border-top: 1px dashed #ffffff;\n  opacity: .4;\n  margin: auto;\n}\nhtml.g-framing-mode .g-ar-box:after {\n  content: \"\";\n  display: block;\n  position: absolute;\n  bottom: 0;\n  left: 0;\n  right: 0;\n  width: 100%;\n  border-bottom: 1px dashed #ffffff;\n  opacity: .4;\n  margin: auto;\n}\nhtml.g-framing-mode .g-ar-box .ar-bracket {\n  p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 111103,
+      "context": "n: absolute;\n  bottom: 0;\n  left: 0;\n  right: 0;\n  width: 100%;\n  border-bottom: 1px dashed #ffffff;\n  opacity: .4;\n  margin: auto;\n}\nhtml.g-framing-mode .g-ar-box .ar-bracket {\n  position: absolute;\n  width: 20px;\n  height: 20px;\n  border: 4px solid #ffffff;\n  opacity: .6;\n  transition: opacity .4s;\n}\nhtml.g-framing-mode .g-ar-box .ar-bracket.ar-bracket-tl {\n  top:"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 112141,
+      "context": "r-box.ar-current-moment:before {\n  opacity: 0;\n}\nhtml.g-framing-mode .g-ar-box.ar-current-moment:after {\n  opacity: 0;\n}\nbody.webgl {\n  height: 100% !important;\n}\n.shell.webgl {\n  position: absolute;\n  height: 100%;\n  overflow: auto !important;\n  -webkit-overflow-scrolling: touch !important;\n}\n.g-webgl-window-content {\n  visibility: hidden;\n  height: 100%;\n}\n.g-webg"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 112346,
+      "context": "ght: 100%;\n  overflow: auto !important;\n  -webkit-overflow-scrolling: touch !important;\n}\n.g-webgl-window-content {\n  visibility: hidden;\n  height: 100%;\n}\n.g-webgl-background {\n  position: fixed;\n  top: 0;\n  left: 0;\n  height: 100vh;\n  width: 100vw;\n  z-index: -1;\n  background-color: transparent;\n  opacity: 0;\n  overflow: hidden;\n}\n#g-backdrop-fallback {\n  pointer-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 112597,
+      "context": "  z-index: -1;\n  background-color: transparent;\n  opacity: 0;\n  overflow: hidden;\n}\n#g-backdrop-fallback {\n  pointer-events: none;\n  margin: 0;\n  opacity: 0;\n  overflow: hidden;\n  position: fixed;\n  top: 0px;\n  left: 0px;\n  right: 0px;\n  bottom: 0px;\n  min-width: 100%;\n  min-height: 100vh;\n  -webkit-user-select: none;\n  -moz-user-select: none;\n   -ms-user-select: no"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 112929,
+      "context": "select: none;\n   -ms-user-select: none;\n       user-select: none;\n  background-color: #1a1a1a;\n}\n#g-backdrop-fallback.hide {\n  opacity: 0;\n}\n.g-slide-container {\n  height: 100%;\n  position: relative;\n}\n.g-webgl-slide {\n  position: absolute;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n  max-width: 1280px;\n  mar"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 112970,
+      "context": "      user-select: none;\n  background-color: #1a1a1a;\n}\n#g-backdrop-fallback.hide {\n  opacity: 0;\n}\n.g-slide-container {\n  height: 100%;\n  position: relative;\n}\n.g-webgl-slide {\n  position: absolute;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n  max-width: 1280px;\n  margin-left: auto;\n  margin-right: auto;\n}\n."
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 113190,
+      "context": "ox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n  max-width: 1280px;\n  margin-left: auto;\n  margin-right: auto;\n}\n.g-webgl-slide .g-slide-text {\n  position: relative;\n  height: auto;\n  top: 0vh;\n  left: 0;\n}\n.g-webgl-slide .g-slide-text .g-slide-text-annotation-wrap {\n  bottom: 0;\n  width: 100%;\n}\n.g-webgl-slide .g-slide-hotspot {\n  "
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 113378,
+      "context": ": relative;\n  height: auto;\n  top: 0vh;\n  left: 0;\n}\n.g-webgl-slide .g-slide-text .g-slide-text-annotation-wrap {\n  bottom: 0;\n  width: 100%;\n}\n.g-webgl-slide .g-slide-hotspot {\n  position: relative;\n  height: auto;\n}\n.g-slide-text-athlete-name,\n.g-slide-text-athlete-description {\n  pointer-events: none;\n  display: none;\n}\n.g-slide-text-annotation {\n  background: rg"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 113703,
+      "context": ".g-slide-text-annotation {\n  background: rgba(0, 0, 0, 0.4);\n  color: #efefef;\n  width: calc(100% - 60px);\n  text-align: left;\n  max-width: 220px;\n}\n.g-slide-text-athlete-name {\n  position: absolute;\n  top: 50%;\n  color: #e5e5e5;\n  font: 500 31px/22px nyt-franklin;\n  width: 100%;\n  margin: auto;\n  letter-spacing: 0.05em;\n  left: 0;\n  -webkit-font-smoothing: antialia"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 114214,
+      "context": "th: 100%;\n  margin: auto;\n  left: 0;\n  letter-spacing: 0.02em;\n  -webkit-font-smoothing: antialiased;\n}\n.g-slide-text-athlete-description span,\n.g-slide-text-athlete-name span {\n  position: relative;\n  top: 3px;\n  padding-left: 30px;\n}\n.viewport-medium .g-slide-text-athlete-description span,\n.viewport-medium .g-slide-text-athlete-name span {\n  padding-left: 0;\n}\n.g-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 115141,
+      "context": "ont-size: 0.9em;\n  text-transform: uppercase;\n}\n@media (min-width: 736px) {\n  .g-webgl-slide .g-slide-text-annotation {\n    margin-left: 15px !important;\n  }\n}\n.g-webgl-window {\n  position: relative;\n  display: none;\n  padding-top: 60vh;\n  padding-bottom: 70vh;\n}\n.g-webgl-loader {\n  width: 100vw;\n  height: 100%;\n  opacity: 0;\n}\n.g-webgl-loader .g-webgl-loader-text {"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 115412,
+      "context": "l-loader {\n  width: 100vw;\n  height: 100%;\n  opacity: 0;\n}\n.g-webgl-loader .g-webgl-loader-text {\n  font: 500 17px/22px nyt-franklin;\n  letter-spacing: 0.05em;\n  color: #e5e5e5;\n  position: fixed;\n  text-align: left;\n  height: 20px;\n  width: 100px;\n  margin-left: calc(50% - 31px);\n  top: calc(50%);\n}\n.g-webgl-fake-camera {\n  position: fixed;\n  top: 0;\n  left: 0;\n  w"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 115559,
+      "context": "ing: 0.05em;\n  color: #e5e5e5;\n  position: fixed;\n  text-align: left;\n  height: 20px;\n  width: 100px;\n  margin-left: calc(50% - 31px);\n  top: calc(50%);\n}\n.g-webgl-fake-camera {\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100vw;\n  height: 100vh;\n  z-index: -1;\n}\n.g-webgl-progress-indicator {\n  position: fixed;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 115679,
+      "context": "c(50% - 31px);\n  top: calc(50%);\n}\n.g-webgl-fake-camera {\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100vw;\n  height: 100vh;\n  z-index: -1;\n}\n.g-webgl-progress-indicator {\n  position: fixed;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n  width: 10px;\n  height: 10vh;\n  right: 10px;\n  top: 45vh;\n  backgroun"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 116603,
+      "context": "e;\n}\n.g-doc {\n  display: block;\n}\n.g-sections {\n  display: block;\n}\n.g-unsupported-msg p.open-in-app-button-oops {\n  color: #ffb752;\n  font-style: italic;\n}\n.g-unsupported-msg {\n  position: relative;\n  top: 0;\n  left: 0;\n  box-sizing: border-box;\n  padding: 28px 30px 27px 30px;\n  background: rgba(255, 255, 255, 0.15);\n  color: #f0f4f5;\n  width: auto;\n  max-width: 57"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 117813,
+      "context": ".05em;\n}\n.g-unsupported-msg .ar-checklist li .ar-pass,\n.g-unsupported-msg .ar-checklist li .ar-fail {\n  display: inline-block;\n  width: 19px;\n  height: 19px;\n  border-radius: 0;\n  position: relative;\n  top: 4px;\n  margin-right: 10px;\n}\n.g-unsupported-msg .ar-checklist li .ar-pass {\n  opacity: 0.2;\n  background: url('https://static01.nyt.com/newsgraphics/2018/08/03/c"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 118461,
+      "context": "st li i {\n  font-style: normal;\n  color: #7f7f7f;\n}\n.g-unsupported-msg .ar-checklist lilast-of-type {\n  margin-bottom: 0;\n}\n.g-unsupported-msg .g-button {\n  background: #f0f4f5;\n  position: relative;\n  margin: 10px auto 20px;\n  width: 100%;\n  cursor: pointer;\n  border-radius: 3px;\n  padding: 0px;\n  display: block;\n  margin: 16px 0 6px 0;\n}\n.viewport-medium .g-unsupp"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 120205,
+      "context": "mportant;\n}\n.story-header {\n  color: #ffffff;\n  background: transparent;\n  top: 0;\n  height: 100vh;\n  width: 100%;\n  margin: 0;\n  max-width: 100% !important;\n  overflow: hidden;\n  position: relative;\n  text-align: center;\n}\n@media (max-width: 767px) {\n  .story-header {\n    text-align: left;\n    max-width: calc(100% - 60px);\n  }\n}\n.story-header .story-meta {\n  color:"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 120405,
+      "context": "  text-align: center;\n}\n@media (max-width: 767px) {\n  .story-header {\n    text-align: left;\n    max-width: calc(100% - 60px);\n  }\n}\n.story-header .story-meta {\n  color: #ffffff;\n  position: absolute;\n  z-index: 100;\n  padding: 0 40px;\n  margin-left: auto;\n  margin-right: auto;\n  max-width: 700px;\n  text-shadow: 0px 0px 3px rgba(0, 0, 0, 0.35);\n  left: 0;\n  text-alig"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 120787,
+      "context": "th: 100%;\n  bottom: 25%;\n  top: auto;\n  box-sizing: border-box;\n}\n.g-ar-supported .story-header .story-meta {\n  top: 60px;\n  bottom: auto;\n}\n.story-header h1 {\n  color: #ffffff;\n  position: relative !important;\n  font-size: 51px;\n  font-weight: 500;\n  line-height: 1.07;\n  -webkit-font-smoothing: antialiased;\n  -moz-osx-font-smoothing: grayscale;\n  margin: 0 auto 19p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 124465,
+      "context": "argin: 0 auto;\n}\n@media (max-width: 767px) {\n  .g-promo-container {\n    -ms-flex-direction: column;\n        flex-direction: column;\n  }\n}\n.g-graphic,\n.g-asset-source .g-credit {\n  position: relative;\n  color: #efefef;\n}\n#related-coverage {\n  display: none;\n  position: relative;\n  max-width: calc(100% - 60px);\n  margin-left: auto;\n  margin-right: auto;\n}\n#related-cov"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 124544,
+      "context": "x-direction: column;\n        flex-direction: column;\n  }\n}\n.g-graphic,\n.g-asset-source .g-credit {\n  position: relative;\n  color: #efefef;\n}\n#related-coverage {\n  display: none;\n  position: relative;\n  max-width: calc(100% - 60px);\n  margin-left: auto;\n  margin-right: auto;\n}\n#related-coverage .section-heading,\n#related-coverage .story-heading,\n#related-coverage .ki"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 124951,
+      "context": "dium #related-coverage {\n  margin: 120px auto 0px;\n}\n.story-info.interactive-credit {\n  display: none;\n  max-width: 570px;\n  margin: 0 auto;\n}\n.story-info.interactive-credit p {\n  position: relative;\n  color: #efefef;\n  font-size: 14px;\n  font-size: 0.875rem;\n  line-height: 18px;\n  line-height: 1.125rem;\n  font-weight: 500;\n  font-style: normal;\n  font-family: \"nyt-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 126309,
+      "context": "g: grayscale;\n}\n.g-asset-source .g-caption {\n  display: inline;\n  color: #efefef;\n  font-family: nyt-cheltenham-sh, georgia, times new roman, times, serif;\n}\n.g-ad-sponsorTile {\n  position: absolute;\n  left: 20px;\n  width: 150px;\n  height: 30px;\n  top: 50px;\n  z-index: 999999;\n}\n.g-ad-sponsorBanner {\n  width: 100%;\n  max-width: none;\n}\n.g-ad-sponsorTileText {\n  disp"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 126584,
+      "context": "9;\n}\n.g-ad-sponsorBanner {\n  width: 100%;\n  max-width: none;\n}\n.g-ad-sponsorTileText {\n  display: none;\n}\n.viewport-medium-10 .g-ad-sponsorTile {\n  width: 190px;\n  height: 25px;\n  position: absolute;\n  right: 20px;\n  top: 100px;\n  left: auto;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n}\n.viewport-medium-10 .g"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 128970,
+      "context": "rOuter,\n#adTopBar {\n  display: block;\n  opacity: 0;\n  pointer-events: none;\n}\n.g-show-ad #adWrapperOuter,\n.g-show-ad #adTopBar {\n  opacity: 1;\n  pointer-events: all;\n}\n.g-note {\n  position: relative;\n  max-width: 570px;\n  margin: 25px auto 25px;\n}\n.g-note p {\n  color: #e5e5e5;\n  font-family: \"nyt-franklin\", arial, helvetica, sans-serif;\n  -webkit-font-smoothing: ant"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 129840,
+      "context": "40px auto 100px;\n  padding-bottom: 20px;\n}\n.g-credits:after {\n  content: '';\n  display: block;\n  width: 50%;\n  height: 40px;\n  border-bottom: 1px solid #efefef;\n}\n.g-credits p {\n  position: relative;\n  color: #b2b2b2;\n  font-size: 16px !important;\n  line-height: 22px !important;\n  letter-spacing: 0.05em;\n  font-weight: 500;\n  font-style: normal;\n  font-family: \"nyt-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 130399,
+      "context": ";\n  display: inline-block;\n  height: 1px;\n  margin: 0 0 13px;\n  background-color: #fff;\n  margin-top: 1rem;\n}*/\n.g-ad.g-sponsor-ad {\n  max-width: none !important;\n  width: 100%;\n  position: relative;\n  min-height: 272px;\n}\n.viewport-medium-10 .g-ad.g-sponsor-ad {\n  min-height: 270px;\n}\n.g-ad.g-sponsor-ad .g-ad-wrapper {\n  position: relative;\n  max-width: none !impor"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 130543,
+      "context": ": none !important;\n  width: 100%;\n  position: relative;\n  min-height: 272px;\n}\n.viewport-medium-10 .g-ad.g-sponsor-ad {\n  min-height: 270px;\n}\n.g-ad.g-sponsor-ad .g-ad-wrapper {\n  position: relative;\n  max-width: none !important;\n}\n.g-ad.g-sponsor-ad:before {\n  content: \"Advertisement\";\n  text-align: center;\n  text-transform: uppercase;\n  letter-spacing: 1px;\n  font"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 130900,
+      "context": "1px;\n  font-family: arial;\n  font-size: 12px;\n  color: #999;\n  display: block;\n  line-height: 20px;\n  height: 20px;\n  top: 0;\n  right: 0;\n  left: 0;\n  bottom: 0;\n  margin: auto;\n  position: absolute;\n}\n.g-cover {\n  height: 100vh;\n  margin-bottom: 40px;\n  overflow: hidden;\n  position: absolute;\n  top: 0;\n  width: 100%;\n  z-index: 0;\n  background-size: cover;\n  backgr"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 130995,
+      "context": "0px;\n  height: 20px;\n  top: 0;\n  right: 0;\n  left: 0;\n  bottom: 0;\n  margin: auto;\n  position: absolute;\n}\n.g-cover {\n  height: 100vh;\n  margin-bottom: 40px;\n  overflow: hidden;\n  position: absolute;\n  top: 0;\n  width: 100%;\n  z-index: 0;\n  background-size: cover;\n  background-position: 50% 50%;\n}\n.g-cover img,\n.g-cover video {\n  left: 0;\n  height: 100%;\n  -o-object"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 131093,
+      "context": "olute;\n}\n.g-cover {\n  height: 100vh;\n  margin-bottom: 40px;\n  overflow: hidden;\n  position: absolute;\n  top: 0;\n  width: 100%;\n  z-index: 0;\n  background-size: cover;\n  background-position: 50% 50%;\n}\n.g-cover img,\n.g-cover video {\n  left: 0;\n  height: 100%;\n  -o-object-fit: cover;\n     object-fit: cover;\n  opacity: 0;\n  position: absolute;\n  width: 100%;\n  transiti"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 131236,
+      "context": "background-size: cover;\n  background-position: 50% 50%;\n}\n.g-cover img,\n.g-cover video {\n  left: 0;\n  height: 100%;\n  -o-object-fit: cover;\n     object-fit: cover;\n  opacity: 0;\n  position: absolute;\n  width: 100%;\n  transition: opacity 0.35s ease-in-out;\n  transition-delay: 0.25s;\n  -o-object-position: center center;\n     object-position: center center;\n}\n.g-cover "
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 131351,
+      "context": "\n  -o-object-fit: cover;\n     object-fit: cover;\n  opacity: 0;\n  position: absolute;\n  width: 100%;\n  transition: opacity 0.35s ease-in-out;\n  transition-delay: 0.25s;\n  -o-object-position: center center;\n     object-position: center center;\n}\n.g-cover img {\n  transition: opacity 0.35s ease-in-out;\n  z-index: 0;\n}\n.g-cover img.g-image-ready {\n  opacity: 1;\n}\n.g-cove"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 131388,
+      "context": "fit: cover;\n  opacity: 0;\n  position: absolute;\n  width: 100%;\n  transition: opacity 0.35s ease-in-out;\n  transition-delay: 0.25s;\n  -o-object-position: center center;\n     object-position: center center;\n}\n.g-cover img {\n  transition: opacity 0.35s ease-in-out;\n  z-index: 0;\n}\n.g-cover img.g-image-ready {\n  opacity: 1;\n}\n.g-cover.g-video-play img {\n  opacity: 0;\n}\n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 131756,
+      "context": ".g-cover.g-video-play.g-video-pause {\n  visibility: hidden;\n}\n.g-cover.g-video-play video {\n  opacity: 1;\n}\n.g-cover-credit {\n  padding: 10px;\n}\n.g-image-group {\n  margin: 30px;\n  position: relative;\n  text-align: center;\n}\n.g-image-group .g-img-wrap {\n  bottom: 0;\n  display: inline-block;\n  height: 100%;\n  opacity: 0;\n  position: absolute;\n  width: 100%;\n}\n.g-image"
+    }
+  ],
+  "json_candidates": [],
+  "notes": [
+    "These are candidates for research review, not a guaranteed complete story schema."
+  ]
+}

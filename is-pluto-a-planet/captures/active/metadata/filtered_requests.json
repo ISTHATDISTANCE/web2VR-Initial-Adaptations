@@ -1,0 +1,2324 @@
+[
+  {
+    "url": "https://5290727.fls.doubleclick.net/activityi;src=5290727;type=allpa0;cat=nyti-0;rcb=17;ord=1;num=7356816560210;npa=0;auiddc=1303834539.1773410816;u17=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html;u5=;u18=sub;uaa=arm;uab=64;uafvl=Chromium%3B148.0.7778.216%7CGoogle%2520Chrome%3B148.0.7778.216%7CNot%252FA)Brand%3B99.0.0.0;uamb=0;uam=;uap=macOS;uapv=26.5.1;uaw=0;pscdl=noapi;frm=0;gpp=DBABLA~BVQqAAAAAABo.QA;gpp_sid=7;_tu=KJA;gtm=45fe6631v9181657669z872703797za20gzb72703797zd72703797xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tag_exp=0~115938465~115938469~118131810;epver=2;dc_random=1780971684_xQaageo7p5Kppt-F3Z8X2ryzsEp0r4WGig;_dc_test=1;~oref=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html?",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 866,
+    "encodedBodySize": 566,
+    "decodedBodySize": 988,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://70eae78d51d7c0713efaf8cd638c311b.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 3421,
+    "encodedBodySize": 3121,
+    "decodedBodySize": 7404,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://a.nytimes.com/svc/nyt/data-layer?assetUrl=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html&caller_id=nyt-vi&jkcb=1780971682917&referrer=&sourceApp=nyt-vi",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://a1.nyt.com/analytics/comscore-streaming.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 19017,
+    "encodedBodySize": 18717,
+    "decodedBodySize": 105675,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/comscore/i"
+  },
+  {
+    "url": "https://a1.nyt.com/analytics/show-ads.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 365,
+    "encodedBodySize": 65,
+    "decodedBodySize": 45,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[/?&_.-])(gpt|pubads|adslot|apstag|aps_csm|show-ads|grumi|partnerpixels|tqsmartpixel|gtm|rum|err_rep|uwt)([/?&_.=-]|$)/i"
+  },
+  {
+    "url": "https://ad.doubleclick.net/activity;src=5290727;type=allpa0;cat=nyti-0;rcb=17;ord=1;num=7356816560210;npa=0;auiddc=1303834539.1773410816;u17=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html;u5=;u18=sub;uaa=arm;uab=64;uafvl=Chromium%3B148.0.7778.216%7CGoogle%2520Chrome%3B148.0.7778.216%7CNot%252FA)Brand%3B99.0.0.0;uamb=0;uam=;uap=macOS;uapv=26.5.1;uaw=0;pscdl=noapi;frm=0;gpp=DBABLA~BVQqAAAAAABo.QA;gpp_sid=7;_tu=KJA;gtm=45fe6631v9181657669z872703797za20gzb72703797zd72703797xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tag_exp=0~115938465~115938469~118131810;epver=2;dc_random=1780971684_xQaageo7p5Kppt-F3Z8X2ryzsEp0r4WGig;~oref=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html?",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 342,
+    "encodedBodySize": 42,
+    "decodedBodySize": 42,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=163427&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/pubmatic/i"
+  },
+  {
+    "url": "https://c.amazon-adsystem.com/aax2/apstag.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/amazon-adsystem/i"
+  },
+  {
+    "url": "https://c.amazon-adsystem.com/bao-csm/aps-comm/aps_csm.js",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/amazon-adsystem/i"
+  },
+  {
+    "url": "https://cdn.brandmetrics.com/scripts/bundle/65568.js?sid=4486dfe2-780e-4dfa-a60a-2a948887658f&toploc=www.nytimes.com",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/brandmetrics/i"
+  },
+  {
+    "url": "https://cdn.brandmetrics.com/tag/85a1ebf79602421aa1c2c2f24d32cb6c/nyt.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/brandmetrics/i"
+  },
+  {
+    "url": "https://collector.brandmetrics.com/c.js?siteid=4486dfe2-780e-4dfa-a60a-2a948887658f&toploc=www.nytimes.com&ms=-%3Bdecb7d4e8a55445a8ad0da8d7970cb34%3B138557005939%3A7268221600%2C34%3Bdecb7d4e8a55445a8ad0da8d7970cb34%2C34%7C&rnd=7070339",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/brandmetrics/i"
+  },
+  {
+    "url": "https://dd.nytimes.com/tags.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ep2.adtrafficquality.google/sodar/sodar2/254/runner.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://eus.rubiconproject.com/usync.html?gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088370&size_id=2&alt_size_ids=55%2C57&p_pos=atf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=KBGMol9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2d3B1elFkdllsMXRWZHlmc3JmTDBxUSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADhHk8zvJeSbUvWya8rgPrfmkvlklZGXNsA2hqXzsa41ZUIFlWWpK6tsTVC202WEv7Hv0qwd0UHxOYf7ZaIguSo1v2bftpfUDJUCiv_58tztDRjo4izdkD5_qlzh0pUjYkcTzulAhdwzwLpgqQNek--LXYlc49FKvfMdN9kzQ8u3cMj6EI2qMPza86LDIdRFP7zuGIplM7Vv3Oi7p2sNGA%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html&tg_i.section=science&tg_i.documentLang=en&tg_i.invCode=nyt_science_top&tg_i.adUnitCode=Top_supply&tg_i.divId=top&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fscience&tg_i.tref=0&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fscience%2Ftop&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=0693a936-9764-4939-be16-960ba9d5c688&l_pb_bid_id=28ee2da77d12ec8&p_screen_res=3440x1440&rp_secure=1&x_imp.ext.tid=3c589d08-946c-48e1-b4ef-d3c7be7939ed&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fscience%2Ftop&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.7555178628064222",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=KBGMol9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2d3B1elFkdllsMXRWZHlmc3JmTDBxUSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADhHk8zvJeSbUvWya8rgPrfmkvlklZGXNsA2hqXzsa41ZUIFlWWpK6tsTVC202WEv7Hv0qwd0UHxOYf7ZaIguSo1v2bftpfUDJUCiv_58tztDRjo4izdkD5_qlzh0pUjYkcTzulAhdwzwLpgqQNek--LXYlc49FKvfMdN9kzQ8u3cMj6EI2qMPza86LDIdRFP7zuGIplM7Vv3Oi7p2sNGA%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html&tg_i.section=science&tg_i.documentLang=en&tg_i.invCode=nyt_science_mid1&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid1&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fscience&tg_i.tref=0&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fscience%2Fmid1&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=0693a936-9764-4939-be16-960ba9d5c688&l_pb_bid_id=29d6944c5cb98d88&p_screen_res=3440x1440&rp_secure=1&x_imp.ext.tid=6907a804-251d-4832-adca-cd3fe3a1de77&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fscience%2Fmid1&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.14004823780441256",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088372&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=KBGMol9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2d3B1elFkdllsMXRWZHlmc3JmTDBxUSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADhHk8zvJeSbUvWya8rgPrfmkvlklZGXNsA2hqXzsa41ZUIFlWWpK6tsTVC202WEv7Hv0qwd0UHxOYf7ZaIguSo1v2bftpfUDJUCiv_58tztDRjo4izdkD5_qlzh0pUjYkcTzulAhdwzwLpgqQNek--LXYlc49FKvfMdN9kzQ8u3cMj6EI2qMPza86LDIdRFP7zuGIplM7Vv3Oi7p2sNGA%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html&tg_i.section=science&tg_i.documentLang=en&tg_i.invCode=nyt_science_mid2&tg_i.adUnitCode=Mid_supply&tg_i.divId=mid2&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fscience&tg_i.tref=0&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fscience%2Fmid2&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=0693a936-9764-4939-be16-960ba9d5c688&l_pb_bid_id=30d497aa27de15d&p_screen_res=3440x1440&rp_secure=1&x_imp.ext.tid=503bac6a-8f95-4830-8049-85b0703f993a&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fscience%2Fmid2&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.43024769440956634",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12330&site_id=378266&zone_id=2088374&size_id=2&alt_size_ids=55%2C57&p_pos=btf&gpp=DBABLA~BVQqAAAAAABo.QA&gpp_sid=7&eid_criteo.com=KBGMol9BcjJKQXh1cUJWWVJsQ3B1ZW0zVnp3NHFHSmJxSEZ4UU1yWHF6YVZKbWZkZDZuRGVHVndkTUtlbjFwTVBHUmolMkY5bVMyc3RDbUQ5QjI0MmJDa1NLbzFhYzJCRiUyRmxYN09vNDZUSHYlMkIyWUpVclZKZGZHZzJzcFZ6RiUyRlRWZzJPVjI2d3B1elFkdllsMXRWZHlmc3JmTDBxUSUzRCUzRA%5E1%5E%5E%5E%5E%5E&eid_liveramp.com=Albx5Y7gm7oUx4AFWon1dxxOQBhag3CQjCj0Kjcf3tKEndAtqu4rqQw9qUQQ6-Khkrce3mWzSIcStrUvhQ6B8Hi8HVLfDhkYQ3Qb-p6luFCtV9TKotYqLcIp1GfqSaeKeFrPbW17C2wuxffsw1O9JHVVkZV2d9gwk1rS9ybB8oEmztsf94kWnsA8P9urRGs4I9yCJ3othVjjBhOfOvz70u-vkSCxmKlKUFpZ-DewxotssdCCusg2llq7i8OeEVbfJXgWFWqzT9PUPD0hGa4eb_NYuPNnwa3mLhKDu8MDvAQmYVyVYpNUMyYMZPAXecx2AdHuR2gsi2UVAm8EXimNtVrMkIoqe2nBv1RXevTsi7ttsnLSoTm1REtIKtVCVapSt6HPmgNcntdpR72fYkhKNShYCi-oqKiiJHQJ2hIKxxVyGOh4IXTbjP-vgVFmhrBLhpw7n-vEWuNY2_iiNk-xITRHbR57C8eO5VyH7x2KSW0QwlTQawCO2gtayAe5uDvCci_rmtbonv4lp8PoTf6VTyS8DRjTdytPVzTAYQGw9TvaMnPiEy1o4Ag0jhsDgvCrty9rBQ19dtCCN_HUFJ03r9S2fBaXm5gjk5zR%5E3%5E%5E%5E%5E%5E&eid_google.com=AuZ7RiDwgeIJ9oKbjrzl%2BOGUTRNcrqWAY3dWz2S%2BwdjV%5E571187%5E%5E%5E%5E%5E&eid_uidapi.com=A4AAADhHk8zvJeSbUvWya8rgPrfmkvlklZGXNsA2hqXzsa41ZUIFlWWpK6tsTVC202WEv7Hv0qwd0UHxOYf7ZaIguSo1v2bftpfUDJUCiv_58tztDRjo4izdkD5_qlzh0pUjYkcTzulAhdwzwLpgqQNek--LXYlc49FKvfMdN9kzQ8u3cMj6EI2qMPza86LDIdRFP7zuGIplM7Vv3Oi7p2sNGA%5E3%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html&tg_i.domain=nytimes.com&tg_i.page=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html&tg_i.section=science&tg_i.documentLang=en&tg_i.invCode=nyt_science_bottom&tg_i.adUnitCode=Bottom_supply&tg_i.divId=bottom&tg_i.adUnitPath=%2F29390238%2Fnyt%2Fscience&tg_i.tref=0&tg_i.src=mnjs&tg_i.pbadslot=%2F29390238%2Fnyt%2Fscience%2Fbottom&tg_i.mnrf=0&tg_i.mnrfc=0&tg_i.mniv=0&tk_flint=pbjs_lite_v9.45.0&x_source.tid=0693a936-9764-4939-be16-960ba9d5c688&l_pb_bid_id=31f7f9c5f27335b8&p_screen_res=3440x1440&rp_secure=1&x_imp.ext.tid=b956ae69-0f51-4788-8d5e-0e84932e61d6&rp_maxbids=1&p_gpid=%2F29390238%2Fnyt%2Fscience%2Fbottom&m_ch_arch=arm&m_ch_bitness=64&m_ch_ua=%22Chromium%22%7Cv%3D%22148%22%2C%22Google%20Chrome%22%7Cv%3D%22148%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299%22&m_ch_full_ver=%22Chromium%22%7Cv%3D%22148.0.7778.216%22%2C%22Google%20Chrome%22%7Cv%3D%22148.0.7778.216%22%2C%22Not%2FA)Brand%22%7Cv%3D%2299.0.0.0%22&m_ch_mobile=%3F0&m_ch_platform=macOS&m_ch_platform_ver=26.5.1&slots=1&rand=0.778552157114246",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/rubiconproject/i"
+  },
+  {
+    "url": "https://g1.nyt.com/fonts/css/web-fonts.c851560786173ad206e1f76c1901be7e096e8f8b.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 6660,
+    "encodedBodySize": 6360,
+    "decodedBodySize": 55303,
+    "asset_type": "style",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://int.nyt.com/assets/adventure/pluto_models/simple_moon_alone.glb",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "model_asset_extension"
+  },
+  {
+    "url": "https://int.nyt.com/assets/adventure/pluto_models/simple_vesta_alone.glb",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://int.nyt.com/data/godzown/2021-10-12-pluto-adventure-production-analytics/stats.json",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "data",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://int.nyt.com/data/godzown/2021-10-12-pluto-adventure-production-stats/stats.json",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://js-sec.indexww.com/um/ixmatch.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://platform.iteratehq.com/loader.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/survey-prod|iteratehq/i"
+  },
+  {
+    "url": "https://platform.iteratehq.com/match-prod-bc547e1a55b71c8b82fa.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/survey-prod|iteratehq/i"
+  },
+  {
+    "url": "https://rumcdn.geoedge.be/b3960cc6-bfd2-4adc-910c-6e917e8a6a0e/grumi-ip.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/geoedge/i"
+  },
+  {
+    "url": "https://samizdat-graphql.nytimes.com/graphql/v2?operationName=RecirculationQuery&variables=%7B%22assetUri%22%3A%22nyt%3A%2F%2Finteractive%2Fb5bb2160-b42e-511b-832f-0ca1a9fe8479%22%2C%22deviceType%22%3A%22DESKTOP%22%2C%22ids%22%3A%5B%22nyt%3A%2F%2Flegacycollection%2Fe3630e88-7801-57be-a9c5-128efad91df1%22%2C%22nyt%3A%2F%2Flegacycollection%2F5637ba55-a1d2-5edc-8b31-4277412ebd38%22%5D%2C%22originalReferrer%22%3Anull%2C%22referrer%22%3A%22https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html%22%2C%22reorderSurface%22%3A%22eos-reordering%22%2C%22sectionName%22%3A%22science%22%2C%22url%22%3A%22https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2022%2Fscience%2Fis-pluto-a-planet.html%22%2C%22compId%22%3A%22end-of-story%22%7D&extensions=%7B%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%2253f0ada8a3077c42ad7f2c72eb1a42368d5964d178eb2ed75a9e10ef7ddc9dae%22%7D%7D",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 48465,
+    "encodedBodySize": 48165,
+    "decodedBodySize": 248382,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/recirculation/i"
+  },
+  {
+    "url": "https://sb.scorecardresearch.com/cs/3005403/beacon.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/scorecardresearch/i"
+  },
+  {
+    "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202606020101/pubads_impl.js?cb=31098954",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 193731,
+    "encodedBodySize": 193431,
+    "decodedBodySize": 615842,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 35669,
+    "encodedBodySize": 35369,
+    "decodedBodySize": 112661,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://static.chartbeat.com/js/chartbeat_video.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/chartbeat/i"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-facebookJumbo.png?year=2023&h=550&w=1050&s=918e7b3c59c45a3e067b9f979fc3b5c4d196de3e45a7e28686ed7fb4f156f9a8&k=ZQJBKqZ0VN",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-superJumbo.png",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 1607708,
+    "encodedBodySize": 1607408,
+    "decodedBodySize": 1607408,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-videoSixteenByNineJumbo1600.png",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-videoSixteenByNineJumbo1600.png?year=2023&h=664&w=1180&s=12acfe5afa6ef76c42a0b871ddc815259a7e9fb63914970b1bd623d550d90063&k=ZQJBKqZ0VN&tw=1",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/05/21/t-magazine/27tmag-studio-supple-slide-VWJV/27tmag-studio-supple-slide-VWJV-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 47484,
+    "encodedBodySize": 47184,
+    "decodedBodySize": 47184,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/05/28/multimedia/00trav-lisbon-mzbk/00trav-lisbon-mzbk-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 35110,
+    "encodedBodySize": 34810,
+    "decodedBodySize": 34810,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/05/29/multimedia/00sci-laos-jars-01-wczh/00sci-laos-jars-01-wczh-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 56424,
+    "encodedBodySize": 56124,
+    "decodedBodySize": 56124,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/05/29/multimedia/sci-missingscientists-stillpromo/sci-missingscientists-stillpromo-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 22036,
+    "encodedBodySize": 21736,
+    "decodedBodySize": 21736,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/06/02/comp-64537-cover/comp-64537-cover-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 71192,
+    "encodedBodySize": 70892,
+    "decodedBodySize": 70892,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/06/02/multimedia/02amplifier-nl-thmj/02amplifier-nl-thmj-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 23708,
+    "encodedBodySize": 23408,
+    "decodedBodySize": 23408,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/06/05/multimedia/05SCI-SCREWWORM-EXPLAINER-01-zhqt/05SCI-SCREWWORM-EXPLAINER-01-zhqt-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 15242,
+    "encodedBodySize": 14942,
+    "decodedBodySize": 14942,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2026/06/08/multimedia/08int-mpox-1-vbfg/08int-mpox-1-vbfg-square640.jpg?quality=75&auto=webp&disable=upscale",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 9506,
+    "encodedBodySize": 9206,
+    "decodedBodySize": 9206,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/vi-assets/static-assets/fides-gpp-5a027aa4b3607787ee6c96c4967fc45a.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 65068,
+    "encodedBodySize": 64768,
+    "decodedBodySize": 274639,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/fides|iab-gpp|purr/i"
+  },
+  {
+    "url": "https://static01.nyt.com/vi-assets/static-assets/iab-gpp-stub-02a14dbfddf7bec445adfaeef0a17830.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1666,
+    "encodedBodySize": 1366,
+    "decodedBodySize": 3834,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/fides|iab-gpp|purr/i"
+  },
+  {
+    "url": "https://static01.nytimes.com/statsig/config/client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb.json?k=client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb&st=js-on-device-eval-client&sv=3.32.3&t=1780971682927&sid=df50c4fe-495f-4d9b-becb-147b8cd68d6f",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 26831,
+    "encodedBodySize": 26531,
+    "decodedBodySize": 119728,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/statsig/config/client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb.json?k=client-AkrHGgWqd8ygLMakFYSt6a5N7t1RFjTPb6XlY95T3hb&st=js-on-device-eval-client&sv=3.32.3&t=1780971682992&sid=df50c4fe-495f-4d9b-becb-147b8cd68d6f",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 26831,
+    "encodedBodySize": 26531,
+    "decodedBodySize": 119728,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nytimes.com/statsig/config/client-BasfMtnVqHD0fEI7mV1O7VkykGye1bute6nczoac1oS.json?k=client-BasfMtnVqHD0fEI7mV1O7VkykGye1bute6nczoac1oS&st=js-on-device-eval-client&sv=3.32.3&t=1780971682914&sid=7b438042-5160-4226-9c93-a7f39bb58a47",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 28173,
+    "encodedBodySize": 27873,
+    "decodedBodySize": 186120,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://warp.media.net/js/tags/clientag.js?cid=8CU26C87G&dn=www.nytimes.com&ysection=science&version=1",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 197949,
+    "encodedBodySize": 197649,
+    "decodedBodySize": 606917,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/media\\.net/i"
+  },
+  {
+    "url": "https://www.datadoghq-browser-agent.com/us1/v7/datadog-rum.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 58648,
+    "encodedBodySize": 58348,
+    "decodedBodySize": 177786,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/datadog/i"
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N5P6T9S&gtm=4e6631",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/googletagmanager\\.com/i"
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/googletagmanager\\.com/i"
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-articleLarge.png",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-jumbo.png",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-master315.png",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-master495.png",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-square640.png",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-superJumbo.png",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-thumbLarge.png",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-thumbStandard.png",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-articleLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-jumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-master315.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-master495.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-square640.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-superJumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-thumbLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-thumbStandard.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-articleLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-jumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-master315.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-master495.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-square640.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-superJumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-thumbLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-thumbStandard.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-articleLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-jumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-master315.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-master495.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-square640.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-superJumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-thumbLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-thumbStandard.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-articleLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-jumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-master315.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-master495.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-square640.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-superJumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-thumbLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-thumbStandard.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-articleLarge-v3.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-jumbo-v3.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-master315-v3.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-master495-v3.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-square640-v3.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-superJumbo-v3.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-thumbLarge-v3.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-thumbStandard-v3.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-articleLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-jumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-master315.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-master495.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-square640.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-superJumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-thumbLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-thumbStandard.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-articleLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-jumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-master315.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-master495.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-square640.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-superJumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-thumbLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-thumbStandard.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-articleLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-jumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-master315.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-master495.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-square640.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-superJumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-thumbLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-thumbStandard.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/15/science/pluto-comparison/pluto-comparison-articleLarge-v5.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/15/science/pluto-comparison/pluto-comparison-jumbo-v5.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/15/science/pluto-comparison/pluto-comparison-master315-v5.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/15/science/pluto-comparison/pluto-comparison-master495-v5.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/15/science/pluto-comparison/pluto-comparison-superJumbo-v5.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/15/science/pluto-comparison/pluto-comparison-thumbLarge-v7.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/15/science/pluto-comparison/pluto-comparison-thumbStandard-v7.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/29/science/pluto-planetnine/pluto-planetnine-articleLarge.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/29/science/pluto-planetnine/pluto-planetnine-jumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/29/science/pluto-planetnine/pluto-planetnine-master315.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/29/science/pluto-planetnine/pluto-planetnine-master495.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/29/science/pluto-planetnine/pluto-planetnine-superJumbo.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/29/science/pluto-planetnine/pluto-planetnine-thumbLarge-v2.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/29/science/pluto-planetnine/pluto-planetnine-thumbStandard-v2.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/u002F/u002Fstatic01.nyt.com/u002Fimages/u002F2016/u002F11/u002F17/u002Fscience/u002F17pluto-color/u002F17pluto-color-square640.png",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/u002F/u002Fwww.nytimes.com/u002Finteractive/u002F2022/u002Fscience/u002Fis-pluto-a-planet.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/u002Finteractive/u002F2022/u002Fscience/u002Fis-pluto-a-planet.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/adslot-c7863af771e151afb8a6.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 8720,
+    "encodedBodySize": 8420,
+    "decodedBodySize": 24169,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[/?&_.-])(gpt|pubads|adslot|apstag|aps_csm|show-ads|grumi|partnerpixels|tqsmartpixel|gtm|rum|err_rep|uwt)([/?&_.=-]|$)/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/commentsPanel-00e93e289816c974b2a3.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 51924,
+    "encodedBodySize": 51624,
+    "decodedBodySize": 166255,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/\\/comments/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/cssModulesStyles-9d2209c44d582c509aa6.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 19626,
+    "encodedBodySize": 19326,
+    "decodedBodySize": 59514,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/cssModulesStyles-9dec1d82464e18e4283b.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 59967,
+    "encodedBodySize": 59667,
+    "decodedBodySize": 398675,
+    "asset_type": "style",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/defaultSiteIndexData-88df45f019df15459e4c.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 1696,
+    "encodedBodySize": 1396,
+    "decodedBodySize": 3846,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/defaultSiteIndexData|siteIndexContent|weather-hp-modules|home-[a-f0-9]/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/end-mark-6f0172a017e635e07fbcdf5f16886104.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 538,
+    "encodedBodySize": 238,
+    "decodedBodySize": 412,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/fabActual-3c0cadf2547c3ad817a8.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 4224,
+    "encodedBodySize": 3924,
+    "decodedBodySize": 9327,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/favicon-d2483f10ef688e6f89e23806b9700298.ico",
+    "source_type": "network_request",
+    "initiatorType": "other",
+    "transferSize": 1971,
+    "encodedBodySize": 1671,
+    "decodedBodySize": 1648,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/favicon|apple-touch-icon|homescreen|appicon|siteLogo|t_logo|icon-t-logo/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/global-bf55b3b62e74478ad488922130f07a8e.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 2563,
+    "encodedBodySize": 2263,
+    "decodedBodySize": 6216,
+    "asset_type": "style",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/icon-round-check-3956dbc1462b6016408ccc84ed47834f.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 694,
+    "encodedBodySize": 394,
+    "decodedBodySize": 689,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/icon-share-linkedin-circle-715d54e585670aa92bdf4f9cf80391c1.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 625,
+    "encodedBodySize": 325,
+    "decodedBodySize": 641,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/icon-share-reddit-6c91e2e5d338258b7625396240941c86.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 834,
+    "encodedBodySize": 534,
+    "decodedBodySize": 1024,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/icon-share-telegram-17x17-000-9afdb6f69206e132723eda5087310d35.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 726,
+    "encodedBodySize": 426,
+    "decodedBodySize": 684,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/icon-share-x-a72248fae71ca758cc2b335915271894.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 538,
+    "encodedBodySize": 238,
+    "decodedBodySize": 313,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/icon-whatsapp-17x17-000-eb3ac0d36c11bd5a497046cb82515de2.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 945,
+    "encodedBodySize": 645,
+    "decodedBodySize": 1162,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/share-button|use-share|icon-share|whatsapp|telegram|reddit|linkedin/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/interactive-1140bf53f1e2a998193d.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 790278,
+    "encodedBodySize": 789978,
+    "decodedBodySize": 2969251,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/recirculation-566a314f224a54e73189.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 62870,
+    "encodedBodySize": 62570,
+    "decodedBodySize": 206596,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/recirculation/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/siteIndexContent-e99fc0bc6901893602ca.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 5795,
+    "encodedBodySize": 5495,
+    "decodedBodySize": 15713,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/defaultSiteIndexData|siteIndexContent|weather-hp-modules|home-[a-f0-9]/i"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/start-mark-8040d5b093282be791c41a2c38676ddb.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 535,
+    "encodedBodySize": 235,
+    "decodedBodySize": 403,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/vendor-9916e8df8eecbd757328.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 23673,
+    "encodedBodySize": 23373,
+    "decodedBodySize": 83212,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/vendor-interactive-e468d171828fdab32088.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 444918,
+    "encodedBodySize": 444618,
+    "decodedBodySize": 1522889,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/vendors~account~byline~capsule~clientSideCapsule~collections~explainer~getstarted~liveAsset~livePane~08509646-46015a1ac417f9086553.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 6106,
+    "encodedBodySize": 5806,
+    "decodedBodySize": 21785,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/vendors~emailsignup~getstarted~newsletter~newsletters~newsletterssubscriberonly~recirculation~stats~~f7024b12-82fee36943bdc260f4e6.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 6730,
+    "encodedBodySize": 6430,
+    "decodedBodySize": 20411,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "platform_or_non_story_feature",
+    "matched_rule": "/newsletter|emailsignup|subscriber/i"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-09T02:25:32.633Z",
+  "phase": "done",
+  "elapsed_ms": 97092,
+  "elapsed": "1m 37s",
+  "discovered": 101,
+  "queued": 0,
+  "active": 0,
+  "processed": 101,
+  "downloaded": 10,
+  "failed": 91,
+  "skipped": 187,
+  "skipped_by_robots": 0,
+  "skipped_by_limits": 0,
+  "skipped_by_relevance": 187,
+  "bytes_downloaded": 11038872,
+  "bytes_downloaded_human": "10.5 MB",
+  "max_depth": 3,
+  "max_candidates": 2000,
+  "output_root": "/Users/lutao/Desktop/web2vr_4/is-pluto-a-planet_20260609T022355Z"
+}

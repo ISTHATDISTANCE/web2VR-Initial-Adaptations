@@ -1,0 +1,2206 @@
+{
+  "story_url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html",
+  "timestamp": "2026-06-09T02:19:06.808Z",
+  "title": "Augmented Reality: David Bowie in Three Dimensions - The New York Times",
+  "captions": [
+    {
+      "category": "caption",
+      "index": 0,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "div",
+      "id": "",
+      "className": "g-image-group-caption caption",
+      "text": "Bowie worked with the Japanese designer Kansai Yamamoto on costumes for the Aladdin Sane tour. Masayoshi Sukita"
+    },
+    {
+      "category": "caption",
+      "index": 1,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "div",
+      "id": "",
+      "className": "g-image-group-caption caption",
+      "text": "Bowie as Aladdin Sane in a session with the photographer Brian Duffy. Vincent Tullo for The New York Times"
+    },
+    {
+      "category": "caption",
+      "index": 2,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "span",
+      "id": "",
+      "className": "g-caption caption",
+      "text": "Bowie’s handwritten notes for the lyrics to “Ziggy Stardust.”"
+    },
+    {
+      "category": "caption",
+      "index": 3,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "div",
+      "id": "",
+      "className": "g-image-group-caption caption",
+      "text": "Bowie sketched designs for the “Ashes to Ashes” single. Vincent Tullo for The New York Times"
+    },
+    {
+      "category": "caption",
+      "index": 4,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "span",
+      "id": "",
+      "className": "g-caption caption",
+      "text": "A page from Bowie’s storyboard for the “Ashes to Ashes” video."
+    },
+    {
+      "category": "caption",
+      "index": 5,
+      "selector": "figcaption, [class*='caption'], [data-testid*='caption'], [aria-label*='caption']",
+      "tag": "div",
+      "id": "",
+      "className": "g-image-group-caption caption",
+      "text": "Bowie’s sketches for “The 1980 Floorshow,” which was broadcast on late-night television in 1973. Photographs by Terry O'Neill/Iconic Images; image of sketch by Vincent Tullo for The New York Times"
+    }
+  ],
+  "scroll_steps": [],
+  "slides": [
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 0,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-athlete-name"
+      },
+      "text": ""
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 1,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-container"
+      },
+      "text": "“Tokyo Pop” jumpsuit, 1973 Mr. Yamamoto’s costumes were created for quick changes on stage. The patent leather suit unsnaps along the sleeve and sides."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 2,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide g-webgl-slide"
+      },
+      "text": "“Tokyo Pop” jumpsuit, 1973 Mr. Yamamoto’s costumes were created for quick changes on stage. The patent leather suit unsnaps along the sleeve and sides."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 3,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text"
+      },
+      "text": "“Tokyo Pop” jumpsuit, 1973 Mr. Yamamoto’s costumes were created for quick changes on stage. The patent leather suit unsnaps along the sleeve and sides."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 4,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-annotation-wrap"
+      },
+      "text": "“Tokyo Pop” jumpsuit, 1973 Mr. Yamamoto’s costumes were created for quick changes on stage. The patent leather suit unsnaps along the sleeve and sides."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 5,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-annotation"
+      },
+      "text": "“Tokyo Pop” jumpsuit, 1973 Mr. Yamamoto’s costumes were created for quick changes on stage. The patent leather suit unsnaps along the sleeve and sides."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 6,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-hotspot",
+        "data-index": "0"
+      },
+      "text": ""
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 7,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-athlete-name"
+      },
+      "text": ""
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 8,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-container"
+      },
+      "text": "Lightning bolt suit, 1973 Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 9,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide g-webgl-slide"
+      },
+      "text": "Lightning bolt suit, 1973 Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 10,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text"
+      },
+      "text": "Lightning bolt suit, 1973 Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 11,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-annotation-wrap"
+      },
+      "text": "Lightning bolt suit, 1973 Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 12,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-annotation"
+      },
+      "text": "Lightning bolt suit, 1973 Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 13,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-hotspot",
+        "data-index": "0"
+      },
+      "text": ""
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 14,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-athlete-name"
+      },
+      "text": ""
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 15,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-container"
+      },
+      "text": "“Ashes to Ashes” costume, 1980 The mannequin faces in the show are based on a life mask made of Bowie in 1973."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 16,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide g-webgl-slide"
+      },
+      "text": "“Ashes to Ashes” costume, 1980 The mannequin faces in the show are based on a life mask made of Bowie in 1973."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 17,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text"
+      },
+      "text": "“Ashes to Ashes” costume, 1980 The mannequin faces in the show are based on a life mask made of Bowie in 1973."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 18,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-annotation-wrap"
+      },
+      "text": "“Ashes to Ashes” costume, 1980 The mannequin faces in the show are based on a life mask made of Bowie in 1973."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 19,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-annotation"
+      },
+      "text": "“Ashes to Ashes” costume, 1980 The mannequin faces in the show are based on a life mask made of Bowie in 1973."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 20,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-hotspot",
+        "data-index": "0"
+      },
+      "text": ""
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 21,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-athlete-name"
+      },
+      "text": "Ashes to Ashes"
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 22,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-container"
+      },
+      "text": "“1980 Floorshow” body suit, 1973 Natasha Korniloff originally designed this with a third hand at the crotch, but it was censored by NBC, and the hand was removed. His waist in some costumes is 23 inches."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 23,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide g-webgl-slide"
+      },
+      "text": "“1980 Floorshow” body suit, 1973 Natasha Korniloff originally designed this with a third hand at the crotch, but it was censored by NBC, and the hand was removed. His waist in some costumes is 23 inches."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 24,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text"
+      },
+      "text": "“1980 Floorshow” body suit, 1973 Natasha Korniloff originally designed this with a third hand at the crotch, but it was censored by NBC, and the hand was removed. His waist in some costumes is 23 inches."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 25,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-annotation-wrap"
+      },
+      "text": "“1980 Floorshow” body suit, 1973 Natasha Korniloff originally designed this with a third hand at the crotch, but it was censored by NBC, and the hand was removed. His waist in some costumes is 23 inches."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 26,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-text-annotation"
+      },
+      "text": "“1980 Floorshow” body suit, 1973 Natasha Korniloff originally designed this with a third hand at the crotch, but it was censored by NBC, and the hand was removed. His waist in some costumes is 23 inches."
+    },
+    {
+      "category": "slide_or_scroll_candidate",
+      "index": 27,
+      "tag": "div",
+      "attributes": {
+        "class": "g-slide-hotspot",
+        "data-index": "0"
+      },
+      "text": ""
+    }
+  ],
+  "headings": [
+    {
+      "category": "heading",
+      "index": 0,
+      "selector": "h1",
+      "tag": "h1",
+      "id": "",
+      "className": "story-heading interactive-headline",
+      "text": "Augmented Reality: David Bowie in Three Dimensions"
+    }
+  ],
+  "keyword_matches": [
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 204884,
+      "context": " 1973 </strong>Mr. Yamamoto’s costumes were created for quick changes on stage. The  patent leather suit unsnaps along the sleeve and sides.\",\"models\":[{\"path\":\"_TokyoPop/TokyoPop.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-225\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\"_TokyoPop/TokyoPop-env.json\",\"transfo"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 205855,
+      "context": " bolt suit, 1973 </strong>Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London.\",\"models\":[{\"path\":\"_JumpSuit/JumpSuit.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-175\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"-120\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\"_JumpSuit/JumpSuit-env.json\",\"tran"
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 206770,
+      "context": "i0\":\"<strong>“Ashes to Ashes” costume, 1980 </strong>The mannequin faces in the show are based on a life mask made of Bowie in 1973.\",\"models\":[{\"path\":\"_AshesToAshes/AshesToAshes.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-320\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\"_AshesToAshes/AshesToAshes-env.json\","
+    },
+    {
+      "source": "page_html",
+      "keyword": "glb",
+      "index": 207738,
+      "context": "igned this with a third hand at the crotch, but it was censored by NBC, and the hand was removed. His waist in some costumes is 23 inches.\",\"models\":[{\"path\":\"_GoldHands/GoldHands.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-175\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\"_GoldHands/GoldHands-env.json\",\"trans"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 130382,
+      "context": "family: nyt-franklin, Arial, helvetica, sans-serif;\n  font-weight: 400;\n  color: #ffffff;\n  opacity: .4;\n  width: 75%;\n  margin-left: auto;\n  margin-right: auto;\n}\n.g-ar-box .tiny-model {\n  padding-top: 20%;\n}\n.g-ar-box .tiny-model img {\n  width: 240px;\n  height: auto;\n}\n.g-ar-box .ar-pre-msg {\n  width: 80%;\n  margin: 5% auto 20px;\n  font-family: nyt-cheltenham, "
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 130428,
+      "context": "erif;\n  font-weight: 400;\n  color: #ffffff;\n  opacity: .4;\n  width: 75%;\n  margin-left: auto;\n  margin-right: auto;\n}\n.g-ar-box .tiny-model {\n  padding-top: 20%;\n}\n.g-ar-box .tiny-model img {\n  width: 240px;\n  height: auto;\n}\n.g-ar-box .ar-pre-msg {\n  width: 80%;\n  margin: 5% auto 20px;\n  font-family: nyt-cheltenham, Georgia, \"Times New Roman\", serif;\n  font-fami"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 174205,
+      "context": "p” jumpsuit, 1973&quot;,&quot;leadin_sport&quot;:&quot;&quot;,&quot;leadin_prompt&quot;:&quot;Keep your camera on the suit and walk around it as if it were there.&quot;,&quot;tiny_model&quot;:&quot;TokyoPop_Small.png&quot;}\">\n    </div>\n\n    <div class=\"ar-progress\"><div class=\"ar-progress-container\"></div></div>\n\n    <div class=\"ar-skip-continue\">\n        CONTIN"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 176942,
+      "context": "-and-white striped patent leather jumpsuit above was influenced by his study of Kabuki; his <a href=\"https://themoth.org/stories/the-girl-from-beckenham\">spiky orange hair</a> was modeled after a woman in a Yamamoto ad, and concocted with hair dye, peroxide and an anti-dandruff treatment, for stiffness. And when he committed to a character, like Ziggy Stardust or"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 180302,
+      "context": "g bolt suit, 1973&quot;,&quot;leadin_sport&quot;:&quot;&quot;,&quot;leadin_prompt&quot;:&quot;Keep your camera on the suit and walk around it as if it were there.&quot;,&quot;tiny_model&quot;:&quot;JumpSuit_Small.png&quot;}\">\n    </div>\n\n    <div class=\"ar-progress\"><div class=\"ar-progress-container\"></div></div>\n\n    <div class=\"ar-skip-continue\">\n        CONTIN"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 188442,
+      "context": "uot;“Ashes to Ashes” costume, 1980&quot;,&quot;leadin_sport&quot;:&quot;&quot;,&quot;leadin_prompt&quot;:&quot;Keep your camera on the costume and walk around it.&quot;,&quot;tiny_model&quot;:&quot;AshesToAshes_Small.png&quot;}\">\n    </div>\n\n    <div class=\"ar-progress\"><div class=\"ar-progress-container\"></div></div>\n\n    <div class=\"ar-skip-continue\">\n        CO"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 198181,
+      "context": "73&lt;/strong&gt;&quot;,&quot;leadin_sport&quot;:&quot;&quot;,&quot;leadin_prompt&quot;:&quot;Keep your camera on the suit and walk around it as if it were there.&quot;,&quot;tiny_model&quot;:&quot;GoldHands_Small.png&quot;}\">\n    </div>\n\n    <div class=\"ar-progress\"><div class=\"ar-progress-container\"></div></div>\n\n    <div class=\"ar-skip-continue\">\n        CONTI"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 204847,
+      "context": "\"poi0\":\"<strong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Yamamoto’s costumes were created for quick changes on stage. The  patent leather suit unsnaps along the sleeve and sides.\",\"models\":[{\"path\":\"_TokyoPop/TokyoPop.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-225\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\"_T"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 205818,
+      "context": "index\":\"1\",\"poi0\":\"<strong> Lightning bolt suit, 1973 </strong>Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London.\",\"models\":[{\"path\":\"_JumpSuit/JumpSuit.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-175\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"-120\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 206725,
+      "context": "type\":\"webgl-window\",\"value\":{\"index\":\"2\",\"poi0\":\"<strong>“Ashes to Ashes” costume, 1980 </strong>The mannequin faces in the show are based on a life mask made of Bowie in 1973.\",\"models\":[{\"path\":\"_AshesToAshes/AshesToAshes.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-320\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 207699,
+      "context": "rong>  Natasha Korniloff originally designed this with a third hand at the crotch, but it was censored by NBC, and the hand was removed. His waist in some costumes is 23 inches.\",\"models\":[{\"path\":\"_GoldHands/GoldHands.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-175\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "model",
+      "index": 208733,
+      "context": " First-Ever BMW X2\",\"poi2\":\"Inverted Kidney Grille\",\"poi3\":\"Alloy Wheels Ranging from 18\\\" to 20\\\"\",\"poi4\":\"Optional M Sport X Package\",\"poi5\":\"BMW Roundel on C-Pillar\",\"poi6\":\"\",\"models\":[{\"absolute_src\":\"https://ad-assets.nytimes.com/bmw-ar/scene-6fb247f.json\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 686,
+      "context": "e-40 viewport-large-41 viewport-large-50 viewport-large-51 viewport-large-60 viewport-large-70 viewport-large-80 has-js has-flexbox has-flexboxlegacy has-canvas has-canvastext has-webgl has-no-touch has-geolocation has-postmessage has-no-websqldatabase has-indexeddb has-hashchange has-history has-draganddrop has-websockets has-rgba has-hsla has-multiplebgs has-ba"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 63285,
+      "context": "ck-ad-wrapper .ar-indicator,.g-ar-and-fallback-ad-wrapper .ar-lifesize-button{visibility:hidden;pointer-events:none}</style><style type=\"text/css\">.g-ar-and-fallback-ad-wrapper .g-webgl-window-content{max-height:none;height:1400vh}.g-webgl-index-4 .g-webgl-slide .g-slide-text-annotation{overflow:hidden;text-indent:100%;white-space:nowrap;background-color:transpar"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 63339,
+      "context": "per .ar-lifesize-button{visibility:hidden;pointer-events:none}</style><style type=\"text/css\">.g-ar-and-fallback-ad-wrapper .g-webgl-window-content{max-height:none;height:1400vh}.g-webgl-index-4 .g-webgl-slide .g-slide-text-annotation{overflow:hidden;text-indent:100%;white-space:nowrap;background-color:transparent;background-size:contain;background-position:50%;ba"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 63356,
+      "context": "button{visibility:hidden;pointer-events:none}</style><style type=\"text/css\">.g-ar-and-fallback-ad-wrapper .g-webgl-window-content{max-height:none;height:1400vh}.g-webgl-index-4 .g-webgl-slide .g-slide-text-annotation{overflow:hidden;text-indent:100%;white-space:nowrap;background-color:transparent;background-size:contain;background-position:50%;background-repeat:n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 63719,
+      "context": ":no-repeat;padding:0;font-size:0;line-height:0;width:calc(100% - 2rem);left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);visibility:visible;max-width:570px}.g-webgl-index-4 .g-webgl-slide .g-slide-text-annotation:after{content:\"\";display:block;pointer-events:none;width:100%;height:0;padding-bottom:28.30654%}.viewport-medium .g-webgl-index-4 ."
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 63736,
+      "context": "g:0;font-size:0;line-height:0;width:calc(100% - 2rem);left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);visibility:visible;max-width:570px}.g-webgl-index-4 .g-webgl-slide .g-slide-text-annotation:after{content:\"\";display:block;pointer-events:none;width:100%;height:0;padding-bottom:28.30654%}.viewport-medium .g-webgl-index-4 .g-webgl-slide .g-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 63889,
+      "context": ":570px}.g-webgl-index-4 .g-webgl-slide .g-slide-text-annotation:after{content:\"\";display:block;pointer-events:none;width:100%;height:0;padding-bottom:28.30654%}.viewport-medium .g-webgl-index-4 .g-webgl-slide .g-slide-text-annotation{left:auto;right:2rem;-webkit-transform:none;transform:none;background-position:100%}.g-webgl-index-4 .g-webgl-slide:first-child .g-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 63906,
+      "context": "ndex-4 .g-webgl-slide .g-slide-text-annotation:after{content:\"\";display:block;pointer-events:none;width:100%;height:0;padding-bottom:28.30654%}.viewport-medium .g-webgl-index-4 .g-webgl-slide .g-slide-text-annotation{left:auto;right:2rem;-webkit-transform:none;transform:none;background-position:100%}.g-webgl-index-4 .g-webgl-slide:first-child .g-slide-text-annota"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 64030,
+      "context": "g-bottom:28.30654%}.viewport-medium .g-webgl-index-4 .g-webgl-slide .g-slide-text-annotation{left:auto;right:2rem;-webkit-transform:none;transform:none;background-position:100%}.g-webgl-index-4 .g-webgl-slide:first-child .g-slide-text-annotation{visibility:hidden;pointer-events:none}.g-webgl-index-4 .g-webgl-slide:nth-child(2) .g-slide-text-annotation{background-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 64047,
+      "context": "%}.viewport-medium .g-webgl-index-4 .g-webgl-slide .g-slide-text-annotation{left:auto;right:2rem;-webkit-transform:none;transform:none;background-position:100%}.g-webgl-index-4 .g-webgl-slide:first-child .g-slide-text-annotation{visibility:hidden;pointer-events:none}.g-webgl-index-4 .g-webgl-slide:nth-child(2) .g-slide-text-annotation{background-image:url(data:im"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 64137,
+      "context": "t:2rem;-webkit-transform:none;transform:none;background-position:100%}.g-webgl-index-4 .g-webgl-slide:first-child .g-slide-text-annotation{visibility:hidden;pointer-events:none}.g-webgl-index-4 .g-webgl-slide:nth-child(2) .g-slide-text-annotation{background-image:url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPCFET0NUWVBFIHN2ZyB"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 64154,
+      "context": "ansform:none;transform:none;background-position:100%}.g-webgl-index-4 .g-webgl-slide:first-child .g-slide-text-annotation{visibility:hidden;pointer-events:none}.g-webgl-index-4 .g-webgl-slide:nth-child(2) .g-slide-text-annotation{background-image:url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPCFET0NUWVBFIHN2ZyBQVUJMSUMgIi0vL1cz"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 75976,
+      "context": "jcyNywxOTcuNjE2IDc4OC4xODgsMTk4LjY3IEw4MTMuMTg0LDE5OC42NyBMODEzLjE4NCwyMDcuNjcgTDc3NC44NjUsMjA3LjY3IHoiIGZpbGw9IiNGRkZGRkYiLz4KICAgICAgPC9nPgogICAgPC9nPgogIDwvZz4KPC9zdmc+Cg==)}.g-webgl-index-4 .g-webgl-slide:nth-child(3) .g-slide-text-annotation{background-image:url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPCFET0NUWVBFIHN2ZyB"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 75993,
+      "context": "c4OC4xODgsMTk4LjY3IEw4MTMuMTg0LDE5OC42NyBMODEzLjE4NCwyMDcuNjcgTDc3NC44NjUsMjA3LjY3IHoiIGZpbGw9IiNGRkZGRkYiLz4KICAgICAgPC9nPgogICAgPC9nPgogIDwvZz4KPC9zdmc+Cg==)}.g-webgl-index-4 .g-webgl-slide:nth-child(3) .g-slide-text-annotation{background-image:url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPCFET0NUWVBFIHN2ZyBQVUJMSUMgIi0vL1cz"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 87319,
+      "context": "DQxOS40ODkgTDc1Ny41MjMsNDI3LjU0NiBMNzc1LjY1Niw0MjcuNTQ2IEw3NzUuNjU2LDQzMy40MzMgTDc1MC4zNDcsNDMzLjQzMyB6IiBmaWxsPSIjRkZGRkZGIi8+CiAgICAgIDwvZz4KICAgIDwvZz4KICA8L2c+Cjwvc3ZnPgo=)}.g-webgl-index-4 .g-webgl-slide:nth-child(4) .g-slide-text-annotation{background-image:url(\"https://paidpost-assets.nyt.com/bmw-ar/images/ALLOW WHEELS-df2b7806.svg\")}.g-webgl-index-4 .g-we"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 87336,
+      "context": "41MjMsNDI3LjU0NiBMNzc1LjY1Niw0MjcuNTQ2IEw3NzUuNjU2LDQzMy40MzMgTDc1MC4zNDcsNDMzLjQzMyB6IiBmaWxsPSIjRkZGRkZGIi8+CiAgICAgIDwvZz4KICAgIDwvZz4KICA8L2c+Cjwvc3ZnPgo=)}.g-webgl-index-4 .g-webgl-slide:nth-child(4) .g-slide-text-annotation{background-image:url(\"https://paidpost-assets.nyt.com/bmw-ar/images/ALLOW WHEELS-df2b7806.svg\")}.g-webgl-index-4 .g-webgl-slide:nth-chi"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 87485,
+      "context": "vc3ZnPgo=)}.g-webgl-index-4 .g-webgl-slide:nth-child(4) .g-slide-text-annotation{background-image:url(\"https://paidpost-assets.nyt.com/bmw-ar/images/ALLOW WHEELS-df2b7806.svg\")}.g-webgl-index-4 .g-webgl-slide:nth-child(5) .g-slide-text-annotation{background-image:url(\"https://paidpost-assets.nyt.com/bmw-ar/images/M SPORT X PACKAGE-62185e21.svg\")}.g-webgl-index-4 "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 87502,
+      "context": "gl-index-4 .g-webgl-slide:nth-child(4) .g-slide-text-annotation{background-image:url(\"https://paidpost-assets.nyt.com/bmw-ar/images/ALLOW WHEELS-df2b7806.svg\")}.g-webgl-index-4 .g-webgl-slide:nth-child(5) .g-slide-text-annotation{background-image:url(\"https://paidpost-assets.nyt.com/bmw-ar/images/M SPORT X PACKAGE-62185e21.svg\")}.g-webgl-index-4 .g-webgl-slide:nt"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 87656,
+      "context": "svg\")}.g-webgl-index-4 .g-webgl-slide:nth-child(5) .g-slide-text-annotation{background-image:url(\"https://paidpost-assets.nyt.com/bmw-ar/images/M SPORT X PACKAGE-62185e21.svg\")}.g-webgl-index-4 .g-webgl-slide:nth-child(6) .g-slide-text-annotation{background-image:url(\"https://paidpost-assets.nyt.com/bmw-ar/images/BMW ROUNDEL ON C-PILLAR-63694d78.svg\")}.g-webgl-in"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 87673,
+      "context": "dex-4 .g-webgl-slide:nth-child(5) .g-slide-text-annotation{background-image:url(\"https://paidpost-assets.nyt.com/bmw-ar/images/M SPORT X PACKAGE-62185e21.svg\")}.g-webgl-index-4 .g-webgl-slide:nth-child(6) .g-slide-text-annotation{background-image:url(\"https://paidpost-assets.nyt.com/bmw-ar/images/BMW ROUNDEL ON C-PILLAR-63694d78.svg\")}.g-webgl-index-4 .g-webgl-sl"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 87833,
+      "context": ".g-webgl-index-4 .g-webgl-slide:nth-child(6) .g-slide-text-annotation{background-image:url(\"https://paidpost-assets.nyt.com/bmw-ar/images/BMW ROUNDEL ON C-PILLAR-63694d78.svg\")}.g-webgl-index-4 .g-webgl-slide:nth-child(7) .g-slide-text-annotation{visibility:hidden;pointer-events:none}</style><script type=\"text/javascript\" src=\"https://sb.scorecardresearch.com/bea"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 87850,
+      "context": ".g-webgl-slide:nth-child(6) .g-slide-text-annotation{background-image:url(\"https://paidpost-assets.nyt.com/bmw-ar/images/BMW ROUNDEL ON C-PILLAR-63694d78.svg\")}.g-webgl-index-4 .g-webgl-slide:nth-child(7) .g-slide-text-annotation{visibility:hidden;pointer-events:none}</style><script type=\"text/javascript\" src=\"https://sb.scorecardresearch.com/beacon.js\"></script>"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 141671,
+      "context": ".ar-bracket {\n  opacity: 0;\n}\nhtml.g-framing-mode .g-ar-box.ar-current-moment:before {\n  opacity: 0;\n}\nhtml.g-framing-mode .g-ar-box.ar-current-moment:after {\n  opacity: 0;\n}\nbody.webgl {\n  height: 100% !important;\n}\n.shell.webgl {\n  position: absolute;\n  height: 100%;\n  overflow: auto !important;\n  -webkit-overflow-scrolling: touch !important;\n}\n.g-webgl-window-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 141715,
+      "context": "-mode .g-ar-box.ar-current-moment:before {\n  opacity: 0;\n}\nhtml.g-framing-mode .g-ar-box.ar-current-moment:after {\n  opacity: 0;\n}\nbody.webgl {\n  height: 100% !important;\n}\n.shell.webgl {\n  position: absolute;\n  height: 100%;\n  overflow: auto !important;\n  -webkit-overflow-scrolling: touch !important;\n}\n.g-webgl-window-content {\n  visibility: hidden;\n  max-height"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 141843,
+      "context": "\n}\nbody.webgl {\n  height: 100% !important;\n}\n.shell.webgl {\n  position: absolute;\n  height: 100%;\n  overflow: auto !important;\n  -webkit-overflow-scrolling: touch !important;\n}\n.g-webgl-window-content {\n  visibility: hidden;\n  max-height: 50vh;\n}\n.g-webgl-background {\n  position: fixed;\n  top: 0;\n  left: 0;\n  height: 100vh;\n  width: 100vw;\n  z-index: -1;\n  backgr"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 141913,
+      "context": ": absolute;\n  height: 100%;\n  overflow: auto !important;\n  -webkit-overflow-scrolling: touch !important;\n}\n.g-webgl-window-content {\n  visibility: hidden;\n  max-height: 50vh;\n}\n.g-webgl-background {\n  position: fixed;\n  top: 0;\n  left: 0;\n  height: 100vh;\n  width: 100vw;\n  z-index: -1;\n  background-color: transparent;\n  opacity: 0;\n  overflow: hidden;\n}\n#g-backdr"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 142481,
+      "context": "bkit-user-select: none;\n  -moz-user-select: none;\n   -ms-user-select: none;\n       user-select: none;\n  background-color: #ffffff;\n}\n#g-backdrop-fallback.hide {\n  opacity: 0;\n}\n.g-webgl-slide {\n  position: relative;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n}\n@media (max-width: 767px) {\n  .g-webgl-slide {"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 142653,
+      "context": "0;\n}\n.g-webgl-slide {\n  position: relative;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n}\n@media (max-width: 767px) {\n  .g-webgl-slide {\n    margin-left: auto;\n    margin-right: auto;\n  }\n}\n.g-webgl-slide .g-slide-text {\n  height: 100vh;\n  top: 0;\n  left: 0;\n}\n.g-slide-text-athlete-name,\n.g-slide-text-athle"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 142723,
+      "context": "display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n}\n@media (max-width: 767px) {\n  .g-webgl-slide {\n    margin-left: auto;\n    margin-right: auto;\n  }\n}\n.g-webgl-slide .g-slide-text {\n  height: 100vh;\n  top: 0;\n  left: 0;\n}\n.g-slide-text-athlete-name,\n.g-slide-text-athlete-description {\n  pointer-events: none;\n  display: none;\n}\n.g-slide-t"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 144343,
+      "context": "ns-serif;\n  font-size: 17px;\n  line-height: 23px;\n  border-radius: 3px;\n}\n.g-slide-text-annotation strong {\n  display: block;\n  font-size: 0.9em;\n  text-transform: uppercase;\n}\n.g-webgl-window {\n  position: relative;\n  display: none;\n  padding-top: 60vh;\n  padding-bottom: 70vh;\n}\n.g-webgl-loader {\n  width: 100vw;\n  height: 100%;\n  opacity: 0;\n}\n.g-webgl-loader .g"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 144447,
+      "context": "g {\n  display: block;\n  font-size: 0.9em;\n  text-transform: uppercase;\n}\n.g-webgl-window {\n  position: relative;\n  display: none;\n  padding-top: 60vh;\n  padding-bottom: 70vh;\n}\n.g-webgl-loader {\n  width: 100vw;\n  height: 100%;\n  opacity: 0;\n}\n.g-webgl-loader .g-webgl-loader-text {\n  font: 500 17px/22px nyt-franklin;\n  letter-spacing: 0.05em;\n  color: #333333;\n  p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 144513,
+      "context": "ase;\n}\n.g-webgl-window {\n  position: relative;\n  display: none;\n  padding-top: 60vh;\n  padding-bottom: 70vh;\n}\n.g-webgl-loader {\n  width: 100vw;\n  height: 100%;\n  opacity: 0;\n}\n.g-webgl-loader .g-webgl-loader-text {\n  font: 500 17px/22px nyt-franklin;\n  letter-spacing: 0.05em;\n  color: #333333;\n  position: fixed;\n  text-align: left;\n  height: 20px;\n  width: 100px"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 144529,
+      "context": "window {\n  position: relative;\n  display: none;\n  padding-top: 60vh;\n  padding-bottom: 70vh;\n}\n.g-webgl-loader {\n  width: 100vw;\n  height: 100%;\n  opacity: 0;\n}\n.g-webgl-loader .g-webgl-loader-text {\n  font: 500 17px/22px nyt-franklin;\n  letter-spacing: 0.05em;\n  color: #333333;\n  position: fixed;\n  text-align: left;\n  height: 20px;\n  width: 100px;\n  margin-left:"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 144756,
+      "context": "ranklin;\n  letter-spacing: 0.05em;\n  color: #333333;\n  position: fixed;\n  text-align: left;\n  height: 20px;\n  width: 100px;\n  margin-left: calc(50% - 31px);\n  top: calc(50%);\n}\n.g-webgl-fake-camera {\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100vw;\n  height: 100vh;\n  z-index: -1;\n}\n.g-webgl-progress-indicator {\n  position: fixed;\n  display: -ms-flexbox;\n  "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 144869,
+      "context": "th: 100px;\n  margin-left: calc(50% - 31px);\n  top: calc(50%);\n}\n.g-webgl-fake-camera {\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100vw;\n  height: 100vh;\n  z-index: -1;\n}\n.g-webgl-progress-indicator {\n  position: fixed;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n  width: 10px;\n  height: 10vh;\n  right"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 145155,
+      "context": "n: column;\n      flex-direction: column;\n  width: 10px;\n  height: 10vh;\n  right: 10px;\n  top: 45vh;\n  background-color: transparent;\n  opacity: 0;\n  display: none !important;\n}\n.g-webgl-progress-indicator-dot-container {\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n  -ms-flex-align: center;\n      align-items"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 145455,
+      "context": "ex-direction: column;\n  -ms-flex-align: center;\n      align-items: center;\n  -ms-flex-pack: center;\n      justify-content: center;\n  -ms-flex-positive: 1;\n      flex-grow: 1;\n}\n.g-webgl-progress-indicator-dot {\n  opacity: .4;\n  height: 6px;\n  width: 6px;\n  border-radius: 3px;\n  background-color: #cccccc;\n}\n.g-slide-text-annotation {\n  left: 0;\n  pointer-events: n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 163126,
+      "context": "/build.js\" as=\"script\">\n\n\n\n\n<div class=\"g-fake-camera g-ar-supported-only\"></div>\n<div id=\"g-backdrop-fallback\" class=\"g-ar-fallback-only\" style=\"opacity: 0.304133;\"><div class=\"g-webgl-background\"></div><canvas width=\"4538\" height=\"2704\" style=\"width: 2269px; height: 1352px; opacity: 1;\"></canvas></div>\n<div id=\"g-backdrop\" class=\"g-ar-supported-only\"></div>\n\n<s"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 175077,
+      "context": "div>\n    <div class=\"ar-bracket ar-bracket-br\"></div>\n</div>\n\n\n<div class=\"ar-trigger g-ar-out g-ar-out-0\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-0\" data-index=\"0\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 175151,
+      "context": "\"ar-trigger g-ar-out g-ar-out-0\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-0\" data-index=\"0\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 175174,
+      "context": "ar-out-0\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-0\" data-index=\"0\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">\n    \n    \t<div class=\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 175369,
+      "context": "data-index=\"0\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">\n    \n    \t<div class=\"g-slide g-webgl-slide\">\n\t\t\t\t <div class=\"g-slide-text\" style=\"opacity: 0;\">\n           <div class=\"g-slide-text-annotation-wrap\">\n             <div class=\"g-slide-text-annotation\"><strong>“Tokyo "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 175859,
+      "context": "s along the sleeve and sides.</div>\n           </div>\n         </div>\n         <div class=\"g-slide-hotspot\" data-index=\"0\"></div>\n\t\t\t</div>\n    \n\t</div>\n</div>\n\n\n    <div class=\"g-webgl-loader\" style=\"opacity: 0; display: none;\"><div class=\"g-webgl-loader-text\"></div></div></div>\n\n    \n\n    <div class=\"g-item g-section\">\n\n      \n\n      \n\n    \n\n    \n\n    \n      <d"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 175922,
+      "context": "</div>\n         <div class=\"g-slide-hotspot\" data-index=\"0\"></div>\n\t\t\t</div>\n    \n\t</div>\n</div>\n\n\n    <div class=\"g-webgl-loader\" style=\"opacity: 0; display: none;\"><div class=\"g-webgl-loader-text\"></div></div></div>\n\n    \n\n    <div class=\"g-item g-section\">\n\n      \n\n      \n\n    \n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-subhed \">\n    \n\n      \n\n      "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 181174,
+      "context": "div>\n    <div class=\"ar-bracket ar-bracket-br\"></div>\n</div>\n\n\n<div class=\"ar-trigger g-ar-out g-ar-out-1\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-1\" data-index=\"1\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 181248,
+      "context": "\"ar-trigger g-ar-out g-ar-out-1\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-1\" data-index=\"1\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 181271,
+      "context": "ar-out-1\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-1\" data-index=\"1\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">\n    \n    \t<div class=\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 181466,
+      "context": "data-index=\"1\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">\n    \n    \t<div class=\"g-slide g-webgl-slide\">\n\t\t\t\t <div class=\"g-slide-text\" style=\"opacity: 0;\">\n           <div class=\"g-slide-text-annotation-wrap\">\n             <div class=\"g-slide-text-annotation\"><strong> Lightn"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 181945,
+      "context": " met at a gay club in London.</div>\n           </div>\n         </div>\n         <div class=\"g-slide-hotspot\" data-index=\"0\"></div>\n\t\t\t</div>\n    \n\t</div>\n</div>\n\n\n    <div class=\"g-webgl-loader\" style=\"opacity: 0; display: none;\"><div class=\"g-webgl-loader-text\"></div></div></div>\n\n    \n\n    <div class=\"g-item g-section\">\n\n      \n\n      \n\n    \n\n    \n\n    \n      <d"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 182008,
+      "context": "</div>\n         <div class=\"g-slide-hotspot\" data-index=\"0\"></div>\n\t\t\t</div>\n    \n\t</div>\n</div>\n\n\n    <div class=\"g-webgl-loader\" style=\"opacity: 0; display: none;\"><div class=\"g-webgl-loader-text\"></div></div></div>\n\n    \n\n    <div class=\"g-item g-section\">\n\n      \n\n      \n\n    \n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-text \">\n    \n\n      \n\n      <p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 189318,
+      "context": "div>\n    <div class=\"ar-bracket ar-bracket-br\"></div>\n</div>\n\n\n<div class=\"ar-trigger g-ar-out g-ar-out-2\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-2\" data-index=\"2\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 189392,
+      "context": "\"ar-trigger g-ar-out g-ar-out-2\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-2\" data-index=\"2\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 189415,
+      "context": "ar-out-2\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-2\" data-index=\"2\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">\n    \n    \t<div class=\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 189610,
+      "context": "data-index=\"2\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"></div>\n\t<div class=\"g-slide-container\">\n    \n    \t<div class=\"g-slide g-webgl-slide\">\n\t\t\t\t <div class=\"g-slide-text\" style=\"opacity: 0;\">\n           <div class=\"g-slide-text-annotation-wrap\">\n             <div class=\"g-slide-text-annotation\"><strong>“Ashes "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 190058,
+      "context": "e mask made of Bowie in 1973.</div>\n           </div>\n         </div>\n         <div class=\"g-slide-hotspot\" data-index=\"0\"></div>\n\t\t\t</div>\n    \n\t</div>\n</div>\n\n\n    <div class=\"g-webgl-loader\" style=\"opacity: 0; display: none;\"><div class=\"g-webgl-loader-text\"></div></div></div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-text \">\n    \n\n      \n\n      <p "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 190121,
+      "context": "</div>\n         <div class=\"g-slide-hotspot\" data-index=\"0\"></div>\n\t\t\t</div>\n    \n\t</div>\n</div>\n\n\n    <div class=\"g-webgl-loader\" style=\"opacity: 0; display: none;\"><div class=\"g-webgl-loader-text\"></div></div></div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-text \">\n    \n\n      \n\n      <p class=\"g-body\">As Bowie morphed from persona to persona, he cre"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 199054,
+      "context": "div>\n    <div class=\"ar-bracket ar-bracket-br\"></div>\n</div>\n\n\n<div class=\"ar-trigger g-ar-out g-ar-out-3\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-3\" data-index=\"3\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 199128,
+      "context": "\"ar-trigger g-ar-out g-ar-out-3\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-3\" data-index=\"3\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"><span>Ashes to Ashes</span></div>\n\t<div"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 199151,
+      "context": "ar-out-3\"></div>\n\n\n    </div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-webgl-window \" style=\"display: block;\">\n    \n\n      \n\n      <div class=\"g-webgl-window-content g-webgl-index-3\" data-index=\"3\" style=\"visibility: visible;\">\n    <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"><span>Ashes to Ashes</span></div>\n\t<div class=\"g-slide-contain"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 199373,
+      "context": "ility: visible;\">\n    <div class=\"g-slide-text-athlete-name\" style=\"opacity: 0;\"><span>Ashes to Ashes</span></div>\n\t<div class=\"g-slide-container\">\n    \n    \t<div class=\"g-slide g-webgl-slide\">\n\t\t\t\t <div class=\"g-slide-text\" style=\"opacity: 0;\">\n           <div class=\"g-slide-text-annotation-wrap\">\n             <div class=\"g-slide-text-annotation\"><strong>“1980 F"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 199915,
+      "context": "n some costumes is 23 inches.</div>\n           </div>\n         </div>\n         <div class=\"g-slide-hotspot\" data-index=\"0\"></div>\n\t\t\t</div>\n    \n\t</div>\n</div>\n\n\n    <div class=\"g-webgl-loader\" style=\"opacity: 0; display: none;\"><div class=\"g-webgl-loader-text\"></div></div></div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-text \">\n    \n\n      \n\n      <p "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 199978,
+      "context": "</div>\n         <div class=\"g-slide-hotspot\" data-index=\"0\"></div>\n\t\t\t</div>\n    \n\t</div>\n</div>\n\n\n    <div class=\"g-webgl-loader\" style=\"opacity: 0; display: none;\"><div class=\"g-webgl-loader-text\"></div></div></div>\n\n    \n\n    \n      <div class=\"g-item  g-item-body  g-text \">\n    \n\n      \n\n      <p class=\"g-body\">His shifting personas “created this entire pheno"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 204589,
+      "context": ";\n  define('_nytg/2018-02-13-bowie-ar/big-assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/'; });\n  define('_nytg/2018-02-13-bowie-ar/webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"index\":\"0\",\"poi0\":\"<strong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Yamamoto’s costumes were created for quick changes "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 204632,
+      "context": "ssets', function() { return 'https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/'; });\n  define('_nytg/2018-02-13-bowie-ar/webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"index\":\"0\",\"poi0\":\"<strong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Yamamoto’s costumes were created for quick changes on stage. The  patent leather suit unsnaps "
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 205592,
+      "context": "trong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Yamamoto’s costumes were created for quick changes on stage. The  patent leather suit unsnaps along the sleeve and sides.\"]},{\"type\":\"webgl-window\",\"value\":{\"src\":\"JumpSuit.json\",\"index\":\"1\",\"poi0\":\"<strong> Lightning bolt suit, 1973 </strong>Freddie Burretti, who designed the suit, became Bowie’s longtime tailor afte"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 206552,
+      "context": "lides\":[\"<strong> Lightning bolt suit, 1973 </strong>Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London.\"]},{\"type\":\"webgl-window\",\"value\":{\"index\":\"2\",\"poi0\":\"<strong>“Ashes to Ashes” costume, 1980 </strong>The mannequin faces in the show are based on a life mask made of Bowie in 1973.\",\"models\":[{\"p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 207432,
+      "context": "\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"}}]}},\"slides\":[\"<strong>“Ashes to Ashes” costume, 1980 </strong>The mannequin faces in the show are based on a life mask made of Bowie in 1973.\"]},{\"type\":\"webgl-window\",\"value\":{\"index\":\"3\",\"poi0\":\"<strong>“1980 Floorshow” body suit, 1973</strong>  Natasha Korniloff originally designed this with a third hand at the crotch, but it was cens"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 208497,
+      "context": "asha Korniloff originally designed this with a third hand at the crotch, but it was censored by NBC, and the hand was removed. His waist in some costumes is 23 inches.\"]},{\"type\":\"webgl-window\",\"value\":{\"index\":\"4\",\"poi0\":\"\",\"poi1\":\"The First-Ever BMW X2\",\"poi2\":\"Inverted Kidney Grille\",\"poi3\":\"Alloy Wheels Ranging from 18\\\" to 20\\\"\",\"poi4\":\"Optional M Sport X Pa"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 224821,
+      "context": "viewport-item last-item\">\n        <a href=\"https://www.nytimes.com/subscription?campaignId=37WXW\">Subscriptions</a>\n      </li>\n    </ul>\n  </nav>\n</footer>\n  </div>\n<div class=\"g-webgl-loader\"></div></div>\n<script>\nrequire(['foundation/main'], function () {\n  require(['interactive/main']);\n  require(['jquery/nyt', 'foundation/views/page-manager'], function ($, p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "webgl",
+      "index": 270998,
+      "context": "isually-hidden\">Close this modal window</span></button>\n<div class=\"modal-pointer modal-pointer-left-top\"><div class=\"modal-pointer-conceal\"></div></div>\n</div></div><div class=\"g-webgl-fake-camera\"></div><div id=\"user-settings-modal\" class=\"modal-container user-settings-modal-container\" style=\"display: none;\"><div class=\"overlay\" style=\"display: none;\"></div>\n<d"
+    },
+    {
+      "source": "page_html",
+      "keyword": "three",
+      "index": 4902,
+      "context": "name=\"PT\" content=\"Multimedia\">\n<meta name=\"PST\" content=\"Interactive\">\n<meta name=\"tom\" content=\"interactive_feature\">\n<meta name=\"hdl\" content=\"Augmented Reality: David Bowie in Three Dimensions\">\n<meta name=\"slug\" content=\"bowie-costumes-ar-3d-ul\">\n<meta name=\"lp\" content=\"Get incredibly close to the groundbreaking costumes of a legendary performer.\">\n<meta na"
+    },
+    {
+      "source": "page_html",
+      "keyword": "three",
+      "index": 6725,
+      "context": "\"author\" content=\"Blacki Migliozzi\"><meta name=\"author\" content=\"Matt Ruby\"><meta name=\"author\" content=\"Benjamin Wilhelm\">\n<title data-rh=\"true\">Augmented Reality: David Bowie in Three Dimensions - The New York Times</title><meta data-rh=\"true\" name=\"robots\" content=\"noarchive, max-image-preview:large\"><meta data-rh=\"true\" name=\"description\" content=\"Get incredi"
+    },
+    {
+      "source": "page_html",
+      "keyword": "three",
+      "index": 7209,
+      "context": "=\"https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html\"><meta data-rh=\"true\" property=\"twitter:title\" content=\"Augmented Reality: David Bowie in Three Dimensions (Published 2018)\"><meta data-rh=\"true\" property=\"twitter:description\" content=\"Get incredibly close to the groundbreaking costumes of a legendary performer.\"><meta data"
+    },
+    {
+      "source": "page_html",
+      "keyword": "three",
+      "index": 8149,
+      "context": "/design/bowie-costumes-ar-3d-ul.html\"><meta data-rh=\"true\" property=\"og:type\" content=\"article\"><meta data-rh=\"true\" property=\"og:title\" content=\"Augmented Reality: David Bowie in Three Dimensions (Published 2018)\"><meta data-rh=\"true\" property=\"og:image\" content=\"https://static01.nyt.com/images/2018/03/22/arts/design/bowie-costumes-ar-3d-ul-1521581553549/bowie-c"
+    },
+    {
+      "source": "page_html",
+      "keyword": "three",
+      "index": 12075,
+      "context": "e\":\"Person\",\"url\":\"\",\"name\":\"Benjamin Wilhelm\"}],\"dateModified\":\"2019-09-09T19:45:35.697Z\",\"datePublished\":\"2018-03-20T21:33:44.000Z\",\"headline\":\"Augmented Reality: David Bowie in Three Dimensions\",\"publisher\":{\"@id\":\"https://www.nytimes.com/#publisher\",\"name\":\"The New York Times\"},\"hasPart\":{\"@type\":\"WebPageElement\",\"isAccessibleForFree\":false,\"cssSelector\":\".me"
+    },
+    {
+      "source": "page_html",
+      "keyword": "three",
+      "index": 92135,
+      "context": "r-label\">\n          <a href=\"https://www.nytimes.com/section/arts/design\">Art &amp; Design</a>\n        </span>\n        <span class=\"pipe\">|</span>Augmented Reality: David Bowie in Three Dimensions\n      </h6>\n    </div>\n    <div class=\"user-tools\">\n  <div id=\"sharetools-masthead\" aria-label=\"tools\" role=\"group\" class=\"sharetools theme-classic  sharetools-masthead"
+    },
+    {
+      "source": "page_html",
+      "keyword": "three",
+      "index": 92520,
+      "context": "ebook,twitter,email,show-all,save\" data-url=\"https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html\" data-title=\"Augmented Reality: David Bowie in Three Dimensions\" data-author=\"By Melena Ryzik, Alicia DeSantis, Caryn Ganz, Sia Michel, Graham Roberts, Jolie Ruben, Mika Gröndahl, Evan Grothjan, Yuliya Parshina-Kottas, Karthik Patan"
+    },
+    {
+      "source": "page_html",
+      "keyword": "three",
+      "index": 109752,
+      "context": "class=\"button comments-button theme-kicker\"></button>\n            \n            <h1 class=\"story-heading interactive-headline\" itemprop=\"headline\">Augmented Reality: David Bowie in Three Dimensions</h1>\n            <div class=\"story-meta-footer interactive-meta-footer\">\n              \n              <p class=\"interactive-leadin summary\">\n                <span class"
+    },
+    {
+      "source": "page_html",
+      "keyword": "scene",
+      "index": 173453,
+      "context": "ket ar-bracket-tl\"></div>\n    <div class=\"ar-bracket ar-bracket-tr\"></div>\n    \n    <div class=\"g-ar-contents\" data-src_ios=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/ios/tokyopop.zip\" data-src_android=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/tokyopop/\" data-materialproperties=\"{&quot;id&quot;:&quot;main&quot;"
+    },
+    {
+      "source": "page_html",
+      "keyword": "scene",
+      "index": 173557,
+      "context": "tents\" data-src_ios=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/ios/tokyopop.zip\" data-src_android=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/tokyopop/\" data-materialproperties=\"{&quot;id&quot;:&quot;main&quot;,&quot;material&quot;:&quot;main&quot;,&quot;transparencymode&quot;:&quot;2.0&quot;}\" data-sphere_of_int"
+    },
+    {
+      "source": "page_html",
+      "keyword": "scene",
+      "index": 179503,
+      "context": "ket ar-bracket-tl\"></div>\n    <div class=\"ar-bracket ar-bracket-tr\"></div>\n    \n    <div class=\"g-ar-contents\" data-src_ios=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/ios/jumpsuit.zip\" data-src_android=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/jumpsuit/\" data-materialproperties=\"{&quot;id&quot;:&quot;main&quot;"
+    },
+    {
+      "source": "page_html",
+      "keyword": "scene",
+      "index": 179607,
+      "context": "tents\" data-src_ios=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/ios/jumpsuit.zip\" data-src_android=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/jumpsuit/\" data-materialproperties=\"{&quot;id&quot;:&quot;main&quot;,&quot;material&quot;:&quot;main&quot;,&quot;transparencymode&quot;:&quot;2.0&quot;}\" data-sphere_of_int"
+    },
+    {
+      "source": "page_html",
+      "keyword": "scene",
+      "index": 187665,
+      "context": "ket ar-bracket-tl\"></div>\n    <div class=\"ar-bracket ar-bracket-tr\"></div>\n    \n    <div class=\"g-ar-contents\" data-src_ios=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/ios/ashes.zip\" data-src_android=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/ashes/\" data-materialproperties=\"{&quot;id&quot;:&quot;main&quot;,&quot"
+    },
+    {
+      "source": "page_html",
+      "keyword": "scene",
+      "index": 187766,
+      "context": "contents\" data-src_ios=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/ios/ashes.zip\" data-src_android=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/ashes/\" data-materialproperties=\"{&quot;id&quot;:&quot;main&quot;,&quot;material&quot;:&quot;main&quot;,&quot;transparencymode&quot;:&quot;2.0&quot;}\" data-sphere_of_intere"
+    },
+    {
+      "source": "page_html",
+      "keyword": "scene",
+      "index": 197395,
+      "context": "ket ar-bracket-tl\"></div>\n    <div class=\"ar-bracket ar-bracket-tr\"></div>\n    \n    <div class=\"g-ar-contents\" data-src_ios=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/ios/goldhands.zip\" data-src_android=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/goldhands/\" data-materialproperties=\"{&quot;id&quot;:&quot;main&quo"
+    },
+    {
+      "source": "page_html",
+      "keyword": "scene",
+      "index": 197500,
+      "context": "ents\" data-src_ios=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/ios/goldhands.zip\" data-src_android=\"https://int.nyt.com/newsgraphics/2018/2018-02-20-bowie/scenes/final/goldhands/\" data-materialproperties=\"{&quot;id&quot;:&quot;main&quot;,&quot;material&quot;:&quot;main&quot;,&quot;transparencymode&quot;:&quot;2.0&quot;}\" data-sphere_of_in"
+    },
+    {
+      "source": "page_html",
+      "keyword": "scene",
+      "index": 208796,
+      "context": "oy Wheels Ranging from 18\\\" to 20\\\"\",\"poi4\":\"Optional M Sport X Package\",\"poi5\":\"BMW Roundel on C-Pillar\",\"poi6\":\"\",\"models\":[{\"absolute_src\":\"https://ad-assets.nytimes.com/bmw-ar/scene-6fb247f.json\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}}],\"highlights\":["
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 16338,
+      "context": "ent=\"[object Object]\"><meta data-rh=\"true\" name=\"adtargeting\" content=\"{&quot;adBlocker&quot;:false,&quot;adTargeting&quot;:{}}\"><link data-rh=\"true\" rel=\"shortcut icon\" href=\"/vi-assets/static-assets/favicon-d2483f10ef688e6f89e23806b9700298.ico\"><link data-rh=\"true\" rel=\"apple-touch-icon\" href=\"/vi-assets/static-assets/apple-touch-icon-28865b72953380a40aa4331810"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 16352,
+      "context": "bject]\"><meta data-rh=\"true\" name=\"adtargeting\" content=\"{&quot;adBlocker&quot;:false,&quot;adTargeting&quot;:{}}\"><link data-rh=\"true\" rel=\"shortcut icon\" href=\"/vi-assets/static-assets/favicon-d2483f10ef688e6f89e23806b9700298.ico\"><link data-rh=\"true\" rel=\"apple-touch-icon\" href=\"/vi-assets/static-assets/apple-touch-icon-28865b72953380a40aa43318108876cb.png\"><l"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 16459,
+      "context": "t;:{}}\"><link data-rh=\"true\" rel=\"shortcut icon\" href=\"/vi-assets/static-assets/favicon-d2483f10ef688e6f89e23806b9700298.ico\"><link data-rh=\"true\" rel=\"apple-touch-icon\" href=\"/vi-assets/static-assets/apple-touch-icon-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"144×144\" href=\"/vi-assets/static-assets/ios-ip"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 16473,
+      "context": "data-rh=\"true\" rel=\"shortcut icon\" href=\"/vi-assets/static-assets/favicon-d2483f10ef688e6f89e23806b9700298.ico\"><link data-rh=\"true\" rel=\"apple-touch-icon\" href=\"/vi-assets/static-assets/apple-touch-icon-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"144×144\" href=\"/vi-assets/static-assets/ios-ipad-144x144-288"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 16617,
+      "context": "touch-icon\" href=\"/vi-assets/static-assets/apple-touch-icon-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"144×144\" href=\"/vi-assets/static-assets/ios-ipad-144x144-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"114×114\" href=\"/vi-assets/static-assets/ios-ip"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 16631,
+      "context": "ef=\"/vi-assets/static-assets/apple-touch-icon-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"144×144\" href=\"/vi-assets/static-assets/ios-ipad-144x144-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"114×114\" href=\"/vi-assets/static-assets/ios-iphone-114x144-0"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 16775,
+      "context": "s=\"144×144\" href=\"/vi-assets/static-assets/ios-ipad-144x144-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"114×114\" href=\"/vi-assets/static-assets/ios-iphone-114x144-080e7ec6514fdc62bcbb7966d9b257d2.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" href=\"/vi-assets/static-assets/ios-default-homescre"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 16789,
+      "context": "ef=\"/vi-assets/static-assets/ios-ipad-144x144-28865b72953380a40aa43318108876cb.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" sizes=\"114×114\" href=\"/vi-assets/static-assets/ios-iphone-114x144-080e7ec6514fdc62bcbb7966d9b257d2.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" href=\"/vi-assets/static-assets/ios-default-homescreen-57x57-43808"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 16919,
+      "context": "composed\" sizes=\"114×114\" href=\"/vi-assets/static-assets/ios-iphone-114x144-080e7ec6514fdc62bcbb7966d9b257d2.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" href=\"/vi-assets/static-assets/ios-default-homescreen-57x57-43808a4cd5333b648057a01624d84960.png\">\n<link id=\"legacy-zam5nzz\" rel=\"stylesheet\" type=\"text/css\" href=\"https://typeface.nyt.com/css/za"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 16933,
+      "context": "s=\"114×114\" href=\"/vi-assets/static-assets/ios-iphone-114x144-080e7ec6514fdc62bcbb7966d9b257d2.png\"><link data-rh=\"true\" rel=\"apple-touch-icon-precomposed\" href=\"/vi-assets/static-assets/ios-default-homescreen-57x57-43808a4cd5333b648057a01624d84960.png\">\n<link id=\"legacy-zam5nzz\" rel=\"stylesheet\" type=\"text/css\" href=\"https://typeface.nyt.com/css/zam5nzz.css\" med"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 17192,
+      "context": "k id=\"legacy-zam5nzz\" rel=\"stylesheet\" type=\"text/css\" href=\"https://typeface.nyt.com/css/zam5nzz.css\" media=\"all\">\n<link rel=\"stylesheet\" type=\"text/css\" media=\"screen\" href=\"/vi-assets/static-assets/nyt5/20190823-143533-mbipe/css/styles.css\">\n\n<style>.interactive-graphic > iframe { margin-left: auto !important; margin-right: auto !important; }</style>\n\n      <s"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 17206,
+      "context": "am5nzz\" rel=\"stylesheet\" type=\"text/css\" href=\"https://typeface.nyt.com/css/zam5nzz.css\" media=\"all\">\n<link rel=\"stylesheet\" type=\"text/css\" media=\"screen\" href=\"/vi-assets/static-assets/nyt5/20190823-143533-mbipe/css/styles.css\">\n\n<style>.interactive-graphic > iframe { margin-left: auto !important; margin-right: auto !important; }</style>\n\n      <script>\n      ("
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 35665,
+      "context": "js');\n\n        window.apstag.init({\n            pubID: '3030',\n            adServer: 'googletag'\n        });\n      }\n    }\n})();\n</script>\n<script>\nvar require = {\n  baseUrl: '/vi-assets/static-assets/nyt5/decom-userinfo/js/',\n  waitSeconds: 20,\n  paths: {\n    'videoFactory': 'https://static01.nyt.com/js2/build/video/2.0/videofactoryrequire',\n    'videoPlaylist':"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 35679,
+      "context": " window.apstag.init({\n            pubID: '3030',\n            adServer: 'googletag'\n        });\n      }\n    }\n})();\n</script>\n<script>\nvar require = {\n  baseUrl: '/vi-assets/static-assets/nyt5/decom-userinfo/js/',\n  waitSeconds: 20,\n  paths: {\n    'videoFactory': 'https://static01.nyt.com/js2/build/video/2.0/videofactoryrequire',\n    'videoPlaylist': 'https://stat"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 36369,
+      "context": "dow.NYT_PLATFORM = 'nyt5';\nwindow.NYT_CONTEXT = 'inline';\nwindow.NYT_ENVIRONMENT = 'prd';\n\n</script>\n\n<!--[if (gte IE 9)|!(IE)]> <!-->\n<script data-main=\"foundation/main\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/framework.js\"></script>\n<!--<![endif]-->\n<!--[if lt IE 9]>\n<script>require.map = { '*': { 'foundation/main': 'foundation/legacy_main' } };</s"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 36383,
+      "context": "RM = 'nyt5';\nwindow.NYT_CONTEXT = 'inline';\nwindow.NYT_ENVIRONMENT = 'prd';\n\n</script>\n\n<!--[if (gte IE 9)|!(IE)]> <!-->\n<script data-main=\"foundation/main\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/framework.js\"></script>\n<!--<![endif]-->\n<!--[if lt IE 9]>\n<script>require.map = { '*': { 'foundation/main': 'foundation/legacy_main' } };</script>\n<script"
+    },
+    {
+      "source": "page_html",
+      "keyword": "asset",
+      "index": 36613,
+      "context": "pt>\n<!--<![endif]-->\n<!--[if lt IE 9]>\n<script>require.map = { '*': { 'foundation/main': 'foundation/legacy_main' } };</script>\n<script data-main=\"foundation/legacy_main\" src=\"/vi-assets/static-assets/nyt5/decom-userinfo/js/framework.js\"></script>\n<![endif]-->\n<script>\nrequire(['foundation/main'], function () {\n  require(['auth/mtr']);\n});\n</script>\n<style>\n.nyt-"
+    },
+    {
+      "source": "inline_script_9",
+      "keyword": "three",
+      "index": 3194,
+      "context": "e\":\"Person\",\"url\":\"\",\"name\":\"Benjamin Wilhelm\"}],\"dateModified\":\"2019-09-09T19:45:35.697Z\",\"datePublished\":\"2018-03-20T21:33:44.000Z\",\"headline\":\"Augmented Reality: David Bowie in Three Dimensions\",\"publisher\":{\"@id\":\"https://www.nytimes.com/#publisher\",\"name\":\"The New York Times\"},\"hasPart\":{\"@type\":\"WebPageElement\",\"isAccessibleForFree\":false,\"cssSelector\":\".me"
+    },
+    {
+      "source": "inline_script_11",
+      "keyword": "position",
+      "index": 144,
+      "context": "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@context\":\"https://schema.org\",\"@type\":\"ListItem\",\"name\":\"Arts\",\"position\":1,\"item\":\"https://www.nytimes.com/section/arts\"},{\"@context\":\"https://schema.org\",\"@type\":\"ListItem\",\"name\":\"Art & Design\",\"position\":2,\"item\":\"https://www.nytimes.com/section/ar"
+    },
+    {
+      "source": "inline_script_11",
+      "keyword": "position",
+      "index": 278,
+      "context": "schema.org\",\"@type\":\"ListItem\",\"name\":\"Arts\",\"position\":1,\"item\":\"https://www.nytimes.com/section/arts\"},{\"@context\":\"https://schema.org\",\"@type\":\"ListItem\",\"name\":\"Art & Design\",\"position\":2,\"item\":\"https://www.nytimes.com/section/arts/design\"}]}"
+    },
+    {
+      "source": "inline_script_17",
+      "keyword": "asset",
+      "index": 33,
+      "context": "\nvar require = {\n  baseUrl: '/vi-assets/static-assets/nyt5/decom-userinfo/js/',\n  waitSeconds: 20,\n  paths: {\n    'videoFactory': 'https://static01.nyt.com/js2/build/video/2.0/videofactoryrequire',\n    'videoPlaylist':"
+    },
+    {
+      "source": "inline_script_17",
+      "keyword": "asset",
+      "index": 47,
+      "context": "\nvar require = {\n  baseUrl: '/vi-assets/static-assets/nyt5/decom-userinfo/js/',\n  waitSeconds: 20,\n  paths: {\n    'videoFactory': 'https://static01.nyt.com/js2/build/video/2.0/videofactoryrequire',\n    'videoPlaylist': 'https://stat"
+    },
+    {
+      "source": "inline_script_17",
+      "keyword": "layers",
+      "index": 262,
+      "context": "waitSeconds: 20,\n  paths: {\n    'videoFactory': 'https://static01.nyt.com/js2/build/video/2.0/videofactoryrequire',\n    'videoPlaylist': 'https://static01.nyt.com/js2/build/video/players/extended/2.0/appRequire',\n    'auth/mtr': 'https://static01.nyt.com/js/mtr',\n    'auth/growl': 'https://static01.nyt.com/js/auth/growl/default',\n    'vhs': 'https://static01.nyt.c"
+    },
+    {
+      "source": "inline_script_20",
+      "keyword": "position",
+      "index": 11207,
+      "context": "unction(e){r[e]&&r[e][t]&&delete r[e][t]})}}),f.initializeAd=function(a,e){var t,n,r,i,o,l,d,s,c,u,p,g,v;f.props?(u=f.props,r=u.adUnitPath,i=u.sizeMapping,o=u.hideTopAd,l=e.id,d=e.position,u=e.sizeKey,s=e.lazyLoad,c=e.truePosition,p=(u=u||d)in i?i[u]:i.default,\"top\"===d&&o||!l||!r||!p||null!=a&&null!==(t=a.classList)&&void 0!==t&&t.contains(\"placed-ad\")||null!=a&&nu"
+    },
+    {
+      "source": "inline_script_20",
+      "keyword": "position",
+      "index": 11249,
+      "context": "}}),f.initializeAd=function(a,e){var t,n,r,i,o,l,d,s,c,u,p,g,v;f.props?(u=f.props,r=u.adUnitPath,i=u.sizeMapping,o=u.hideTopAd,l=e.id,d=e.position,u=e.sizeKey,s=e.lazyLoad,c=e.truePosition,p=(u=u||d)in i?i[u]:i.default,\"top\"===d&&o||!l||!r||!p||null!=a&&null!==(t=a.classList)&&void 0!==t&&t.contains(\"placed-ad\")||null!=a&&null!==(n=a.parentNode)&&void 0!==n&&null!=="
+    },
+    {
+      "source": "inline_script_20",
+      "keyword": "position",
+      "index": 12565,
+      "context": "lot:e,AdSlotElement:a,sizes:p,viewabilityObserver:null,viewable:!1,viewabilityTimeout:null,potentiallyViewable:!1};f.events.publish({name:\"AdDefined\",value:{id:l,pos:n,sizes:p,truePosition:c,timeDefined:k(l,\"timeDefined\",\"responseStart\"),slot:e},scope:l}),s&&!_(a,0,0,0,0,h)||(f.events.publish({name:\"AdCalled\",value:{id:l,slot:e,timeCalled:k(l,\"timeCalled\",\"responseS"
+    },
+    {
+      "source": "inline_script_20",
+      "keyword": "position",
+      "index": 13175,
+      "context": "a,e)}})},f.fillPlacements=function(e){var t=document.querySelectorAll(\".place-ad:not(.placed-ad)\");if(t&&0!==t.length)for(var n=0;n<t.length;n++){var i=t[n],o=i.id,a=i.dataset,r=a.position,l=a.sizeKey,d=a.lazyLoad,s=a.slotId,c=\"false\"!==d,u=i,a=r,d=s&&s!==o;(o||s)&&r&&(d&&!e||!d)&&(d&&(a=s,(d=document.createElement(\"div\")).id=s,d.setAttribute(\"style\",\"display: block"
+    },
+    {
+      "source": "inline_script_20",
+      "keyword": "position",
+      "index": 13448,
+      "context": "!e||!d)&&(d&&(a=s,(d=document.createElement(\"div\")).id=s,d.setAttribute(\"style\",\"display: block; text-align: center; height: 100%\"),u=d,i.appendChild(d)),f.initializeAd(u,{id:u.id,position:a,sizeKey:l,lazyLoad:c}),i.classList.add(\"placed-ad\"))}},f.updateAdReq=function(n,i){window.googletag.cmd.push(function(){var t=f.props&&f.props.adTargeting||{};i||Object.keys(n)."
+    },
+    {
+      "source": "inline_script_33",
+      "keyword": "asset",
+      "index": 47,
+      "context": "\n        window.magnum.writeLogo('small', '/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/', 'arts', 'masthead-theme-transparent', 'standard', 'branding-heading-link', 'interactive');\n      "
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "glb",
+      "index": 671,
+      "context": " 1973 </strong>Mr. Yamamoto’s costumes were created for quick changes on stage. The  patent leather suit unsnaps along the sleeve and sides.\",\"models\":[{\"path\":\"_TokyoPop/TokyoPop.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-225\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\"_TokyoPop/TokyoPop-env.json\",\"transfo"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "glb",
+      "index": 1642,
+      "context": " bolt suit, 1973 </strong>Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London.\",\"models\":[{\"path\":\"_JumpSuit/JumpSuit.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-175\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"-120\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\"_JumpSuit/JumpSuit-env.json\",\"tran"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "glb",
+      "index": 2557,
+      "context": "i0\":\"<strong>“Ashes to Ashes” costume, 1980 </strong>The mannequin faces in the show are based on a life mask made of Bowie in 1973.\",\"models\":[{\"path\":\"_AshesToAshes/AshesToAshes.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-320\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\"_AshesToAshes/AshesToAshes-env.json\","
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "glb",
+      "index": 3525,
+      "context": "igned this with a third hand at the crotch, but it was censored by NBC, and the hand was removed. His waist in some costumes is 23 inches.\",\"models\":[{\"path\":\"_GoldHands/GoldHands.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-175\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\"_GoldHands/GoldHands-env.json\",\"trans"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "model",
+      "index": 634,
+      "context": "\"poi0\":\"<strong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Yamamoto’s costumes were created for quick changes on stage. The  patent leather suit unsnaps along the sleeve and sides.\",\"models\":[{\"path\":\"_TokyoPop/TokyoPop.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-225\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\"_T"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "model",
+      "index": 1605,
+      "context": "index\":\"1\",\"poi0\":\"<strong> Lightning bolt suit, 1973 </strong>Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London.\",\"models\":[{\"path\":\"_JumpSuit/JumpSuit.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-175\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"-120\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "model",
+      "index": 2512,
+      "context": "type\":\"webgl-window\",\"value\":{\"index\":\"2\",\"poi0\":\"<strong>“Ashes to Ashes” costume, 1980 </strong>The mannequin faces in the show are based on a life mask made of Bowie in 1973.\",\"models\":[{\"path\":\"_AshesToAshes/AshesToAshes.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-320\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"p"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "model",
+      "index": 3486,
+      "context": "rong>  Natasha Korniloff originally designed this with a third hand at the crotch, but it was censored by NBC, and the hand was removed. His waist in some costumes is 23 inches.\",\"models\":[{\"path\":\"_GoldHands/GoldHands.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-175\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\""
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "model",
+      "index": 4520,
+      "context": " First-Ever BMW X2\",\"poi2\":\"Inverted Kidney Grille\",\"poi3\":\"Alloy Wheels Ranging from 18\\\" to 20\\\"\",\"poi4\":\"Optional M Sport X Package\",\"poi5\":\"BMW Roundel on C-Pillar\",\"poi6\":\"\",\"models\":[{\"absolute_src\":\"https://ad-assets.nytimes.com/bmw-ar/scene-6fb247f.json\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\""
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "webgl",
+      "index": 376,
+      "context": ";\n  define('_nytg/2018-02-13-bowie-ar/big-assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/'; });\n  define('_nytg/2018-02-13-bowie-ar/webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"index\":\"0\",\"poi0\":\"<strong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Yamamoto’s costumes were created for quick changes "
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "webgl",
+      "index": 419,
+      "context": "ssets', function() { return 'https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/'; });\n  define('_nytg/2018-02-13-bowie-ar/webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"index\":\"0\",\"poi0\":\"<strong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Yamamoto’s costumes were created for quick changes on stage. The  patent leather suit unsnaps "
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "webgl",
+      "index": 1379,
+      "context": "trong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Yamamoto’s costumes were created for quick changes on stage. The  patent leather suit unsnaps along the sleeve and sides.\"]},{\"type\":\"webgl-window\",\"value\":{\"src\":\"JumpSuit.json\",\"index\":\"1\",\"poi0\":\"<strong> Lightning bolt suit, 1973 </strong>Freddie Burretti, who designed the suit, became Bowie’s longtime tailor afte"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "webgl",
+      "index": 2339,
+      "context": "lides\":[\"<strong> Lightning bolt suit, 1973 </strong>Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London.\"]},{\"type\":\"webgl-window\",\"value\":{\"index\":\"2\",\"poi0\":\"<strong>“Ashes to Ashes” costume, 1980 </strong>The mannequin faces in the show are based on a life mask made of Bowie in 1973.\",\"models\":[{\"p"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "webgl",
+      "index": 3219,
+      "context": "\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"}}]}},\"slides\":[\"<strong>“Ashes to Ashes” costume, 1980 </strong>The mannequin faces in the show are based on a life mask made of Bowie in 1973.\"]},{\"type\":\"webgl-window\",\"value\":{\"index\":\"3\",\"poi0\":\"<strong>“1980 Floorshow” body suit, 1973</strong>  Natasha Korniloff originally designed this with a third hand at the crotch, but it was cens"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "webgl",
+      "index": 4284,
+      "context": "asha Korniloff originally designed this with a third hand at the crotch, but it was censored by NBC, and the hand was removed. His waist in some costumes is 23 inches.\"]},{\"type\":\"webgl-window\",\"value\":{\"index\":\"4\",\"poi0\":\"\",\"poi1\":\"The First-Ever BMW X2\",\"poi2\":\"Inverted Kidney Grille\",\"poi3\":\"Alloy Wheels Ranging from 18\\\" to 20\\\"\",\"poi4\":\"Optional M Sport X Pa"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "scene",
+      "index": 4583,
+      "context": "oy Wheels Ranging from 18\\\" to 20\\\"\",\"poi4\":\"Optional M Sport X Package\",\"poi5\":\"BMW Roundel on C-Pillar\",\"poi6\":\"\",\"models\":[{\"absolute_src\":\"https://ad-assets.nytimes.com/bmw-ar/scene-6fb247f.json\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}}],\"highlights\":["
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "asset",
+      "index": 62,
+      "context": "\n  var _gaq = _gaq || [];\n  define('_nytg/2018-02-13-bowie-ar/assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/0c73ca33c64b13562047359e28568fdaf53505d3/'; });\n  define('_nytg/2018-02-13-bowie-ar/big-assets', "
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "asset",
+      "index": 238,
+      "context": "-ar/assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/0c73ca33c64b13562047359e28568fdaf53505d3/'; });\n  define('_nytg/2018-02-13-bowie-ar/big-assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/'; });\n  define('_nytg/2018-02-13-bowie-ar/webgl-data', function() { return [{\"type\":\"webg"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "asset",
+      "index": 326,
+      "context": "-ar/0c73ca33c64b13562047359e28568fdaf53505d3/'; });\n  define('_nytg/2018-02-13-bowie-ar/big-assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/'; });\n  define('_nytg/2018-02-13-bowie-ar/webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"index\":\"0\",\"poi0\":\"<strong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Y"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "asset",
+      "index": 4557,
+      "context": "Kidney Grille\",\"poi3\":\"Alloy Wheels Ranging from 18\\\" to 20\\\"\",\"poi4\":\"Optional M Sport X Package\",\"poi5\":\"BMW Roundel on C-Pillar\",\"poi6\":\"\",\"models\":[{\"absolute_src\":\"https://ad-assets.nytimes.com/bmw-ar/scene-6fb247f.json\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "asset",
+      "index": 5882,
+      "context": "y Wheels Ranging from 18\\\" to 20\\\"\",\"Optional M Sport X Package\",\"BMW Roundel on C-Pillar\",\"\"]}]; });\n  define('_nytg/2018-02-13-bowie-ar/ad-data', function() { return \"https://ad-assets.nytimes.com/bmw-ar/index-f18c33b.min.js\"; });\n  define('_nytg/2018-02-13-bowie-ar/interface-text', function() { return {\"button_camera\":\"Allow Camera Access\",\"button_camera_arcor"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "slide",
+      "index": 1093,
+      "context": "\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}}],\"highlights\":[],\"camera\":{\"initvals\":{\"y\":\"500\",\"theta\":\"0\",\"radius\":\"50\",\"target\":{\"x\":\"0\",\"y\":\"-100\",\"z\":\"0\"}},\"slidevals\":[{\"y\":\"-200\",\"theta\":\"0\",\"radius\":\"800\",\"target\":{\"x\":\"0\",\"y\":\"-100\",\"z\":\"0\"}}]}},\"slides\":[\"<strong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Yamamoto’s costumes were created "
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "slide",
+      "index": 1187,
+      "context": "nitvals\":{\"y\":\"500\",\"theta\":\"0\",\"radius\":\"50\",\"target\":{\"x\":\"0\",\"y\":\"-100\",\"z\":\"0\"}},\"slidevals\":[{\"y\":\"-200\",\"theta\":\"0\",\"radius\":\"800\",\"target\":{\"x\":\"0\",\"y\":\"-100\",\"z\":\"0\"}}]}},\"slides\":[\"<strong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Yamamoto’s costumes were created for quick changes on stage. The  patent leather suit unsnaps along the sleeve and sides.\"]},{\""
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "slide",
+      "index": 2070,
+      "context": "0\",\"y\":\"-120\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}}],\"highlights\":[],\"camera\":{\"initvals\":{\"y\":\"250\",\"theta\":\"0\",\"radius\":\"200\",\"target\":{\"x\":\"0\",\"y\":\"250\",\"z\":\"0\"}},\"slidevals\":[{\"y\":\"0\",\"theta\":\"0\",\"radius\":\"200\",\"target\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"}}]}},\"slides\":[\"<strong> Lightning bolt suit, 1973 </strong>Freddie Burretti, who designed the suit, be"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "slide",
+      "index": 2158,
+      "context": "a\":{\"initvals\":{\"y\":\"250\",\"theta\":\"0\",\"radius\":\"200\",\"target\":{\"x\":\"0\",\"y\":\"250\",\"z\":\"0\"}},\"slidevals\":[{\"y\":\"0\",\"theta\":\"0\",\"radius\":\"200\",\"target\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"}}]}},\"slides\":[\"<strong> Lightning bolt suit, 1973 </strong>Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London.\"]},{\"type\":\"webg"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "slide",
+      "index": 2983,
+      "context": ":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}}],\"highlights\":[],\"camera\":{\"initvals\":{\"y\":\"0\",\"theta\":\"0\",\"radius\":\"600\",\"target\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"}},\"slidevals\":[{\"y\":\"0\",\"theta\":\"0\",\"radius\":\"5\",\"target\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"}}]}},\"slides\":[\"<strong>“Ashes to Ashes” costume, 1980 </strong>The mannequin faces in the show are based"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "slide",
+      "index": 3069,
+      "context": "\"camera\":{\"initvals\":{\"y\":\"0\",\"theta\":\"0\",\"radius\":\"600\",\"target\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"}},\"slidevals\":[{\"y\":\"0\",\"theta\":\"0\",\"radius\":\"5\",\"target\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"}}]}},\"slides\":[\"<strong>“Ashes to Ashes” costume, 1980 </strong>The mannequin faces in the show are based on a life mask made of Bowie in 1973.\"]},{\"type\":\"webgl-window\",\"value\":{\"index\":\"3\","
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "slide",
+      "index": 3949,
+      "context": "\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}}],\"highlights\":[],\"camera\":{\"initvals\":{\"y\":\"250\",\"theta\":\"0\",\"radius\":\"200\",\"target\":{\"x\":\"0\",\"y\":\"250\",\"z\":\"0\"}},\"slidevals\":[{\"y\":\"-100\",\"theta\":\"0\",\"radius\":\"200\",\"target\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"}}]}},\"slides\":[\"<strong>“1980 Floorshow” body suit, 1973</strong>  Natasha Korniloff originally desi"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "slide",
+      "index": 4040,
+      "context": "{\"initvals\":{\"y\":\"250\",\"theta\":\"0\",\"radius\":\"200\",\"target\":{\"x\":\"0\",\"y\":\"250\",\"z\":\"0\"}},\"slidevals\":[{\"y\":\"-100\",\"theta\":\"0\",\"radius\":\"200\",\"target\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"}}]}},\"slides\":[\"<strong>“1980 Floorshow” body suit, 1973</strong>  Natasha Korniloff originally designed this with a third hand at the crotch, but it was censored by NBC, and the hand was rem"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "slide",
+      "index": 4871,
+      "context": "0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}}],\"highlights\":[],\"camera\":{\"initvals\":{\"y\":\"250\",\"theta\":\"-60\",\"radius\":\"1800\",\"target\":{\"x\":\"0\",\"y\":\"250\",\"z\":\"0\"}},\"slidevals\":[{\"y\":\"250\",\"theta\":\"-30\",\"radius\":\"1500\",\"target\":{\"x\":\"0\",\"y\":\"250\",\"z\":\"0\"},\"interpolationSpeed\":\"0.9\"},{\"y\":\"250\",\"theta\":\"0\",\"radius\":\"1200\",\"target\":{\"x\":\"75\",\"y\":\"150\""
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "slide",
+      "index": 5636,
+      "context": "arget\":{\"x\":\"-100\",\"y\":\"100\",\"z\":\"-100\"},\"interpolationSpeed\":\"0.9\"},{\"y\":\"250\",\"theta\":\"360\",\"radius\":\"1400\",\"target\":{\"x\":\"35\",\"y\":\"250\",\"z\":\"0\"},\"interpolationSpeed\":\"0.9\"}]}},\"slides\":[\"\",\"The First-Ever BMW X2\",\"Inverted Kidney Grille\",\"Alloy Wheels Ranging from 18\\\" to 20\\\"\",\"Optional M Sport X Package\",\"BMW Roundel on C-Pillar\",\"\"]}]; });\n  define('_nytg/2"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "nytg",
+      "index": 37,
+      "context": "\n  var _gaq = _gaq || [];\n  define('_nytg/2018-02-13-bowie-ar/assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/0c73ca33c64b13562047359e28568fdaf53505d3/'; });\n  define('_nytg/2018-02"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "nytg",
+      "index": 209,
+      "context": "efine('_nytg/2018-02-13-bowie-ar/assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/0c73ca33c64b13562047359e28568fdaf53505d3/'; });\n  define('_nytg/2018-02-13-bowie-ar/big-assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/'; });\n  define('_nytg/2018-02-13-bowie-ar/webgl-data', func"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "nytg",
+      "index": 351,
+      "context": "59e28568fdaf53505d3/'; });\n  define('_nytg/2018-02-13-bowie-ar/big-assets', function() { return 'https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/'; });\n  define('_nytg/2018-02-13-bowie-ar/webgl-data', function() { return [{\"type\":\"webgl-window\",\"value\":{\"index\":\"0\",\"poi0\":\"<strong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Yamamoto’s costumes were "
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "nytg",
+      "index": 5815,
+      "context": "\"slides\":[\"\",\"The First-Ever BMW X2\",\"Inverted Kidney Grille\",\"Alloy Wheels Ranging from 18\\\" to 20\\\"\",\"Optional M Sport X Package\",\"BMW Roundel on C-Pillar\",\"\"]}]; });\n  define('_nytg/2018-02-13-bowie-ar/ad-data', function() { return \"https://ad-assets.nytimes.com/bmw-ar/index-f18c33b.min.js\"; });\n  define('_nytg/2018-02-13-bowie-ar/interface-text', function() "
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "nytg",
+      "index": 5946,
+      "context": ",\"BMW Roundel on C-Pillar\",\"\"]}]; });\n  define('_nytg/2018-02-13-bowie-ar/ad-data', function() { return \"https://ad-assets.nytimes.com/bmw-ar/index-f18c33b.min.js\"; });\n  define('_nytg/2018-02-13-bowie-ar/interface-text', function() { return {\"button_camera\":\"Allow Camera Access\",\"button_camera_arcore\":\"Allow Camera Access and Install ARCore\",\"button_sub\":\"\",\"pr"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "nytg",
+      "index": 6974,
+      "context": "ent\":\"Tap to place\",\"no_permission_placeholder\":\"Please enable camera permissions for the AR experience.\",\"open_camera_settings_button_ios\":\"Open Camera Settings\"}; });\n  define('_nytg/2018-02-13-bowie-ar/unsupported', function() { return {\"prefix_ios\":\"<b>You are viewing the mobile web version of this article.</b> You can get the full AR experience if you have "
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "nytg",
+      "index": 9417,
+      "context": "n Android device <a href=\\\"https://developers.google.com/ar/discover/#supported_devices\\\">that supports ARCore</a>\",\"os_status_android\":\"Google ARCore up to date\"}; });\n  define('_nytg/2018-02-13-bowie-ar/troubleshooting', function() { return {\"insufficientfeatures\":\"We are having trouble finding a surface. Try adjusting with <a href=\\\"https://www.nytimes.com/in"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "models",
+      "index": 634,
+      "context": "\"poi0\":\"<strong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Yamamoto’s costumes were created for quick changes on stage. The  patent leather suit unsnaps along the sleeve and sides.\",\"models\":[{\"path\":\"_TokyoPop/TokyoPop.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-225\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\"_To"
+    },
+    {
+      "source": "inline_script_36",
+      "keyword": "models",
+      "index": 1605,
+      "context": "index\":\"1\",\"poi0\":\"<strong> Lightning bolt suit, 1973 </strong>Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London.\",\"models\":[{\"path\":\"_JumpSuit/JumpSuit.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-175\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"-120\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\""
+    },
+    {
+      "source": "inline_script_38",
+      "keyword": "asset",
+      "index": 3335,
+      "context": "teners(){\n        d.documentElement.addEventListener('resizedcontent', sendResizeMessage.bind(null, null));\n    }\n    // always resize at least once\n    // @see https://a1.nyt.com/assets/interactive/20170123-034410/js/shared/interactive/views/app-communicator.js\n    function initializeResizeFallback(){\n        if (!hasResized) {\n            setTimeout(sendResizeM"
+    },
+    {
+      "source": "inline_script_44",
+      "keyword": "slide",
+      "index": 4570,
+      "context": "_et(\"send\",{subject:\"interaction\",gtm:google_tag_manager[\"rm\"][\"7453004\"](37),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\""
+    },
+    {
+      "source": "inline_script_44",
+      "keyword": "slide",
+      "index": 4603,
+      "context": ",gtm:google_tag_manager[\"rm\"][\"7453004\"](37),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](38),nyt_et(\"send\",b)),d"
+    },
+    {
+      "source": "inline_script_44",
+      "keyword": "slide",
+      "index": 4645,
+      "context": "7),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](38),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extrac"
+    },
+    {
+      "source": "inline_script_44",
+      "keyword": "slide",
+      "index": 4686,
+      "context": "ll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](38),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extractGACustom=function(){var a=c.getData(\"dat"
+    },
+    {
+      "source": "inline_script_44",
+      "keyword": "slide",
+      "index": 4803,
+      "context": "n\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](38),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extractGACustom=function(){var a=c.getData(\"data.hit\"),b,d;a.hitType&&\"event\"==a.hitType||c.getData(\"eventData.hit\");this.customMetrics=this.customMetrics||[];this."
+    },
+    {
+      "source": "inline_script_44",
+      "keyword": "slides",
+      "index": 4570,
+      "context": "_et(\"send\",{subject:\"interaction\",gtm:google_tag_manager[\"rm\"][\"7453004\"](37),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7"
+    },
+    {
+      "source": "inline_script_44",
+      "keyword": "slides",
+      "index": 4603,
+      "context": ",gtm:google_tag_manager[\"rm\"][\"7453004\"](37),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](38),nyt_et(\"send\",b)),da"
+    },
+    {
+      "source": "inline_script_44",
+      "keyword": "slides",
+      "index": 4645,
+      "context": "7),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](38),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extract"
+    },
+    {
+      "source": "inline_script_44",
+      "keyword": "slides",
+      "index": 4686,
+      "context": "ll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](38),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extractGACustom=function(){var a=c.getData(\"data"
+    },
+    {
+      "source": "inline_script_44",
+      "keyword": "slides",
+      "index": 4803,
+      "context": "n\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](38),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extractGACustom=function(){var a=c.getData(\"data.hit\"),b,d;a.hitType&&\"event\"==a.hitType||c.getData(\"eventData.hit\");this.customMetrics=this.customMetrics||[];this.c"
+    }
+  ],
+  "downloaded_text_matches": [
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 204847,
+      "context": "\"poi0\":\"<strong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Yamamoto’s costumes were created for quick changes on stage. The  patent leather suit unsnaps along the sleeve and sides.\",\"models\":[{\"path\":\"_TokyoPop/TokyoPop.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-225\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\"_To"
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 205818,
+      "context": "index\":\"1\",\"poi0\":\"<strong> Lightning bolt suit, 1973 </strong>Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London.\",\"models\":[{\"path\":\"_JumpSuit/JumpSuit.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-175\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"-120\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 206725,
+      "context": "type\":\"webgl-window\",\"value\":{\"index\":\"2\",\"poi0\":\"<strong>“Ashes to Ashes” costume, 1980 </strong>The mannequin faces in the show are based on a life mask made of Bowie in 1973.\",\"models\":[{\"path\":\"_AshesToAshes/AshesToAshes.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-320\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"pa"
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 207699,
+      "context": "rong>  Natasha Korniloff originally designed this with a third hand at the crotch, but it was censored by NBC, and the hand was removed. His waist in some costumes is 23 inches.\",\"models\":[{\"path\":\"_GoldHands/GoldHands.glb\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"-175\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"scale\":{\"x\":\"250\",\"y\":\"250\",\"z\":\"250\"}}},{\"path\":\"_"
+    },
+    {
+      "source": "page_html",
+      "keyword": "models",
+      "index": 208733,
+      "context": " First-Ever BMW X2\",\"poi2\":\"Inverted Kidney Grille\",\"poi3\":\"Alloy Wheels Ranging from 18\\\" to 20\\\"\",\"poi4\":\"Optional M Sport X Package\",\"poi5\":\"BMW Roundel on C-Pillar\",\"poi6\":\"\",\"models\":[{\"absolute_src\":\"https://ad-assets.nytimes.com/bmw-ar/scene-6fb247f.json\",\"rotateOnScroll\":\"0\",\"transform\":{\"position\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"},\"rotation\":{\"x\":\"0\",\"y\":\"0\",\"z\":"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 120772,
+      "context": "t-franklin\", arial, sans-serif;\n  color: #bfbfbf;\n  text-transform: uppercase;\n  margin-bottom: 7px;\n}\n.ad.top-ad {\n  border: none;\n  margin-left: auto;\n  margin-right: auto;\n}\n/* slideshow */\n.g-item.g-slideshow {\n  margin-bottom: 25px;\n}\n.g-slideshow-container {\n  position: relative;\n  margin-bottom: 10px;\n  overflow: hidden;\n  margin: 0 auto;\n}\n.g-slideshow-con"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 120795,
+      "context": "s-serif;\n  color: #bfbfbf;\n  text-transform: uppercase;\n  margin-bottom: 7px;\n}\n.ad.top-ad {\n  border: none;\n  margin-left: auto;\n  margin-right: auto;\n}\n/* slideshow */\n.g-item.g-slideshow {\n  margin-bottom: 25px;\n}\n.g-slideshow-container {\n  position: relative;\n  margin-bottom: 10px;\n  overflow: hidden;\n  margin: 0 auto;\n}\n.g-slideshow-container img {\n  width: 1"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 120835,
+      "context": "orm: uppercase;\n  margin-bottom: 7px;\n}\n.ad.top-ad {\n  border: none;\n  margin-left: auto;\n  margin-right: auto;\n}\n/* slideshow */\n.g-item.g-slideshow {\n  margin-bottom: 25px;\n}\n.g-slideshow-container {\n  position: relative;\n  margin-bottom: 10px;\n  overflow: hidden;\n  margin: 0 auto;\n}\n.g-slideshow-container img {\n  width: 100%;\n}\n.g-slideshow-slide {\n  position: "
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 120945,
+      "context": ";\n}\n/* slideshow */\n.g-item.g-slideshow {\n  margin-bottom: 25px;\n}\n.g-slideshow-container {\n  position: relative;\n  margin-bottom: 10px;\n  overflow: hidden;\n  margin: 0 auto;\n}\n.g-slideshow-container img {\n  width: 100%;\n}\n.g-slideshow-slide {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  background-color: #fff;\n}\n.g-slideshow-placholder {\n  opacity: 0;\n "
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 120991,
+      "context": "rgin-bottom: 25px;\n}\n.g-slideshow-container {\n  position: relative;\n  margin-bottom: 10px;\n  overflow: hidden;\n  margin: 0 auto;\n}\n.g-slideshow-container img {\n  width: 100%;\n}\n.g-slideshow-slide {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  background-color: #fff;\n}\n.g-slideshow-placholder {\n  opacity: 0;\n  z-index: -1;\n  pointer-events: none;\n}\n.g-sli"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 121093,
+      "context": " hidden;\n  margin: 0 auto;\n}\n.g-slideshow-container img {\n  width: 100%;\n}\n.g-slideshow-slide {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  background-color: #fff;\n}\n.g-slideshow-placholder {\n  opacity: 0;\n  z-index: -1;\n  pointer-events: none;\n}\n.g-slide-fade {\n  opacity: 0;\n  transition: opacity 0.8s ease-in-out;\n  -webkit-transition: opacity 0.8s eas"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 121307,
+      "context": "0;\n  z-index: -1;\n  pointer-events: none;\n}\n.g-slide-fade {\n  opacity: 0;\n  transition: opacity 0.8s ease-in-out;\n  -webkit-transition: opacity 0.8s ease-in-out;\n}\n.g-slide-fade.g-slideshow-slide-active {\n  opacity: 1;\n}\n/* no effect styles */\n.g-slide-none {\n  display: none;\n}\n.g-slide-none.g-slideshow-slide-active {\n  display: block;\n}\n/* text styles */\n.g-slide"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 121422,
+      "context": " -webkit-transition: opacity 0.8s ease-in-out;\n}\n.g-slide-fade.g-slideshow-slide-active {\n  opacity: 1;\n}\n/* no effect styles */\n.g-slide-none {\n  display: none;\n}\n.g-slide-none.g-slideshow-slide-active {\n  display: block;\n}\n/* text styles */\n.g-slideshow-slide .g-hed {\n  font-family: \"nyt-franklin\", arial, sans-serif;\n  font-weight: 700;\n  font-size: 18px;\n  text"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 121488,
+      "context": "lideshow-slide-active {\n  opacity: 1;\n}\n/* no effect styles */\n.g-slide-none {\n  display: none;\n}\n.g-slide-none.g-slideshow-slide-active {\n  display: block;\n}\n/* text styles */\n.g-slideshow-slide .g-hed {\n  font-family: \"nyt-franklin\", arial, sans-serif;\n  font-weight: 700;\n  font-size: 18px;\n  text-align: center;\n  margin: 10px 0 8px;\n}\n.g-slideshow-slide .g-text"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 121651,
+      "context": "ext styles */\n.g-slideshow-slide .g-hed {\n  font-family: \"nyt-franklin\", arial, sans-serif;\n  font-weight: 700;\n  font-size: 18px;\n  text-align: center;\n  margin: 10px 0 8px;\n}\n.g-slideshow-slide .g-text {\n  font-family: \"nyt-franklin\", arial, sans-serif;\n  text-align: center;\n}\n.g-text-box {\n  width: auto;\n  position: absolute;\n  top: 0px;\n  right: 0px;\n  color: "
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 205400,
+      "context": "nitvals\":{\"y\":\"500\",\"theta\":\"0\",\"radius\":\"50\",\"target\":{\"x\":\"0\",\"y\":\"-100\",\"z\":\"0\"}},\"slidevals\":[{\"y\":\"-200\",\"theta\":\"0\",\"radius\":\"800\",\"target\":{\"x\":\"0\",\"y\":\"-100\",\"z\":\"0\"}}]}},\"slides\":[\"<strong>“Tokyo Pop” jumpsuit, 1973 </strong>Mr. Yamamoto’s costumes were created for quick changes on stage. The  patent leather suit unsnaps along the sleeve and sides.\"]},{\"t"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 206371,
+      "context": "a\":{\"initvals\":{\"y\":\"250\",\"theta\":\"0\",\"radius\":\"200\",\"target\":{\"x\":\"0\",\"y\":\"250\",\"z\":\"0\"}},\"slidevals\":[{\"y\":\"0\",\"theta\":\"0\",\"radius\":\"200\",\"target\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"}}]}},\"slides\":[\"<strong> Lightning bolt suit, 1973 </strong>Freddie Burretti, who designed the suit, became Bowie’s longtime tailor after the two met at a gay club in London.\"]},{\"type\":\"webgl"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 207282,
+      "context": "\"camera\":{\"initvals\":{\"y\":\"0\",\"theta\":\"0\",\"radius\":\"600\",\"target\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"}},\"slidevals\":[{\"y\":\"0\",\"theta\":\"0\",\"radius\":\"5\",\"target\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"}}]}},\"slides\":[\"<strong>“Ashes to Ashes” costume, 1980 </strong>The mannequin faces in the show are based on a life mask made of Bowie in 1973.\"]},{\"type\":\"webgl-window\",\"value\":{\"index\":\"3\",\""
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 208253,
+      "context": "{\"initvals\":{\"y\":\"250\",\"theta\":\"0\",\"radius\":\"200\",\"target\":{\"x\":\"0\",\"y\":\"250\",\"z\":\"0\"}},\"slidevals\":[{\"y\":\"-100\",\"theta\":\"0\",\"radius\":\"200\",\"target\":{\"x\":\"0\",\"y\":\"0\",\"z\":\"0\"}}]}},\"slides\":[\"<strong>“1980 Floorshow” body suit, 1973</strong>  Natasha Korniloff originally designed this with a third hand at the crotch, but it was censored by NBC, and the hand was remo"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 209849,
+      "context": "arget\":{\"x\":\"-100\",\"y\":\"100\",\"z\":\"-100\"},\"interpolationSpeed\":\"0.9\"},{\"y\":\"250\",\"theta\":\"360\",\"radius\":\"1400\",\"target\":{\"x\":\"35\",\"y\":\"250\",\"z\":\"0\"},\"interpolationSpeed\":\"0.9\"}]}},\"slides\":[\"\",\"The First-Ever BMW X2\",\"Inverted Kidney Grille\",\"Alloy Wheels Ranging from 18\\\" to 20\\\"\",\"Optional M Sport X Package\",\"BMW Roundel on C-Pillar\",\"\"]}]; });\n  define('_nytg/20"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 309991,
+      "context": "_et(\"send\",{subject:\"interaction\",gtm:google_tag_manager[\"rm\"][\"7453004\"](37),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 310024,
+      "context": ",gtm:google_tag_manager[\"rm\"][\"7453004\"](37),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](38),nyt_et(\"send\",b)),da"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 310066,
+      "context": "7),eventData:{trigger:\"module\",type:\"scroll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](38),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extract"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 310107,
+      "context": "ll\"},module:{name:\"scroll\",element:{name:\"first-scroll\"}}}))};c.slideshow=function(a){var b={};a.slideshow&&(\"function\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](38),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extractGACustom=function(){var a=c.getData(\"data"
+    },
+    {
+      "source": "page_html",
+      "keyword": "slides",
+      "index": 310224,
+      "context": "n\"==typeof nyt_et&&(b.slideshowObj=JSON.parse(JSON.stringify(a.slideshow)),b.subject=\n\"page_update\",b.gtm=google_tag_manager[\"rm\"][\"7453004\"](38),nyt_et(\"send\",b)),dataLayer.push({slideshow:null}))};c.extractGACustom=function(){var a=c.getData(\"data.hit\"),b,d;a.hitType&&\"event\"==a.hitType||c.getData(\"eventData.hit\");this.customMetrics=this.customMetrics||[];this.c"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 62502,
+      "context": ";text-transform:uppercase;background-color:rgba(0,0,0,.5);color:#fff;font-size:.9375em;border:.0625em solid #fff;padding:.75em 1.25em}</style><style type=\"text/css\">.ar-ad-hotspot-caption{overflow:hidden;text-indent:100%;white-space:nowrap;background-color:transparent;background-size:contain;background-position:50%;background-repeat:no-repeat;padding:0;font-size:0;"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 62907,
+      "context": "left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);position:absolute;bottom:23vh;opacity:0;-webkit-transition:opacity .3s;transition:opacity .3s}.ar-ad-hotspot-caption:after{content:\"\";display:block;pointer-events:none;width:100%;height:0;padding-bottom:28.30654%}.ar-ad-hotspot-caption.shown{opacity:1}#ar-ad-hotspot-x2{bottom:auto;top:16vh}.g-ar"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 63026,
+      "context": "transition:opacity .3s;transition:opacity .3s}.ar-ad-hotspot-caption:after{content:\"\";display:block;pointer-events:none;width:100%;height:0;padding-bottom:28.30654%}.ar-ad-hotspot-caption.shown{opacity:1}#ar-ad-hotspot-x2{bottom:auto;top:16vh}.g-ar-and-fallback-ad-wrapper .ar-indicator,.g-ar-and-fallback-ad-wrapper .ar-lifesize-button{visibility:hidden;pointer-even"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 114261,
+      "context": "n\", times, serif;\n  padding-top: 5px;\n  color: #999;\n}\n.g-asset-source .g-pipe {\n  margin: 0 6px 0 3px;\n  font-size: 12px;\n  line-height: 12px;\n  color: #ddd;\n}\n.g-asset-source .g-caption {\n  font-weight: 300;\n  font-size: 13px;\n  line-height: 17px;\n  color: #666;\n}\n.g-asset-source .g-credit {\n  display: inline-block;\n}\n/* graphics */\n.g-item-ai2html {\n  margin: 25"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 162126,
+      "context": "  95% {\n    opacity: 1;\n  }\n  100% {\n    opacity: 0;\n  }\n}\n@media screen and (min-width: 767px) {\n  .g-image-group {\n    height: auto;\n    margin: 40px auto;\n  }\n  .g-image-group .caption {\n    padding: 0 40px;\n  }\n  .g-image-group .g-img-wrap {\n    display: inline-block;\n    height: auto;\n    margin: 20px;\n    opacity: 1;\n    padding: 0;\n    position: static;\n    "
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 162528,
+      "context": "rm: translate3d(0, 0, 0);\n    width: calc(30% - 20px);\n  }\n  .g-image-group .g-img-wrap img {\n    display: block;\n    position: static;\n    transform: translate3d(0, 0, 0);\n  }\n}\n.caption,\n.g-asset-source {\n  text-align: left;\n}\nvideo::-webkit-media-controls,\nvideo::-webkit-media-controls-start-playback-button {\n  display: none;\n}\n.desktop .g-sections {\n  padding-t"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 169633,
+      "context": "/2018/03/14/arts/00bowie-jumpsuit1/00bowie-jumpsuit1-blog480-v3.jpg\">\n                </div>\n              \n            </div>\n          </div>\n          <div class=\"g-image-group-caption caption\"><span>Bowie worked with the Japanese designer Kansai Yamamoto on costumes for the Aladdin Sane tour. <span class=\"credit\">Masayoshi Sukita</span></span></div>\n        \n\n "
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 169641,
+      "context": "/14/arts/00bowie-jumpsuit1/00bowie-jumpsuit1-blog480-v3.jpg\">\n                </div>\n              \n            </div>\n          </div>\n          <div class=\"g-image-group-caption caption\"><span>Bowie worked with the Japanese designer Kansai Yamamoto on costumes for the Aladdin Sane tour. <span class=\"credit\">Masayoshi Sukita</span></span></div>\n        \n\n    </div"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 178873,
+      "context": "arts/visual-bowie-slide-VVPJ/visual-bowie-slide-VVPJ-blog480-v4.jpg\">\n                </div>\n              \n            </div>\n          </div>\n          <div class=\"g-image-group-caption caption\"><span>Bowie as Aladdin Sane in a session with the photographer Brian Duffy. <span class=\"credit\">Vincent Tullo for The New York Times</span></span></div>\n        \n\n    </"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 178881,
+      "context": "ual-bowie-slide-VVPJ/visual-bowie-slide-VVPJ-blog480-v4.jpg\">\n                </div>\n              \n            </div>\n          </div>\n          <div class=\"g-image-group-caption caption\"><span>Bowie as Aladdin Sane in a session with the photographer Brian Duffy. <span class=\"credit\">Vincent Tullo for The New York Times</span></span></div>\n        \n\n    </div>\n\n  "
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 183028,
+      "context": "80-v3.jpg\" src=\"https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-MYQX/visual-bowie-slide-MYQX-blog480-v3.jpg\">\n\n\n  \n<div class=\"g-asset-source\">\n  <span class=\"g-caption caption\">Bowie’s handwritten notes for the lyrics to “Ziggy Stardust.”</span>\n  <span class=\"g-credit credit\">Vincent Tullo for The New York Times</span>\n  \n</div>\n\n\n\n</div>\n\n\n   "
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 183036,
+      "context": "g\" src=\"https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-MYQX/visual-bowie-slide-MYQX-blog480-v3.jpg\">\n\n\n  \n<div class=\"g-asset-source\">\n  <span class=\"g-caption caption\">Bowie’s handwritten notes for the lyrics to “Ziggy Stardust.”</span>\n  <span class=\"g-credit credit\">Vincent Tullo for The New York Times</span>\n  \n</div>\n\n\n\n</div>\n\n\n    </div>\n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 187089,
+      "context": "arts/visual-bowie-slide-XGA3/visual-bowie-slide-XGA3-blog480-v2.jpg\">\n                </div>\n              \n            </div>\n          </div>\n          <div class=\"g-image-group-caption caption\"><span>Bowie sketched designs for the “Ashes to Ashes” single. <span class=\"credit\">Vincent Tullo for The New York Times</span></span></div>\n        \n\n    </div>\n\n    \n\n  "
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 187097,
+      "context": "ual-bowie-slide-XGA3/visual-bowie-slide-XGA3-blog480-v2.jpg\">\n                </div>\n              \n            </div>\n          </div>\n          <div class=\"g-image-group-caption caption\"><span>Bowie sketched designs for the “Ashes to Ashes” single. <span class=\"credit\">Vincent Tullo for The New York Times</span></span></div>\n        \n\n    </div>\n\n    \n\n    \n     "
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 192671,
+      "context": "80-v3.jpg\" src=\"https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-FNA1/visual-bowie-slide-FNA1-blog480-v3.jpg\">\n\n\n  \n<div class=\"g-asset-source\">\n  <span class=\"g-caption caption\">A page from Bowie’s storyboard for the “Ashes to Ashes” video.</span>\n  <span class=\"g-credit credit\">Vincent Tullo for The New York Times</span>\n  \n</div>\n\n\n\n</div>\n\n\n  "
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 192679,
+      "context": "g\" src=\"https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-FNA1/visual-bowie-slide-FNA1-blog480-v3.jpg\">\n\n\n  \n<div class=\"g-asset-source\">\n  <span class=\"g-caption caption\">A page from Bowie’s storyboard for the “Ashes to Ashes” video.</span>\n  <span class=\"g-credit credit\">Vincent Tullo for The New York Times</span>\n  \n</div>\n\n\n\n</div>\n\n\n    </div>"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 196672,
+      "context": "arts/visual-bowie-slide-X6KB/visual-bowie-slide-X6KB-blog480-v3.jpg\">\n                </div>\n              \n            </div>\n          </div>\n          <div class=\"g-image-group-caption caption\"><span>Bowie’s sketches for “The 1980 Floorshow,” which was <a href=\"https://youtu.be/EeBTz8n0vzw\">broadcast on late-night television</a> in 1973. <span class=\"credit\">Pho"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 196680,
+      "context": "ual-bowie-slide-X6KB/visual-bowie-slide-X6KB-blog480-v3.jpg\">\n                </div>\n              \n            </div>\n          </div>\n          <div class=\"g-image-group-caption caption\"><span>Bowie’s sketches for “The 1980 Floorshow,” which was <a href=\"https://youtu.be/EeBTz8n0vzw\">broadcast on late-night television</a> in 1973. <span class=\"credit\">Photographs"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 203965,
+      "context": "><feComposite in=\"SourceGraphic\" in2=\"gooey\" operator=\"atop\"></feComposite></filter></defs></svg>\n</div>\n\n<div class=\"g-ar-interface g-ar-supported-only\">\n  <div class=\"g-hotspots-caption-container\">\n    <div class=\"g-hotspots-caption\">\n      <div class=\"g-hotspots-caption-inner\">\n      </div>\n    </div>\n  </div>\n\n  <div class=\"g-escape-indicator-screen\">\n    <div "
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 204012,
+      "context": "erator=\"atop\"></feComposite></filter></defs></svg>\n</div>\n\n<div class=\"g-ar-interface g-ar-supported-only\">\n  <div class=\"g-hotspots-caption-container\">\n    <div class=\"g-hotspots-caption\">\n      <div class=\"g-hotspots-caption-inner\">\n      </div>\n    </div>\n  </div>\n\n  <div class=\"g-escape-indicator-screen\">\n    <div class=\"g-escape-indicator\"></div>\n  </div>\n</di"
+    },
+    {
+      "source": "page_html",
+      "keyword": "caption",
+      "index": 204051,
+      "context": "defs></svg>\n</div>\n\n<div class=\"g-ar-interface g-ar-supported-only\">\n  <div class=\"g-hotspots-caption-container\">\n    <div class=\"g-hotspots-caption\">\n      <div class=\"g-hotspots-caption-inner\">\n      </div>\n    </div>\n  </div>\n\n  <div class=\"g-escape-indicator-screen\">\n    <div class=\"g-escape-indicator\"></div>\n  </div>\n</div>\n\n\n\n<script>\n  var _gaq = _gaq || [];"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 13858,
+      "context": "h=\"true\" type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@context\":\"https://schema.org\",\"@type\":\"ListItem\",\"name\":\"Arts\",\"position\":1,\"item\":\"https://www.nytimes.com/section/arts\"},{\"@context\":\"https://schema.org\",\"@type\":\"ListItem\",\"name\":\"Art & Design\",\"position\":2,\"item\":\"https://www.nytimes.com/section/ar"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 13992,
+      "context": "schema.org\",\"@type\":\"ListItem\",\"name\":\"Arts\",\"position\":1,\"item\":\"https://www.nytimes.com/section/arts\"},{\"@context\":\"https://schema.org\",\"@type\":\"ListItem\",\"name\":\"Art & Design\",\"position\":2,\"item\":\"https://www.nytimes.com/section/arts/design\"}]}</script><meta data-rh=\"true\" property=\"article:published_time\" content=\"2018-03-20T21:33:44.000Z\"><meta data-rh=\"true\" p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 48284,
+      "context": "unction(e){r[e]&&r[e][t]&&delete r[e][t]})}}),f.initializeAd=function(a,e){var t,n,r,i,o,l,d,s,c,u,p,g,v;f.props?(u=f.props,r=u.adUnitPath,i=u.sizeMapping,o=u.hideTopAd,l=e.id,d=e.position,u=e.sizeKey,s=e.lazyLoad,c=e.truePosition,p=(u=u||d)in i?i[u]:i.default,\"top\"===d&&o||!l||!r||!p||null!=a&&null!==(t=a.classList)&&void 0!==t&&t.contains(\"placed-ad\")||null!=a&&nu"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 48326,
+      "context": "}}),f.initializeAd=function(a,e){var t,n,r,i,o,l,d,s,c,u,p,g,v;f.props?(u=f.props,r=u.adUnitPath,i=u.sizeMapping,o=u.hideTopAd,l=e.id,d=e.position,u=e.sizeKey,s=e.lazyLoad,c=e.truePosition,p=(u=u||d)in i?i[u]:i.default,\"top\"===d&&o||!l||!r||!p||null!=a&&null!==(t=a.classList)&&void 0!==t&&t.contains(\"placed-ad\")||null!=a&&null!==(n=a.parentNode)&&void 0!==n&&null!=="
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 49642,
+      "context": "lot:e,AdSlotElement:a,sizes:p,viewabilityObserver:null,viewable:!1,viewabilityTimeout:null,potentiallyViewable:!1};f.events.publish({name:\"AdDefined\",value:{id:l,pos:n,sizes:p,truePosition:c,timeDefined:k(l,\"timeDefined\",\"responseStart\"),slot:e},scope:l}),s&&!_(a,0,0,0,0,h)||(f.events.publish({name:\"AdCalled\",value:{id:l,slot:e,timeCalled:k(l,\"timeCalled\",\"responseS"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 50252,
+      "context": "a,e)}})},f.fillPlacements=function(e){var t=document.querySelectorAll(\".place-ad:not(.placed-ad)\");if(t&&0!==t.length)for(var n=0;n<t.length;n++){var i=t[n],o=i.id,a=i.dataset,r=a.position,l=a.sizeKey,d=a.lazyLoad,s=a.slotId,c=\"false\"!==d,u=i,a=r,d=s&&s!==o;(o||s)&&r&&(d&&!e||!d)&&(d&&(a=s,(d=document.createElement(\"div\")).id=s,d.setAttribute(\"style\",\"display: block"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 50525,
+      "context": "!e||!d)&&(d&&(a=s,(d=document.createElement(\"div\")).id=s,d.setAttribute(\"style\",\"display: block; text-align: center; height: 100%\"),u=d,i.appendChild(d)),f.initializeAd(u,{id:u.id,position:a,sizeKey:l,lazyLoad:c}),i.classList.add(\"placed-ad\"))}},f.updateAdReq=function(n,i){window.googletag.cmd.push(function(){var t=f.props&&f.props.adTargeting||{};i||Object.keys(n)."
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 59818,
+      "context": "r/fonts/ProximaNova-Bold.otf\")}@font-face{font-family:ProximaNovaReg;src:url(\"https://paidpost-assets.nyt.com/olympics-ar/fonts/ProximaNova-Reg.otf\")}.g-ar-and-fallback-ad-wrapper{position:relative;margin-top:25vh}.g-ar-and-fallback-ad-wrapper .ar-skip-continue{pointer-events:none;z-index:2}.ar-ad-cover{display:-webkit-box;display:flex;pointer-events:none;-webkit-bo"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 60075,
+      "context": "inue{pointer-events:none;z-index:2}.ar-ad-cover{display:-webkit-box;display:flex;pointer-events:none;-webkit-box-orient:vertical;-webkit-box-direction:normal;flex-direction:column;position:absolute;top:2rem;left:0;width:100%;height:100vh;z-index:1}.ar-ad-cover__ribbon{font-family:nyt-franklin;background-color:#000;color:#999;text-align:center;-webkit-box-flex:0;flex"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 60480,
+      "context": "e:1.25vw;line-height:4.5em}@media (max-width:880px){.ar-ad-cover__ribbon{font-size:11px}}@media (min-width:1920px){.ar-ad-cover__ribbon{font-size:24px}}.ar-ad-cover__ribbon.sticky{position:fixed;left:0;top:0;width:100%}.ar-ad-cover__content{cursor:pointer;pointer-events:all;display:-webkit-box;display:flex;-webkit-box-orient:horizontal;-webkit-box-direction:normal;f"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 60849,
+      "context": "ex-direction:row;-webkit-box-pack:center;justify-content:center;-webkit-box-align:center;align-items:center;-webkit-box-flex:1;flex:1 1 auto;background-repeat:no-repeat;background-position:50%;background-size:cover;-webkit-transition:opacity .25s ease-in-out;transition:opacity .25s ease-in-out;background-color:#122035}.ar-ad-cover__content.hidden{opacity:0;pointer-e"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 61353,
+      "context": "mobile-0c2279d3.jpg)}}@media (min-width:854px){.ar-ad-cover__content{background-image:url(https://paidpost-assets.nyt.com/bmw-ar/images/background_desktop-e635e246.jpg);background-position:100%;-webkit-box-align:start;align-items:flex-start;background-size:100% auto}}.ar-ad-cover__foreground{display:-webkit-box;display:flex;width:15.75em;-webkit-box-orient:vertical;"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 61902,
+      "context": "und{-webkit-box-align:center;align-items:center;text-align:center}}@media (min-width:854px){.ar-ad-cover__foreground{-webkit-box-align:start;align-items:flex-start;text-align:left;position:relative;width:88.22742%;padding-top:3.375em}}.ar-ad-cover__logo{display:block;width:17em;height:auto}.ar-ad-cover__text{font-family:ProximaNovaSBold;color:#fff;font-size:1em;line"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 62626,
+      "context": "em 1.25em}</style><style type=\"text/css\">.ar-ad-hotspot-caption{overflow:hidden;text-indent:100%;white-space:nowrap;background-color:transparent;background-size:contain;background-position:50%;background-repeat:no-repeat;padding:0;font-size:0;line-height:0;width:calc(100% - 2rem);left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);position:absolut"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 62798,
+      "context": "kground-position:50%;background-repeat:no-repeat;padding:0;font-size:0;line-height:0;width:calc(100% - 2rem);left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);position:absolute;bottom:23vh;opacity:0;-webkit-transition:opacity .3s;transition:opacity .3s}.ar-ad-hotspot-caption:after{content:\"\";display:block;pointer-events:none;width:100%;height:0;"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 63509,
+      "context": "1400vh}.g-webgl-index-4 .g-webgl-slide .g-slide-text-annotation{overflow:hidden;text-indent:100%;white-space:nowrap;background-color:transparent;background-size:contain;background-position:50%;background-repeat:no-repeat;padding:0;font-size:0;line-height:0;width:calc(100% - 2rem);left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);visibility:visib"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 64013,
+      "context": "%;height:0;padding-bottom:28.30654%}.viewport-medium .g-webgl-index-4 .g-webgl-slide .g-slide-text-annotation{left:auto;right:2rem;-webkit-transform:none;transform:none;background-position:100%}.g-webgl-index-4 .g-webgl-slide:first-child .g-slide-text-annotation{visibility:hidden;pointer-events:none}.g-webgl-index-4 .g-webgl-slide:nth-child(2) .g-slide-text-annotati"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 90101,
+      "context": " </span>\n      </div>\n    </div>\n  </div>\n</div>\n<div id=\"shell\" class=\"shell\">\n  <header id=\"masthead\" class=\"masthead masthead-theme-transparent in-content\" role=\"banner\" style=\"position: fixed;\">\n  <div class=\"container\">\n    <div class=\"quick-navigation button-group\">\n      <button class=\"button sections-button\"><i class=\"icon sprite-icon\"></i><span class=\"butto"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 113790,
+      "context": ": underline;\n}\n/* images */\n.g-item-image {\n  margin: 25px auto;\n}\n.g-item-image img {\n  width: 100%;\n}\n/* video */\n.g-item-video {\n  margin: 25px auto;\n}\n.g-youtube-container {\n  position: relative;\n  padding-bottom: 56.25%;\n  /* 16:9 */\n  height: 0;\n}\n.g-youtube-container iframe {\n  position: absolute;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n}\n/* sourc"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 113896,
+      "context": " video */\n.g-item-video {\n  margin: 25px auto;\n}\n.g-youtube-container {\n  position: relative;\n  padding-bottom: 56.25%;\n  /* 16:9 */\n  height: 0;\n}\n.g-youtube-container iframe {\n  position: absolute;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n}\n/* sources and credits */\n.g-asset-source {\n  font: 400 11px/16px \"nyt-cheltenham-sh\", georgia, \"times new roman\","
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 117958,
+      "context": "l,\n.g-chart .g-chart-bar {\n  padding-top: 3px;\n}\n.g-chart .g-chart-label.not-first {\n  margin-left: 20px;\n}\n.g-chart .g-chart-bar {\n  height: 100%;\n  background: lightsteelblue;\n  position: relative;\n}\n.g-chart .g-chart-bar-label {\n  padding-left: 6px;\n}\n.g-chart .g-chart-bar-neg .g-chart-bar {\n  float: right;\n}\n.g-chart .g-chart-bar-neg .g-chart-bar-label {\n  text-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 118532,
+      "context": "play: none;\n}\n.g-chart .g-bold {\n  font-weight: bold;\n}\n/* grid */\n.g-grid {\n  margin-bottom: 15px;\n}\n.g-grid .g-grid-item-container {\n  margin: 0 auto;\n}\n.g-grid .g-grid-item {\n  position: relative;\n  display: inline-block;\n  min-width: calc(50% - 5px);\n}\n.viewport-small-20 .g-grid .g-grid-item {\n  min-width: calc(33% - 5px);\n}\n.viewport-medium .g-grid .g-grid-item"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 118824,
+      "context": "item {\n  min-width: calc(33% - 5px);\n}\n.viewport-medium .g-grid .g-grid-item {\n  min-width: 0;\n}\n.g-grid .g-grid-item p {\n  font: 500 15px/1.4 'nyt-franklin', arial, sans-serif;\n  position: absolute;\n  bottom: 10px;\n  left: 10px;\n  color: #fff;\n  margin-bottom: 0;\n}\n/* lazy images */\n.g-freebird-lazy {\n  display: block;\n  width: 100%;\n  height: auto;\n}\n.g-freebird-l"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 119557,
+      "context": "tory-meta .kicker-container {\n  margin-bottom: 12px;\n}\n/* Override the moving sharetools on mobile */\n.story.theme-main .story-header .story-meta .kicker-container .sharetools {\n  position: relative;\n  float: right;\n  /*right: 0px;*/\n  bottom: auto;\n  left: auto;\n  width: auto;\n  margin-top: -6px;\n  clear: none;\n}\n/* Maintain the proper space with the section name a"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 120859,
+      "context": "-bottom: 7px;\n}\n.ad.top-ad {\n  border: none;\n  margin-left: auto;\n  margin-right: auto;\n}\n/* slideshow */\n.g-item.g-slideshow {\n  margin-bottom: 25px;\n}\n.g-slideshow-container {\n  position: relative;\n  margin-bottom: 10px;\n  overflow: hidden;\n  margin: 0 auto;\n}\n.g-slideshow-container img {\n  width: 100%;\n}\n.g-slideshow-slide {\n  position: absolute;\n  width: 100%;\n "
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 121011,
+      "context": "\n.g-slideshow-container {\n  position: relative;\n  margin-bottom: 10px;\n  overflow: hidden;\n  margin: 0 auto;\n}\n.g-slideshow-container img {\n  width: 100%;\n}\n.g-slideshow-slide {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  background-color: #fff;\n}\n.g-slideshow-placholder {\n  opacity: 0;\n  z-index: -1;\n  pointer-events: none;\n}\n.g-slide-fade {\n  opacity: 0"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 121782,
+      "context": "  text-align: center;\n  margin: 10px 0 8px;\n}\n.g-slideshow-slide .g-text {\n  font-family: \"nyt-franklin\", arial, sans-serif;\n  text-align: center;\n}\n.g-text-box {\n  width: auto;\n  position: absolute;\n  top: 0px;\n  right: 0px;\n  color: #fff;\n  text-shadow: 1px 1px 8px #000;\n}\n.g-text-box .g-text {\n  background-color: rgba(0, 0, 0, 0.3);\n  padding: 5px 7px;\n}\n/* Cente"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 124841,
+      "context": ".story-meta .kicker {\n  margin-bottom: 24px;\n}\n\n/* Override the moving sharetools on mobile */\n.story.theme-interactive .story-header .story-meta .kicker-container .sharetools {\n  position: relative;\n  left: auto;\n  bottom: auto;\n  width: auto;\n  margin-top: -6px;\n  float: right;\n  clear: none;\n}\n\n/* Maintain the proper space with the section name and kicker next to"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 126524,
+      "context": "argin-left: 28px;\n}\n\n.viewport-medium-30 .page-footer nav.last-nav {\n  float: none;\n}\n\n.viewport-medium-30 .page-footer nav.last-nav ul {\n  margin-left: 239px;\n}\n*/\n\n.abs-fill {\n  position: absolute;\n  top: 0;\n  bottom: 0;\n  left: 0;\n  right: 0;\n  width: 100%;\n  min-height: 100%;\n  height: 100%;\n}\n.abs-center {\n  position: absolute;\n  top: 50%;\n  bottom: auto;\n  tra"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 126659,
+      "context": " {\n  margin-left: 239px;\n}\n*/\n\n.abs-fill {\n  position: absolute;\n  top: 0;\n  bottom: 0;\n  left: 0;\n  right: 0;\n  width: 100%;\n  min-height: 100%;\n  height: 100%;\n}\n.abs-center {\n  position: absolute;\n  top: 50%;\n  bottom: auto;\n  transform: translateY(-50%);\n}\n.unselectable {\n  -webkit-user-select: none;\n  -moz-user-select: none;\n  -ms-user-select: none;\n  user-sele"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 127438,
+      "context": "tch\">\n  Label\n  <input type=\"checkbox\">\n  <span></span>\n</div>\n*/\n/* The switch - the box around the slider */\n/* The switch - the box around the slider */\n.ar-lifesize-button {\n  position: relative;\n  display: inline-block;\n  width: 60px;\n  height: calc(37px);\n  /* Hide default HTML checkbox */\n  /* The slider */\n}\n.ar-lifesize-button input {\n  display: none;\n}\n.ar"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 127654,
+      "context": "e-block;\n  width: 60px;\n  height: calc(37px);\n  /* Hide default HTML checkbox */\n  /* The slider */\n}\n.ar-lifesize-button input {\n  display: none;\n}\n.ar-lifesize-button > span {\n  position: absolute;\n  cursor: pointer;\n  top: 0;\n  left: 0;\n  right: 0;\n  bottom: 0;\n  border: solid 2px #ccc;\n  transition: .4s;\n  border-radius: 36px;\n}\n.ar-lifesize-button > span:before"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 127847,
+      "context": "olute;\n  cursor: pointer;\n  top: 0;\n  left: 0;\n  right: 0;\n  bottom: 0;\n  border: solid 2px #ccc;\n  transition: .4s;\n  border-radius: 36px;\n}\n.ar-lifesize-button > span:before {\n  position: absolute;\n  content: \"\";\n  height: calc(26px);\n  width: calc(26px);\n  left: calc(30px);\n  bottom: 2px;\n  background-color: white;\n  transition: .4s;\n  border-radius: 50%;\n}\n.ar-l"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 128592,
+      "context": " }\n}\n@keyframes ripple {\n  0% {\n    box-shadow: 0 0 0 0em rgba(255, 255, 255, 0.8);\n  }\n  100% {\n    box-shadow: 0 0 0 1em rgba(255, 255, 255, 0);\n  }\n}\n.g-ar {\n  height: 100vh;\n  position: relative;\n}\n.g-ar h3 {\n  color: #000000;\n  font-family: nyt-franklin;\n  font-weight: 700;\n  font-size: 22px;\n  line-height: 1.2;\n  text-align: center;\n  margin: 100px auto;\n  max"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 128956,
+      "context": " max-width: 80%;\n}\n.g-ar h2 {\n  width: 60%;\n  text-align: center;\n  margin: 100px auto 20px;\n  text-transform: uppercase;\n  font: 400 13px/28px nyt-franklin;\n}\n.g-ar .g-ar-box {\n  position: relative;\n  height: 100%;\n  transition: background .2s;\n}\n.g-ar .g-ar-box .ar-container {\n  background: rgba(0, 0, 0, 0.24);\n}\n.g-ar .g-ar-box.ar-current-moment .ar-container {\n "
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 129310,
+      "context": "-container {\n  background: rgba(0, 0, 0, 0);\n}\n.g-ar .g-ar-box.ar-current-moment .ar-container.g-supported {\n  background: rgba(0, 0, 0, 0.24);\n}\n.g-ar-interact,\n.ar-container {\n  position: relative;\n  top: 0;\n  left: 0;\n  right: 0;\n  bottom: 0;\n  transition: top .2s;\n  height: 100%;\n}\n.g-ar-box .ar-view {\n  color: #ffffff;\n  text-align: center;\n  min-height: 90vh;\n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 129547,
+      "context": "ttom: 0;\n  transition: top .2s;\n  height: 100%;\n}\n.g-ar-box .ar-view {\n  color: #ffffff;\n  text-align: center;\n  min-height: 90vh;\n  margin: 0px;\n  height: 100vh;\n  width: 100%;\n  position: relative;\n}\n.g-ar-box.ar-hide .ar-hotspot {\n  opacity: 0;\n}\n.g-ar-box svg {\n  overflow: visible;\n}\n.g-ar-box .g-button {\n  color: #ffffff;\n  background: #ffffff;\n  position: rela"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 129721,
+      "context": "0%;\n  position: relative;\n}\n.g-ar-box.ar-hide .ar-hotspot {\n  opacity: 0;\n}\n.g-ar-box svg {\n  overflow: visible;\n}\n.g-ar-box .g-button {\n  color: #ffffff;\n  background: #ffffff;\n  position: relative;\n  margin: 40px auto 20px;\n  width: 70%;\n  cursor: pointer;\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n  font-size: 1.1em;\n  line-height: 1.3;\n  font-wei"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 130049,
+      "context": "e: 1.1em;\n  line-height: 1.3;\n  font-weight: 700;\n  text-align: center;\n  border-radius: 4px;\n  padding: 20px 10px;\n  border: 1px solid #ffffff;\n}\n.g-ar-box .g-button.ar-reset {\n  position: relative;\n  margin: 20px auto 20px;\n  margin-top: calc(100vh - 15px);\n}\n.g-ar-box .g-button-sub {\n  font-size: 1em;\n  line-height: 1.2;\n  font-family: nyt-franklin, Arial, helvet"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 131523,
+      "context": "\n}\n.g-ar-box .ar-in-order-msg p {\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n}\n.g-ar-box .ar-in-order-msg span {\n  font-weight: bold;\n}\n.g-ar-box .ar-infostack {\n  position: absolute;\n  width: 100%;\n  bottom: 10%;\n}\n.g-ar-box .ar-skip-continue {\n  color: #ffffff;\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n  font-weight: 300;\n  font-si"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 131723,
+      "context": "  width: 100%;\n  bottom: 10%;\n}\n.g-ar-box .ar-skip-continue {\n  color: #ffffff;\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n  font-weight: 300;\n  font-size: 14px;\n  position: absolute;\n  text-align: center;\n  bottom: 5%;\n  width: 95%;\n  left: 0%;\n  right: 0%;\n  margin-left: auto;\n  margin-right: auto;\n  letter-spacing: .12em;\n  z-index: 200;\n}\n.g-ar-b"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 131947,
+      "context": "bottom: 5%;\n  width: 95%;\n  left: 0%;\n  right: 0%;\n  margin-left: auto;\n  margin-right: auto;\n  letter-spacing: .12em;\n  z-index: 200;\n}\n.g-ar-box .ar-down {\n  padding-top: 5px;\n  position: relative;\n  opacity: 1;\n  margin: 0 auto;\n  width: 24px;\n  height: 24px;\n  background: url('https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/ui/dn_arrow.png') no-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 132188,
+      "context": "24px;\n  height: 24px;\n  background: url('https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/ui/dn_arrow.png') no-repeat center;\n  background-size: 12px;\n  background-position-y: 14px;\n}\n.g-ar-box .ar-down .ar-down-bg {\n  pointer-events: none;\n}\n.g-ar-box .ar-down .ar-down-bg svg {\n  opacity: 0;\n  fill: #f7f7f7;\n}\n.g-ar-box .ar-find {\n  width: 100%;\n  h"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 132411,
+      "context": "down-bg {\n  pointer-events: none;\n}\n.g-ar-box .ar-down .ar-down-bg svg {\n  opacity: 0;\n  fill: #f7f7f7;\n}\n.g-ar-box .ar-find {\n  width: 100%;\n  height: 66%;\n  margin: 10px auto;\n  position: absolute;\n  top: 5%;\n  overflow: visible;\n  pointer-events: none;\n}\n.g-ar-box .ar-info-msg {\n  position: absolute;\n  top: 5%;\n  opacity: 1;\n  width: 80%;\n  left: 5%;\n  font-famil"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 132516,
+      "context": "\n.g-ar-box .ar-find {\n  width: 100%;\n  height: 66%;\n  margin: 10px auto;\n  position: absolute;\n  top: 5%;\n  overflow: visible;\n  pointer-events: none;\n}\n.g-ar-box .ar-info-msg {\n  position: absolute;\n  top: 5%;\n  opacity: 1;\n  width: 80%;\n  left: 5%;\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n  font-size: .9em;\n  font-weight: 700;\n  padding: 15px 20p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 132950,
+      "context": "\n  transition: opacity .4s;\n  border-radius: 4px;\n  background: rgba(0, 0, 0, 0.2);\n  opacity: 0;\n}\n.g-ar-box .ar-info-msg.ar-show-info {\n  opacity: 1;\n}\n.g-ar-box .ar-hotspot {\n  position: absolute;\n  bottom: 15%;\n  opacity: 1;\n  width: 80%;\n  max-width: 500px;\n  left: 0%;\n  right: 0%;\n  margin-left: auto;\n  margin-right: auto;\n  font-family: nyt-franklin, Arial, h"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 133480,
+      "context": "opacity .4s;\n  border-radius: 4px;\n  background: rgba(0, 0, 0, 0.2);\n}\n.g-ar-box .ar-hotspot.ar-hide-hs {\n  opacity: 0;\n}\n.ar-msg {\n  width: 100%;\n  max-width: calc(100% - 2em);\n  position: absolute;\n  margin: 20px;\n  bottom: 14%;\n  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);\n}\n.ar-msg h2 {\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n  font-weight: 7"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 134534,
+      "context": "in-prompt {\n  opacity: 1;\n  transition: opacity 1s;\n}\n.ar-msg .ar-leadin-prompt.ar-hide {\n  opacity: 0;\n}\n.ar-notify {\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n  position: absolute;\n  width: 100%;\n  height: calc(32px);\n  font-size: 12px;\n  background-color: #4a89e6;\n  top: 0px;\n  left: 0px;\n  display: none;\n}\n.ar-notify span {\n  font-weight: bold;\n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 134855,
+      "context": "none;\n}\n.ar-notify span {\n  font-weight: bold;\n}\n.ar-notify.ar-show {\n  display: block;\n  opacity: 0;\n  animation: fadeOut 15s;\n}\n.ar-notify .ar-notify-msg {\n  text-align: left;\n  position: relative;\n  width: calc(68%);\n  margin: 20px;\n}\n.ar-progress {\n  width: calc(100% - 200px);\n  margin: auto;\n  position: absolute;\n  top: 50%;\n  transfrom: translateY(-50%);\n  lef"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 134975,
+      "context": "ut 15s;\n}\n.ar-notify .ar-notify-msg {\n  text-align: left;\n  position: relative;\n  width: calc(68%);\n  margin: 20px;\n}\n.ar-progress {\n  width: calc(100% - 200px);\n  margin: auto;\n  position: absolute;\n  top: 50%;\n  transfrom: translateY(-50%);\n  left: 0px;\n  right: 0px;\n  bottom: auto;\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n  font-weight: 100;\n  f"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 135661,
+      "context": "ogress {\n  display: none;\n}\n.ar-progress.show {\n  opacity: 1;\n}\n.ar-progress .ar-progress-container {\n  width: 0px;\n  height: 10px;\n  background-color: rbga(255, 255, 255, 0.9);\n  position: absolute;\n  top: 0;\n  bottom: 0;\n  background-image: linear-gradient(-45deg, rgba(150, 150, 150, 0.5) 25%, rgba(255, 255, 255, 0.5) 25%, rgba(255, 255, 255, 0.5) 50%, rgba(150, 1"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 136110,
+      "context": "ba(255, 255, 255, 0.5));\n  background-repeat: repeat-x;\n  background-size: 20px 20px;\n  animation: candystripe 1s linear infinite;\n}\n@keyframes candystripe {\n  to {\n    background-position: 20px 0;\n  }\n}\n.ar-indicator {\n  opacity: .1;\n  transition: opacity .2s;\n  position: absolute;\n  top: 20px;\n  left: 20px;\n  font-family: nyt-franklin, Arial, helvetica, sans-serif"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 136194,
+      "context": ";\n  animation: candystripe 1s linear infinite;\n}\n@keyframes candystripe {\n  to {\n    background-position: 20px 0;\n  }\n}\n.ar-indicator {\n  opacity: .1;\n  transition: opacity .2s;\n  position: absolute;\n  top: 20px;\n  left: 20px;\n  font-family: nyt-franklin, Arial, helvetica, sans-serif;\n  font-weight: 700;\n  font-size: 12px;\n  border: 0px solid #ffffff;\n  overflow: vi"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 136620,
+      "context": "ground-color: #d3c300;\n}\n.ar-indicator.ar-status-ar .ar-inner {\n  background-color: unset;\n}\n.ar-lifesize-button {\n  opacity: .1;\n  transition: opacity .2s;\n  overflow: visible;\n  position: absolute;\n  top: 20px;\n  right: 28px;\n}\n.ar-lifesize-button svg {\n  width: 60px;\n}\n.ar-lifesize-button .g-circle-toggle {\n  transform: translateX(-24px);\n  transition: transform "
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 137775,
+      "context": "ze #person-small-white {\n  opacity: 1;\n}\n.ar-current-moment .ar-indicator {\n  opacity: 1;\n}\n.ar-current-moment .ar-lifesize-button {\n  opacity: 1;\n}\n.g-escape-indicator-screen {\n  position: fixed;\n  top: 0;\n  bottom: 0;\n  left: 0;\n  right: 0;\n  pointer-events: none;\n}\n.g-escape-indicator-screen .g-escape-indicator {\n  position: absolute;\n}\n.ar-container.g-unsupporte"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 137915,
+      "context": "ty: 1;\n}\n.g-escape-indicator-screen {\n  position: fixed;\n  top: 0;\n  bottom: 0;\n  left: 0;\n  right: 0;\n  pointer-events: none;\n}\n.g-escape-indicator-screen .g-escape-indicator {\n  position: absolute;\n}\n.ar-container.g-unsupported h3 {\n  display: block;\n  padding-top: 60px;\n}\n.ar-container.g-unsupported .g-button {\n  color: #333;\n  color: #ffffff;\n  background: rgba("
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 138826,
+      "context": "ar-interact,\n  .g-ar-contents {\n    height: 100%;\n  }\n  .ar-msg {\n    bottom: 15%;\n  }\n  .ar-skip-continue {\n    bottom: 3%;\n  }\n}\n#g-backdrop {\n  margin: 0;\n  overflow: hidden;\n  position: fixed;\n  top: 0px;\n  left: 0px;\n  right: 0px;\n  bottom: 0px;\n  min-width: 100%;\n  min-height: 100vh;\n  -webkit-user-select: none;\n  -moz-user-select: none;\n   -ms-user-select: no"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 139402,
+      "context": " 1s ease-in;\n}\n.g-fake-camera .g-fake-camera-inner canvas {\n  min-height: 100vh;\n}\n.g-fake-camera.g-hidden {\n  opacity: 0;\n}\n.g-ar {\n  padding-top: 2rem;\n  padding-bottom: 4rem;\n  position: relative;\n}\n.g-ar .g-ar-contents {\n  position: relative;\n}\n.g-ar .g-ar-leadin {\n  font-family: nyt-franklin;\n  line-height: 1;\n  max-width: 90%;\n  margin: 0 auto;\n  text-align: c"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 139449,
+      "context": "ner canvas {\n  min-height: 100vh;\n}\n.g-fake-camera.g-hidden {\n  opacity: 0;\n}\n.g-ar {\n  padding-top: 2rem;\n  padding-bottom: 4rem;\n  position: relative;\n}\n.g-ar .g-ar-contents {\n  position: relative;\n}\n.g-ar .g-ar-leadin {\n  font-family: nyt-franklin;\n  line-height: 1;\n  max-width: 90%;\n  margin: 0 auto;\n  text-align: center;\n}\n.g-ar .g-ar-leadin.g-name {\n  font-siz"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 140292,
+      "context": " 442px;\n}\n.viewport-medium-10 .g-ad.g-sponsor-ad {\n  min-height: 322px;\n}\n.ar-spacer {\n  height: 100vh;\n}\nhtml.g-framing-mode .g-ar-box:before {\n  content: \"\";\n  display: block;\n  position: absolute;\n  top: 0;\n  left: 0;\n  right: 0;\n  width: 100%;\n  border-top: 1px dashed #ffffff;\n  opacity: .4;\n  margin: auto;\n}\nhtml.g-framing-mode .g-ar-box:after {\n  content: \"\";\n"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 140500,
+      "context": ";\n  left: 0;\n  right: 0;\n  width: 100%;\n  border-top: 1px dashed #ffffff;\n  opacity: .4;\n  margin: auto;\n}\nhtml.g-framing-mode .g-ar-box:after {\n  content: \"\";\n  display: block;\n  position: absolute;\n  bottom: 0;\n  left: 0;\n  right: 0;\n  width: 100%;\n  border-bottom: 1px dashed #ffffff;\n  opacity: .4;\n  margin: auto;\n}\nhtml.g-framing-mode .g-ar-box .ar-bracket {\n  p"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 140687,
+      "context": "n: absolute;\n  bottom: 0;\n  left: 0;\n  right: 0;\n  width: 100%;\n  border-bottom: 1px dashed #ffffff;\n  opacity: .4;\n  margin: auto;\n}\nhtml.g-framing-mode .g-ar-box .ar-bracket {\n  position: absolute;\n  width: 20px;\n  height: 20px;\n  border: 4px solid #ffffff;\n  opacity: .6;\n  transition: opacity .4s;\n}\nhtml.g-framing-mode .g-ar-box .ar-bracket.ar-bracket-tl {\n  top:"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 141725,
+      "context": "r-box.ar-current-moment:before {\n  opacity: 0;\n}\nhtml.g-framing-mode .g-ar-box.ar-current-moment:after {\n  opacity: 0;\n}\nbody.webgl {\n  height: 100% !important;\n}\n.shell.webgl {\n  position: absolute;\n  height: 100%;\n  overflow: auto !important;\n  -webkit-overflow-scrolling: touch !important;\n}\n.g-webgl-window-content {\n  visibility: hidden;\n  max-height: 50vh;\n}\n.g-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 141934,
+      "context": " 100%;\n  overflow: auto !important;\n  -webkit-overflow-scrolling: touch !important;\n}\n.g-webgl-window-content {\n  visibility: hidden;\n  max-height: 50vh;\n}\n.g-webgl-background {\n  position: fixed;\n  top: 0;\n  left: 0;\n  height: 100vh;\n  width: 100vw;\n  z-index: -1;\n  background-color: transparent;\n  opacity: 0;\n  overflow: hidden;\n}\n#g-backdrop-fallback {\n  pointer-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 142185,
+      "context": "  z-index: -1;\n  background-color: transparent;\n  opacity: 0;\n  overflow: hidden;\n}\n#g-backdrop-fallback {\n  pointer-events: none;\n  margin: 0;\n  opacity: 0;\n  overflow: hidden;\n  position: fixed;\n  top: 0px;\n  left: 0px;\n  right: 0px;\n  bottom: 0px;\n  min-width: 100%;\n  min-height: 100vh;\n  -webkit-user-select: none;\n  -moz-user-select: none;\n   -ms-user-select: no"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 142497,
+      "context": ": none;\n  -moz-user-select: none;\n   -ms-user-select: none;\n       user-select: none;\n  background-color: #ffffff;\n}\n#g-backdrop-fallback.hide {\n  opacity: 0;\n}\n.g-webgl-slide {\n  position: relative;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n}\n@media (max-width: 767px) {\n  .g-webgl-slide {\n    margin-left: a"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 143082,
+      "context": "lide-text-annotation {\n  background: rgba(255, 255, 255, 0.65);\n  color: #000;\n  width: calc(100% - 60px);\n  text-align: left;\n  max-width: 220px;\n}\n.g-slide-text-athlete-name {\n  position: absolute;\n  top: 50%;\n  color: #333333;\n  font: 500 31px/22px nyt-franklin;\n  width: 100%;\n  margin: auto;\n  letter-spacing: 0.05em;\n  left: 0;\n  -webkit-font-smoothing: antialia"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 143593,
+      "context": "th: 100%;\n  margin: auto;\n  left: 0;\n  letter-spacing: 0.02em;\n  -webkit-font-smoothing: antialiased;\n}\n.g-slide-text-athlete-description span,\n.g-slide-text-athlete-name span {\n  position: relative;\n  top: 3px;\n  padding-left: 30px;\n}\n.viewport-medium .g-slide-text-athlete-description span,\n.viewport-medium .g-slide-text-athlete-name span {\n  padding-left: 0;\n}\n.g-"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 144042,
+      "context": "lin;\n  top: 64px;\n  letter-spacing: 0.05em;\n  color: #333333;\n}\n.viewport-medium .g-slide-text-athlete-description {\n  font-size: 22px;\n  top: 87px;\n}\n.g-slide-text-annotation {\n  position: absolute;\n  bottom: 87%;\n  padding: 30px;\n  color: #333333;\n  font-family: \"nyt-franklin\", arial, helvetica, sans-serif;\n  font-size: 17px;\n  line-height: 23px;\n  border-radius: "
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 144360,
+      "context": "size: 17px;\n  line-height: 23px;\n  border-radius: 3px;\n}\n.g-slide-text-annotation strong {\n  display: block;\n  font-size: 0.9em;\n  text-transform: uppercase;\n}\n.g-webgl-window {\n  position: relative;\n  display: none;\n  padding-top: 60vh;\n  padding-bottom: 70vh;\n}\n.g-webgl-loader {\n  width: 100vw;\n  height: 100%;\n  opacity: 0;\n}\n.g-webgl-loader .g-webgl-loader-text {"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 144631,
+      "context": "l-loader {\n  width: 100vw;\n  height: 100%;\n  opacity: 0;\n}\n.g-webgl-loader .g-webgl-loader-text {\n  font: 500 17px/22px nyt-franklin;\n  letter-spacing: 0.05em;\n  color: #333333;\n  position: fixed;\n  text-align: left;\n  height: 20px;\n  width: 100px;\n  margin-left: calc(50% - 31px);\n  top: calc(50%);\n}\n.g-webgl-fake-camera {\n  position: fixed;\n  top: 0;\n  left: 0;\n  w"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 144778,
+      "context": "ing: 0.05em;\n  color: #333333;\n  position: fixed;\n  text-align: left;\n  height: 20px;\n  width: 100px;\n  margin-left: calc(50% - 31px);\n  top: calc(50%);\n}\n.g-webgl-fake-camera {\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100vw;\n  height: 100vh;\n  z-index: -1;\n}\n.g-webgl-progress-indicator {\n  position: fixed;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 144898,
+      "context": "c(50% - 31px);\n  top: calc(50%);\n}\n.g-webgl-fake-camera {\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100vw;\n  height: 100vh;\n  z-index: -1;\n}\n.g-webgl-progress-indicator {\n  position: fixed;\n  display: -ms-flexbox;\n  display: flex;\n  -ms-flex-direction: column;\n      flex-direction: column;\n  width: 10px;\n  height: 10vh;\n  right: 10px;\n  top: 45vh;\n  backgroun"
+    },
+    {
+      "source": "page_html",
+      "keyword": "position",
+      "index": 145668,
+      "context": "opacity: .4;\n  height: 6px;\n  width: 6px;\n  border-radius: 3px;\n  background-color: #cccccc;\n}\n.g-slide-text-annotation {\n  left: 0;\n  pointer-events: none;\n}\n.g-slide-hotspot {\n  position: relative;\n  height: 100vh;\n  width: 100%;\n  top: -20%;\n}\n.g-doc {\n  display: block;\n}\n.g-sections {\n  display: block;\n}\n.g-unsupported-msg p.open-in-app-button-oops {\n  color: #f"
+    },
+    {
+      "source": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_GoldHands/GoldHands-env.json",
+      "keyword": "position",
+      "index": 232,
+      "context": "\",\n\t\t\"generator\": \"Object3D.toJSON\"\n\t},\n\t\"geometries\": [\n\t\t{\n\t\t\t\"uuid\": \"AAF76BC1-F78A-415B-A242-8AAFB333A58A\",\n\t\t\t\"type\": \"BufferGeometry\",\n\t\t\t\"data\": {\n\t\t\t\t\"attributes\": {\n\t\t\t\t\t\"position\": {\n\t\t\t\t\t\t\"itemSize\": 3,\n\t\t\t\t\t\t\"type\": \"Float32Array\",\n\t\t\t\t\t\t\"array\": [1.706843,0,1.706843,1.706843,0,-1.706843,-1.706843,0,1.706843,-1.706843,0,1.706843,1.706843,0,-1.706843,-1.7"
+    },
+    {
+      "source": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_AshesToAshes/AshesToAshes-env.json",
+      "keyword": "position",
+      "index": 232,
+      "context": "\",\n\t\t\"generator\": \"Object3D.toJSON\"\n\t},\n\t\"geometries\": [\n\t\t{\n\t\t\t\"uuid\": \"441E6DFC-B410-4C21-A004-3DEFCF7E5347\",\n\t\t\t\"type\": \"BufferGeometry\",\n\t\t\t\"data\": {\n\t\t\t\t\"attributes\": {\n\t\t\t\t\t\"position\": {\n\t\t\t\t\t\t\"itemSize\": 3,\n\t\t\t\t\t\t\"type\": \"Float32Array\",\n\t\t\t\t\t\t\"array\": [-1.719664,0,1.719664,1.719664,0,1.719664,1.719664,0,-1.719664,-1.719664,0,1.719664,1.719664,0,-1.719664,-1.7"
+    },
+    {
+      "source": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_JumpSuit/JumpSuit-env.json",
+      "keyword": "position",
+      "index": 232,
+      "context": "\",\n\t\t\"generator\": \"Object3D.toJSON\"\n\t},\n\t\"geometries\": [\n\t\t{\n\t\t\t\"uuid\": \"C66FA4F3-1EE8-47CB-B649-E5D93EAFE870\",\n\t\t\t\"type\": \"BufferGeometry\",\n\t\t\t\"data\": {\n\t\t\t\t\"attributes\": {\n\t\t\t\t\t\"position\": {\n\t\t\t\t\t\t\"itemSize\": 3,\n\t\t\t\t\t\t\"type\": \"Float32Array\",\n\t\t\t\t\t\t\"array\": [2.553309,0,2.553309,2.553309,0,-2.553309,-2.553309,0,2.553309,-2.553309,0,2.553309,2.553309,0,-2.553309,-2.5"
+    },
+    {
+      "source": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_TokyoPop/TokyoPop-env.json",
+      "keyword": "position",
+      "index": 232,
+      "context": "\",\n\t\t\"generator\": \"Object3D.toJSON\"\n\t},\n\t\"geometries\": [\n\t\t{\n\t\t\t\"uuid\": \"85F15641-529F-40D6-977F-BCE18A981ACB\",\n\t\t\t\"type\": \"BufferGeometry\",\n\t\t\t\"data\": {\n\t\t\t\t\"attributes\": {\n\t\t\t\t\t\"position\": {\n\t\t\t\t\t\t\"itemSize\": 3,\n\t\t\t\t\t\t\"type\": \"Float32Array\",\n\t\t\t\t\t\t\"array\": [-1.721694,0,-0.410856,-0.473625,0,1.784463,0.473625,0,-1.658926,0.473625,0,-1.658926,-0.473625,0,1.784463,1."
+    }
+  ],
+  "json_candidates": [
+    {
+      "source": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_GoldHands/GoldHands-env.json",
+      "path": "geometries.0.data.attributes.position",
+      "key": "position",
+      "value_preview": "{\"itemSize\":3,\"type\":\"Float32Array\",\"array\":[1.706843,0,1.706843,1.706843,0,-1.706843,-1.706843,0,1.706843,-1.706843,0,1.706843,1.706843,0,-1.706843,-1.706843,0,-1.706843],\"normalized\":false}"
+    },
+    {
+      "source": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_AshesToAshes/AshesToAshes-env.json",
+      "path": "geometries.0.data.attributes.position",
+      "key": "position",
+      "value_preview": "{\"itemSize\":3,\"type\":\"Float32Array\",\"array\":[-1.719664,0,1.719664,1.719664,0,1.719664,1.719664,0,-1.719664,-1.719664,0,1.719664,1.719664,0,-1.719664,-1.719664,0,-1.719664],\"normalized\":false}"
+    },
+    {
+      "source": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_JumpSuit/JumpSuit-env.json",
+      "path": "geometries.0.data.attributes.position",
+      "key": "position",
+      "value_preview": "{\"itemSize\":3,\"type\":\"Float32Array\",\"array\":[2.553309,0,2.553309,2.553309,0,-2.553309,-2.553309,0,2.553309,-2.553309,0,2.553309,2.553309,0,-2.553309,-2.553309,0,-2.553309],\"normalized\":false}"
+    },
+    {
+      "source": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_TokyoPop/TokyoPop-env.json",
+      "path": "geometries.0.data.attributes.position",
+      "key": "position",
+      "value_preview": "{\"itemSize\":3,\"type\":\"Float32Array\",\"array\":[-1.721694,0,-0.410856,-0.473625,0,1.784463,0.473625,0,-1.658926,0.473625,0,-1.658926,-0.473625,0,1.784463,1.721694,0,0.536393],\"normalized\":false}"
+    }
+  ],
+  "notes": [
+    "These are candidates for research review, not a guaranteed complete story schema."
+  ]
+}

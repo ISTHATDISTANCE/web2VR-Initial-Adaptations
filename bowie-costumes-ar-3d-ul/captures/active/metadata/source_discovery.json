@@ -1,0 +1,774 @@
+{
+  "input_file": "/Users/lutao/Desktop/web2vr_4/nyt_asset_discovery_bowie-costumes-ar-3d-ul.json",
+  "output_root": "/Users/lutao/Desktop/web2vr_4/bowie-costumes-ar-3d-ul_20260609T021906Z",
+  "story_url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html",
+  "filter_profile": "adaptation",
+  "story_prefixes": [],
+  "timestamp": "2026-06-09T02:19:23.980Z",
+  "collector_tool": "nyt-console-collector",
+  "collector_version": "1.0.0",
+  "candidates": [
+    {
+      "url": "http://www.nytimes.com/newsgraphics/2018/03/20/bowie-ar-redirect/index-ul.html",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.814Z"
+    },
+    {
+      "url": "https://int.nyt.com/data/videotape/finished/2018/03/bowie/ashes_latest-900w.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "css"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.809Z"
+    },
+    {
+      "url": "https://int.nyt.com/data/videotape/finished/2018/03/bowie/ashes_latest-vert-640w.jpg",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.814Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-05AV/visual-bowie-slide-05AV-blog480-v4.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.809Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-2X37/visual-bowie-slide-2X37-blog480-v6.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.809Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-A6U6/visual-bowie-slide-A6U6-blog480-v5.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.809Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-FNA1/visual-bowie-slide-FNA1-blog480-v3.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.809Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-KP2M/visual-bowie-slide-KP2M-blog480-v4.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.809Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-LTVZ/visual-bowie-slide-LTVZ-blog480-v2.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.809Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-MYQX/visual-bowie-slide-MYQX-blog480-v3.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-QRAC/visual-bowie-slide-QRAC-blog480-v3.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-SUWA/visual-bowie-slide-SUWA-blog480-v3.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-VVPJ/visual-bowie-slide-VVPJ-blog480-v4.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-X6KB/visual-bowie-slide-X6KB-blog480-v3.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-XGA3/visual-bowie-slide-XGA3-blog480-v2.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/14/arts/00bowie-jumpsuit1/00bowie-jumpsuit1-blog480-v3.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/14/arts/00bowie-jumpsuit2/00bowie-jumpsuit2-blog480-v2.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/22/arts/design/bowie-costumes-ar-3d-ul-1521581553549/bowie-costumes-ar-3d-ul-1521581553549-facebookJumbo-v2.jpg?year=2018&h=550&w=1050&s=e0eeba04ffb2ac7a27e935358128eba60ab3683ef8c6ecac04a3b31b42406531&k=ZQJBKqZ0VN",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/22/arts/design/bowie-costumes-ar-3d-ul-1521581553549/bowie-costumes-ar-3d-ul-1521581553549-superJumbo-v4.jpg",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.811Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/22/arts/design/bowie-costumes-ar-3d-ul-1521581553549/bowie-costumes-ar-3d-ul-1521581553549-videoSixteenByNineJumbo1600-v2.jpg",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.811Z"
+    },
+    {
+      "url": "https://static01.nyt.com/images/2018/03/22/arts/design/bowie-costumes-ar-3d-ul-1521581553549/bowie-costumes-ar-3d-ul-1521581553549-videoSixteenByNineJumbo1600-v2.jpg?year=2018&h=900&w=1600&s=8018234d8c6d0f65afceff3611ab5d6956f22e29218d244660a9952c3224592e&k=ZQJBKqZ0VN&tw=1",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_AshesToAshes/AshesToAshes-env.json",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_AshesToAshes/AshesToAshes.glb",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_GoldHands/GoldHands-env.json",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_GoldHands/GoldHands.glb",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_JumpSuit/JumpSuit-env.json",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_JumpSuit/JumpSuit.glb",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_TokyoPop/TokyoPop-env.json",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_TokyoPop/TokyoPop.glb",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/img/faq-new-wireframe-thumb.png",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/img/honor-box-thumb.jpg",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "DOM asset reference",
+        "absolute URL in text",
+        "img"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/ui/dn_arrow.png",
+      "source_types": [
+        "html_reference",
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text",
+        "css"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://www.nytimes.com/2016/01/12/arts/music/david-bowie-dies-at-69.html",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.814Z"
+    },
+    {
+      "url": "https://www.nytimes.com/adx/bin/adxrun.html?jsonp=processAdx&page=www.nytimes.com%2Finteractive%2Fyr%2Fmo%2Fday%2Farts%2Fdesign%2Fbowie-costumes-ar-3d-ul.html&positions=Inv1%2CInv2%2CInv3%2Cab1%2Cab2%2Cab3%2Cprop1%2Cprop2%2CAnchor%2CBar1%2CADX_CLIENTSIDE&autoconfirm=0&v=3&cpp=0&attributes=nyt5&keywords=Bowie%2C+David%2CAugmented+Reality+(Computers)%2CCostumes%2CBrooklyn+Museum&secureClientside=1",
+      "source_types": [
+        "network_request"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "xmlhttprequest"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.810Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/02/27/arts/music/david-bowie-is-brooklyn-museum-exhibit.html",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.814Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/_AshesToAshes/AshesToAshes.glb",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.811Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/_GoldHands/GoldHands.glb",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.811Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/_JumpSuit/JumpSuit.glb",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.811Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/_TokyoPop/TokyoPop.glb",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "quoted asset-like path"
+      ],
+      "adaptation_relevance": "core_story",
+      "story_prefix_match": "",
+      "matched_rule": "model_asset_extension",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.811Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html",
+      "source_types": [
+        "html_reference",
+        "inline_script_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 0,
+      "discovered_at": "2026-06-09T02:19:06.811Z"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html?forceFallbackMode=1",
+      "source_types": [
+        "html_reference"
+      ],
+      "base_urls": [
+        "https://www.nytimes.com/newsgraphics/2018/03/20/bowie-ar-redirect/index-ul.html"
+      ],
+      "notes": [
+        "absolute URL in text"
+      ],
+      "adaptation_relevance": "supporting_story",
+      "story_prefix_match": "",
+      "matched_rule": "story_slug_token",
+      "discovery_depth": 1,
+      "discovered_at": "2026-06-09T02:19:21.395Z"
+    }
+  ],
+  "notes": [
+    "Collected from the browser page context without reading cookies, localStorage, sessionStorage, credentials, or private browser state.",
+    "Run NYTAssetCollector.export() again after scrolling if the story lazy-loads more assets."
+  ]
+}

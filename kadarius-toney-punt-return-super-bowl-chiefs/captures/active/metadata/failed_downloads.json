@@ -1,0 +1,123 @@
+[
+  {
+    "asset_url": "https://static01.nytimes.com/models/monkey.glb",
+    "source_types": [
+      "data_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 1,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/build/js/app.html",
+    "source_types": [
+      "script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 1,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/sprite-desktop.jpg",
+    "source_types": [
+      "inferred"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 1,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2023-02-10-super-bowl/1f3f0bbdf5b86ff89126a4291fb1c9d4a6d126ef/_assets/sprite-mobile.jpg",
+    "source_types": [
+      "inferred"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 1,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/2026/02/10/arts/music/bad-bunny-super-bowl-show-everyday-people.html",
+    "source_types": [
+      "html_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 403,
+    "message": "HTTP 403 Forbidden",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/2026/02/11/arts/television/mike-tirico-nbc-super-bowl-winter-olympics.html",
+    "source_types": [
+      "html_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 403,
+    "message": "HTTP 403 Forbidden",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "unexpected_html_or_block_page",
+    "discovery_depth": 0,
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/u002F/u002Fwww.nytimes.com/u002Finteractive/u002F2023/u002F02/u002F13/u002Fsports/u002Ffootball/u002Fkadarius-toney-punt-return-super-bowl-chiefs.html",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/u002Finteractive/u002F2023/u002F02/u002F13/u002Fsports/u002Ffootball/u002Fkadarius-toney-punt-return-super-bowl-chiefs.html",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  }
+]

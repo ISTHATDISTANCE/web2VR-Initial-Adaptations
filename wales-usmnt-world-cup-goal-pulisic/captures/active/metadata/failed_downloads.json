@@ -1,0 +1,244 @@
+[
+  {
+    "asset_url": "https://static01.nytimes.com/models/monkey.glb",
+    "source_types": [
+      "data_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 1,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/build/js/app.html",
+    "source_types": [
+      "script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 1,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/sprite-desktop.jpg",
+    "source_types": [
+      "inferred"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 1,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2022-11-18-2022-world-cup-usa-wales/d85b03438aa1bd14e751c349711c60d9e67ba14c/_assets/sprite-mobile.jpg",
+    "source_types": [
+      "inferred"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 1,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/2022/12/18/sports/soccer/mbappe-world-cup-france-loss.html",
+    "source_types": [
+      "html_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 403,
+    "message": "HTTP 403 Forbidden",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/2022/12/18/sports/soccer/messi-world-cup-win.html",
+    "source_types": [
+      "html_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 403,
+    "message": "HTTP 403 Forbidden",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/2022/12/18/sports/soccer/qatar-world-cup-host.html",
+    "source_types": [
+      "html_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 403,
+    "message": "HTTP 403 Forbidden",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/2026/05/18/world/europe/kylian-mbappe-national-rally-france.html",
+    "source_types": [
+      "html_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 403,
+    "message": "HTTP 403 Forbidden",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/2026/06/05/sports/cycling/bicycle-world-record-lael-wilcox-cycling.html",
+    "source_types": [
+      "html_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 403,
+    "message": "HTTP 403 Forbidden",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/2026/06/08/world/asia/pakistan-heat-wave.html",
+    "source_types": [
+      "html_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 403,
+    "message": "HTTP 403 Forbidden",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "unexpected_html_or_block_page",
+    "discovery_depth": 0,
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2026/06/08/world/americas/earthquake-tracker-cuba-gulf-mexico.html",
+    "source_types": [
+      "html_reference"
+    ],
+    "reason": "unexpected_html_or_block_page",
+    "discovery_depth": 0,
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/u002F/u002Fstatic01.nyt.com/u002Fimages/u002F2026/u002F04/u002F02/u002Fmultimedia/u002F00xp-world-ride-02/u002F00xp-world-ride-02-square640.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/u002F/u002Fstatic01.nyt.com/u002Fimages/u002F2026/u002F04/u002F02/u002Fmultimedia/u002F00xp-world-ride-02/u002F00xp-world-ride-02-verticalTwoByThree735.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/u002F/u002Fwww.nytimes.com/u002F2026/u002F05/u002F18/u002Fworld/u002Feurope/u002Fkylian-mbappe-national-rally-france.html",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/u002F/u002Fwww.nytimes.com/u002F2026/u002F06/u002F05/u002Fsports/u002Fcycling/u002Fbicycle-world-record-lael-wilcox-cycling.html",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/u002F/u002Fwww.nytimes.com/u002Finteractive/u002F2022/u002F11/u002F21/u002Fsports/u002Fworld-cup/u002Fwales-usmnt-world-cup-goal-pulisic.html",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/u002Finteractive/u002F2022/u002F11/u002F21/u002Fsports/u002Fworld-cup/u002Fwales-usmnt-world-cup-goal-pulisic.html",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  }
+]

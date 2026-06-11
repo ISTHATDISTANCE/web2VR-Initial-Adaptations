@@ -1,0 +1,1519 @@
+[
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:59.140Z",
+    "asset_url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-facebookJumbo-v2.jpg?year=2025&h=550&w=1050&s=a1480aedf33b7d8463f2636b034b0e8877977005d0236dbc45200dfbbfc18570&k=ZQJBKqZ0VN",
+    "final_url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-facebookJumbo-v2.jpg?year=2025&h=550&w=1050&s=a1480aedf33b7d8463f2636b034b0e8877977005d0236dbc45200dfbbfc18570&k=ZQJBKqZ0VN",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/textures/17migrations-still-facebookJumbo-v2-c48ca2e11944.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 112601,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.108Z",
+    "asset_url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-googleFourByThree-v2.jpg",
+    "final_url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-googleFourByThree-v2.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/textures/17migrations-still-googleFourByThree-v2-9ca28abde2bd.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 109500,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.560Z",
+    "asset_url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-mediumSquareAt3X-v2.jpg",
+    "final_url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-mediumSquareAt3X-v2.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/textures/17migrations-still-mediumSquareAt3X-v2-d89ef8f67127.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 952886,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:59.596Z",
+    "asset_url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-videoSixteenByNine3000-v2.jpg?year=2025&h=1687&w=3000&s=2785b6a2d2f39b5fcaaab37f556581086f934d60b844af25c60d0f3838749a8e&k=ZQJBKqZ0VN&tw=1",
+    "final_url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-videoSixteenByNine3000-v2.jpg?year=2025&h=1687&w=3000&s=2785b6a2d2f39b5fcaaab37f556581086f934d60b844af25c60d0f3838749a8e&k=ZQJBKqZ0VN&tw=1",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/textures/17migrations-still-videoSixteenByNine3000-v2-eb61f7915d76.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 906831,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:59.752Z",
+    "asset_url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-videoSixteenByNineJumbo1600-v2.jpg",
+    "final_url": "https://static01.nyt.com/images/2025/04/17/opinion/17migrations-still/17migrations-still-videoSixteenByNineJumbo1600-v2.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/textures/17migrations-still-videoSixteenByNineJumbo1600-v2-3c18ff146b58.jpg",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 332033,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:04.463Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/_big_assets/all.csv",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/_big_assets/all.csv",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/data/all-49f294fda013.csv",
+    "asset_type": "data",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 1,
+    "file_size": 38106049,
+    "notes": [
+      "absolute URL in text",
+      "content_type:text/csv"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.072Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/env.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/env.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/env-e09e470ff7fa.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 225,
+    "notes": [
+      "absolute URL in text",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.630Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/_page.CfgRNeA1.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/_page.CfgRNeA1.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/metadata/_page.CfgRNeA1-78ac79f3d7f6.css",
+    "asset_type": "style",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 6349,
+    "notes": [
+      "absolute URL in text",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.468Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/4.CfgRNeA1.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/4.CfgRNeA1.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/metadata/4.CfgRNeA1-0a2b7560e65d.css",
+    "asset_type": "style",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 6349,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "link",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.433Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.B-iKcjpj.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.B-iKcjpj.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/metadata/index.B-iKcjpj-d5487ced856a.css",
+    "asset_type": "style",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 1916,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "link",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.412Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.B41GPeSD.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.B41GPeSD.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/metadata/index.B41GPeSD-6417279da66f.css",
+    "asset_type": "style",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 1337,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "link",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.720Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.Bbw5YXSV.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.Bbw5YXSV.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/metadata/index.Bbw5YXSV-5e422ea55fb1.css",
+    "asset_type": "style",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 221347,
+    "notes": [
+      "absolute URL in text",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.539Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.BKKPBSbi.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.BKKPBSbi.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/metadata/index.BKKPBSbi-e08ce5f7960e.css",
+    "asset_type": "style",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 83,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "link",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.616Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.BtpjBdES.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.BtpjBdES.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/metadata/index.BtpjBdES-ee8010dfeec3.css",
+    "asset_type": "style",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 226847,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "link",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.539Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.COj1MjGo.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.COj1MjGo.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/metadata/index.COj1MjGo-4f683639b0f7.css",
+    "asset_type": "style",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 759,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "link",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.674Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.CQ6jc93R.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.CQ6jc93R.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/metadata/index.CQ6jc93R-2363f9c4024c.css",
+    "asset_type": "style",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 387,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "link",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.683Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.DCVpu505.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.DCVpu505.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/metadata/index.DCVpu505-1b6dcab84b3b.css",
+    "asset_type": "style",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 5501,
+    "notes": [
+      "absolute URL in text",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.677Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.DoCYvcLb.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.DoCYvcLb.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/metadata/index.DoCYvcLb-dc11419d23ed.css",
+    "asset_type": "style",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 27428,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "link",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.674Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.DwMvrgkR.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.DwMvrgkR.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/metadata/index.DwMvrgkR-c91bc12c3137.css",
+    "asset_type": "style",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 3199,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "link",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.740Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.iAItVDZ8.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/index.iAItVDZ8.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/metadata/index.iAItVDZ8-685298c24bb3.css",
+    "asset_type": "style",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 6994,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "link",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.737Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/world.K37dL5T-.css",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/assets/world.K37dL5T-.css",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/metadata/world.K37dL5T-bdd78852a9a8.css",
+    "asset_type": "style",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 104,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "link",
+      "content_type:text/css"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.737Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/ChevronDown.J4Ua_rbL.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/ChevronDown.J4Ua_rbL.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/ChevronDown.J4Ua_rbL-54b205cb5504.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 1312,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "script",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.817Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/dsv.XhNTmijJ.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/dsv.XhNTmijJ.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/dsv.XhNTmijJ-990c33f2eb28.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 2450,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "script",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.829Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.2tJVeTtm.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.2tJVeTtm.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/index.2tJVeTtm-9e3689be2cdf.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 2569,
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.782Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.B2z52PhD.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.B2z52PhD.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/index.B2z52PhD-b98aa05cb5af.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 27922,
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.787Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.B68IfM9s.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.B68IfM9s.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/index.B68IfM9s-c5a570e1cfa8.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 42950,
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.842Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.BND_9ZDn.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.BND_9ZDn.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/index.BND_9ZDn-39bf60ad1883.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 225475,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "other",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.889Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.BpoyUPpC.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.BpoyUPpC.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/index.BpoyUPpC-89391522367b.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 68530,
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.848Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.BWdTrwI7.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.BWdTrwI7.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/index.BWdTrwI7-7333869e594f.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 10174,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "script",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.898Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.Cc5ffzxY.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.Cc5ffzxY.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/index.Cc5ffzxY-c9ddfd176879.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 5815,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "script",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.911Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.CgCAH3Ar.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.CgCAH3Ar.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/index.CgCAH3Ar-64cfe40712f7.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 5552,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "script",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.888Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.CkoGrDkc.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.CkoGrDkc.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/index.CkoGrDkc-9362f87ecb59.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 34283,
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.914Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.Dc1LhpKy.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.Dc1LhpKy.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/index.Dc1LhpKy-3e40b6c319ee.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 214,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path",
+      "script",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.960Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.DMgr-XJd.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.DMgr-XJd.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/index.DMgr-XJd-854161a3e55c.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 11868,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "script",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.957Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.URqns744.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/index.URqns744.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/index.URqns744-ce5e380d460a.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 4695,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "other",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:53.964Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/preload-helper.BQ24v_F8.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/preload-helper.BQ24v_F8.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/preload-helper.BQ24v_F8-87a785f380a0.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 908,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "other",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.034Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/preprocess.45OTQqXJ.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/preprocess.45OTQqXJ.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/preprocess.45OTQqXJ-f4b83b527ffe.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 2683,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path",
+      "script",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.022Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/scheduler.CWxVNxnO.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/scheduler.CWxVNxnO.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/scheduler.CWxVNxnO-f80e79031cad.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 10547,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "other",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.035Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/singletons.D2q5qJjW.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/singletons.D2q5qJjW.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/singletons.D2q5qJjW-fb6fbf0a636c.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 3386,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "other",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.118Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/stores.z2AnB-DS.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/stores.z2AnB-DS.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/stores.z2AnB-DS-7b299cceb4dd.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 238,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "other",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.117Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/transform.CdOiP0Oe.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/transform.CdOiP0Oe.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/transform.CdOiP0Oe-e82db6877c42.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 41560,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path",
+      "script",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.151Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/world.L3ycZvZ6.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/chunks/world.L3ycZvZ6.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/world.L3ycZvZ6-97fa1143314e.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 159454,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path",
+      "script",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.281Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/entry/app.DdxjCDGz.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/entry/app.DdxjCDGz.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/app.DdxjCDGz-af4c2ce56920.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 6380,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "other",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.218Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/entry/start.CBCJ6vFp.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/entry/start.CBCJ6vFp.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/start.CBCJ6vFp-0f1f3e06934f.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 28039,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "other",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.201Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/0.B7ntNkJe.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/0.B7ntNkJe.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/0.B7ntNkJe-90868291d0d0.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 595,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "other",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.333Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/1.B2shDvFA.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/1.B2shDvFA.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/1.B2shDvFA-fdf927c0a838.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 784,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "quoted asset-like path",
+      "script",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.889Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/2.Cfrcog9l.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/2.Cfrcog9l.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/2.Cfrcog9l-efafccf7d26f.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 10948,
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.941Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/3.Cfrcog9l.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/3.Cfrcog9l.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/3.Cfrcog9l-00340538ac17.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 10948,
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.343Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/4.qc2f0zMV.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/4.qc2f0zMV.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/4.qc2f0zMV-4ae9d8454496.js",
+    "asset_type": "script",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 25426,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "other",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.949Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/5.Cfrcog9l.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/5.Cfrcog9l.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/5.Cfrcog9l-a3a756a37198.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 10948,
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:00.946Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/6.Cfrcog9l.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/6.Cfrcog9l.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/6.Cfrcog9l-91b8b7aa1e67.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 10948,
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:01.010Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/7.Cfrcog9l.js",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/_app/immutable/nodes/7.Cfrcog9l.js",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/scripts/7.Cfrcog9l-a21152590a19.js",
+    "asset_type": "script",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 10948,
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path",
+      "content_type:application/javascript"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.343Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/demos.csv",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/demos.csv",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/data/demos-4b50bf8efb52.csv",
+    "asset_type": "data",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 20605,
+    "notes": [
+      "absolute URL in text",
+      "fetch",
+      "content_type:text/csv"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:24:02.415Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/data/country-data-2.json",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/data/country-data-2.json",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/data/country-data-2-17677952f308.json",
+    "asset_type": "data",
+    "source_type": "script_reference",
+    "source_types": [
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 1,
+    "file_size": 6467,
+    "notes": [
+      "absolute URL in text",
+      "content_type:application/json"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.413Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/data/country-data.json",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/data/country-data.json",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/data/country-data-dcb172f97d92.json",
+    "asset_type": "data",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 9668,
+    "notes": [
+      "absolute URL in text",
+      "fetch",
+      "content_type:application/json"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.547Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/data/data-years.bin",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/data/data-years.bin",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/models/data-years-6a435a4d1893.bin",
+    "asset_type": "model",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 651065,
+    "notes": [
+      "absolute URL in text",
+      "fetch",
+      "content_type:application/octet-stream"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.487Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/fonts/NYTFranklinBold.json",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/fonts/NYTFranklinBold.json",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/data/NYTFranklinBold-68373b597344.json",
+    "asset_type": "data",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 37652,
+    "notes": [
+      "absolute URL in text",
+      "fetch",
+      "content_type:application/json"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.655Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/fonts/NYTFranklinBold.png",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/fonts/NYTFranklinBold.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/textures/NYTFranklinBold-3d4c892de9ad.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "data_reference",
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 94998,
+    "notes": [
+      "absolute URL in text",
+      "fetch",
+      "quoted asset-like path",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.596Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/fonts/NYTFranklinSemibold.json",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/fonts/NYTFranklinSemibold.json",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/data/NYTFranklinSemibold-c49d7bf0e151.json",
+    "asset_type": "data",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 37718,
+    "notes": [
+      "absolute URL in text",
+      "fetch",
+      "content_type:application/json"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.661Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/fonts/NYTFranklinSemibold.png",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/fonts/NYTFranklinSemibold.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/textures/NYTFranklinSemibold-fb14626fead1.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 93529,
+    "notes": [
+      "absolute URL in text",
+      "fetch",
+      "quoted asset-like path",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:58.947Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/gltf/earth.glb",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/gltf/earth.glb",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/models/earth-b1dd4b37eed7.glb",
+    "asset_type": "model",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 10583652,
+    "notes": [
+      "absolute URL in text",
+      "fetch",
+      "content_type:model/gltf-binary"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.723Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/images/matcap-cream.jpg",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/images/matcap-cream.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/textures/matcap-cream-59d0d3211f4a.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 12147,
+    "notes": [
+      "absolute URL in text",
+      "fetch",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:54.752Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/images/matcap-reflection.jpg",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/images/matcap-reflection.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/textures/matcap-reflection-1540c63ef781.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 7708,
+    "notes": [
+      "absolute URL in text",
+      "fetch",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:59.028Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/images/matcap-toplight.jpg",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/images/matcap-toplight.jpg",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/textures/matcap-toplight-a01d9b3712d7.jpg",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 11876,
+    "notes": [
+      "absolute URL in text",
+      "fetch",
+      "content_type:image/jpeg"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html",
+    "timestamp": "2026-06-04T15:23:59.105Z",
+    "asset_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/images/particles-7-rgb.png",
+    "final_url": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/world/images/particles-7-rgb.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/global-migration/captures/active/textures/particles-7-rgb-f17f4f8cfba2.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "network_request",
+      "script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "https://static01.nytimes.com/newsgraphics/2024-03-08-fb-migration/7e67bd46-2294-4a6d-aaae-b28d9c40a225/_assets/",
+    "discovery_depth": 0,
+    "file_size": 64871,
+    "notes": [
+      "absolute URL in text",
+      "fetch",
+      "content_type:image/png"
+    ]
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "body": [
+    {
+      "type": "imr-webgl",
+      "value": {
+        "pixel-height": "15000",
+        "markers": [
+          {
+            "text": "Pulisic",
+            "type": "regular",
+            "id": "pulisic-label-3d"
+          },
+          {
+            "text": "Weah",
+            "type": "regular",
+            "id": "weah-label-3d"
+          },
+          {
+            "text": "Open Space",
+            "type": "regular",
+            "id": "openspace-label-3d"
+          }
+        ],
+        "slides": [
+          {
+            "percentage": "0.05",
+            "id": "usa-goal-1",
+            "text": "AL RAYYAN, Qatar — The United States played its opening game of the World Cup against Wales on Monday, a critical match in its quest to advance to the round of 16. Throughout the first half, the United States dominated possession, with Christian Pulisic serving as the creative engine of the team’s attack."
+          },
+          {
+            "percentage": "0.12",
+            "id": "usa-goal-2",
+            "text": "In the 36th minute, Josh Sargent kept a hold of a bouncing ball, dragging a Welsh defender out of position in the center of the field. Sargent laid the ball off for Pulisic, who had a wide-open lane."
+          },
+          {
+            "percentage": "0.20",
+            "id": "usa-goal-3",
+            "text": "Pulisic pierced through the center of the field, carrying the ball past multiple Welsh defenders."
+          },
+          {
+            "percentage": "0.32",
+            "id": "usa-goal-4",
+            "text": "Tim Weah made a perfectly timed diagonal run from the right, losing his defender and slipping behind the last remaining Welsh player."
+          },
+          {
+            "percentage": "0.58",
+            "id": "usa-goal-5",
+            "text": "Pulisic threaded a pass between the two central defenders and into Weah’s path."
+          },
+          {
+            "percentage": "0.7",
+            "id": "usa-goal-6",
+            "text": "Weah scored with just one touch, slotting the ball with the outside of his right foot past the outstretched Welsh goalkeeper Wayne Hennessey. The U.S. went ahead by 1-0."
+          },
+          {
+            "percentage": "0.85",
+            "id": "usa-goal-7",
+            "text": "Despite a strong start, the game ended in a 1-1 draw after the U.S. conceded a late penalty and Gareth Bale converted from the spot. The Americans now face a difficult road forward to the knockout rounds, with their next game, against England on Friday, being their hardest in Group B."
+          }
+        ]
+      }
+    }
+  ],
+  "meta": {
+    "id": "1U-w5tqClgRxoWld57RTCKaU8Xa-R05kxZ3zcL1Puwe0",
+    "title": "2022-11-21-2022-11-21-world-cup-pano-usa-wales",
+    "revisionId": "AAbJ89Kj2yJAIkDoX5-RYTautVrI7M-iHajPgp62YS95_2dJdr35gF_guH9WuZlRg4KxHaEB3CwDrk-vSa-rEQ"
+  }
+}

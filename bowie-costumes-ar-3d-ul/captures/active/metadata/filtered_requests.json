@@ -1,0 +1,1142 @@
+[
+  {
+    "url": "http://www.nytimes.com/newsgraphics/2018/03/20/bowie-ar-redirect/index-ul.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://3dce7246218707ad4520955fdedcc420.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 3421,
+    "encodedBodySize": 3121,
+    "decodedBodySize": 7404,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://5290727.fls.doubleclick.net/activityi;src=5290727;type=allpa0;cat=nyti-0;rcb=19;ord=1;num=5960499135785;npa=0;auiddc=1303834539.1773410816;u17=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2018%2F03%2F20%2Farts%2Fdesign%2Fbowie-costumes-ar-3d-ul.html;uaa=arm;uab=64;uafvl=Chromium%3B148.0.7778.216%7CGoogle%2520Chrome%3B148.0.7778.216%7CNot%252FA)Brand%3B99.0.0.0;uamb=0;uam=;uap=macOS;uapv=26.5.1;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe6631v9181657669z877453004za20gzb77453004zd77453004xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tag_exp=0~115938465~115938468~118131810;epver=2;dc_random=1780968737_7DLzcE12ZolZQdB0fgZXfCdaXPb1pyRa8Q;_dc_test=1;~oref=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2018%2F03%2F20%2Farts%2Fdesign%2Fbowie-costumes-ar-3d-ul.html?",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 858,
+    "encodedBodySize": 558,
+    "decodedBodySize": 983,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://a.nytimes.com/svc/nyt/data-layer?caller_id=nyt-v5-jkjs&assetUrl=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2018%2F03%2F20%2Farts%2Fdesign%2Fbowie-costumes-ar-3d-ul.html&jkcb=1780968737021",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://a1.nyt.com/analytics/json-kidd.min.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 42867,
+    "decodedBodySize": 178016,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://a3013110282.cdn.optimizely.com/client_storage/a3013110282.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ad-assets.nytimes.com/bmw-ar/index-f18c33b.min.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ad-assets.nytimes.com/bmw-ar/scene-6fb247f.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ad.doubleclick.net/activity;src=5290727;type=allpa0;cat=nyti-0;rcb=19;ord=1;num=5960499135785;npa=0;auiddc=1303834539.1773410816;u17=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2018%2F03%2F20%2Farts%2Fdesign%2Fbowie-costumes-ar-3d-ul.html;uaa=arm;uab=64;uafvl=Chromium%3B148.0.7778.216%7CGoogle%2520Chrome%3B148.0.7778.216%7CNot%252FA)Brand%3B99.0.0.0;uamb=0;uam=;uap=macOS;uapv=26.5.1;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe6631v9181657669z877453004za20gzb77453004zd77453004xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tag_exp=0~115938465~115938468~118131810;epver=2;dc_random=1780968737_7DLzcE12ZolZQdB0fgZXfCdaXPb1pyRa8Q;~oref=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2018%2F03%2F20%2Farts%2Fdesign%2Fbowie-costumes-ar-3d-ul.html?",
+    "source_type": "network_request",
+    "initiatorType": "fetch",
+    "transferSize": 342,
+    "encodedBodySize": 42,
+    "decodedBodySize": 42,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://c.amazon-adsystem.com/aax2/apstag.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/amazon-adsystem/i"
+  },
+  {
+    "url": "https://c.amazon-adsystem.com/bao-csm/aps-comm/aps_csm.js",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/amazon-adsystem/i"
+  },
+  {
+    "url": "https://cdn.optimizely.com/public/3013110282/s/article_prod.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 300,
+    "encodedBodySize": 124637,
+    "decodedBodySize": 428549,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://contextual.media.net/bidexchange.js?cid=8CU2553YN&https=1",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/media\\.net/i"
+  },
+  {
+    "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://ep2.adtrafficquality.google/sodar/sodar2/254/runner.html",
+    "source_type": "network_request",
+    "initiatorType": "iframe",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "html",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://int.nyt.com/data/videotape/finished/2018/03/bowie/ashes_latest-900w.jpg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://int.nyt.com/data/videotape/finished/2018/03/bowie/ashes_latest-vert-640w.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://messaging-notifications.api.nytimes.com/svc/message/v1/list/global.json?_=1780968736856",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://messaging-notifications.api.nytimes.com/svc/message/v1/me/notifications.json?_=1780968736855",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://paidpost-assets.nyt.com/bmw-ar/images/background_desktop-e635e246.jpg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://paidpost-assets.nyt.com/bmw-ar/images/BMW_X2_SponsoredBy_Lockup_WHITE_clrRoundel-a8a67bc1.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://paidpost-assets.nyt.com/olympics-ar/fonts/ProximaNova-Bold.otf",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://paidpost-assets.nyt.com/olympics-ar/fonts/ProximaNova-Sbold.otf",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://pnytimes.chartbeat.net/ping?h=nytimes.com&p=nytimes.com%2Finteractive%2F2018%2F03%2F20%2Farts%2Fdesign%2Fbowie-costumes-ar-3d-ul.html&u=Cn61aTYi4-EB9KdOs&d=nytimes.com&g=16698&g0=Arts%2CArt%20%26%20Design%2Cculture_desk&g1=MELENA%20RYZIK%2CALICIA%20DESANTIS%2CCARYN%20GANZ%2CSIA%20MICHEL%2CGRAHAM%20ROBERTS%2CJOLIE%20RUBEN%2CMIKA%20GR%C3%96NDAHL%2CEVAN%20GROTHJAN%2CYULIYA%20PARSHINA-KOTTAS%2CKARTHIK%20PATANJALI%2CMILES%20PEYTON%2CJON%20HUANG%2CBLACKI%20MIGLIOZZI%2CMATT%20RUBY%2CBENJAMIN%20WILHELM&g7=1568058335697&n=0&f=f3079&c=0&x=0&m=0&y=26011&o=3425&w=1352&j=45&R=1&W=0&I=0&E=0&e=0&r=&PA=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2018%2F03%2F20%2Farts%2Fdesign%2Fbowie-costumes-ar-3d-ul.html&b=598&t=B_VApyC3afX_BEUCLsRH0QpDxYHuI&V=151&i=Augmented%20Reality%3A%20David%20Bowie%20in%20Three%20Dimensions&tz=240&sn=1&sv=CwGH5tDqGvJlBB1ULMB45OvTBAnAot&sr=external&sd=1&im=06679ff3&_",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "unknown",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/chartbeat/i"
+  },
+  {
+    "url": "https://sb.scorecardresearch.com/b?c1=2&c2=3005403&cs_it=b1&cv=4.13.1%2B2508250908&ns__t=1780968737156&ns_c=UTF-8&cs_cfg=1001110&comscorekw=design&c7=https%3A%2F%2Fwww.nytimes.com%2Finteractive%2F2018%2F03%2F20%2Farts%2Fdesign%2Fbowie-costumes-ar-3d-ul.html&c8=Augmented%20Reality%3A%20David%20Bowie%20in%20Three%20Dimensions%20-%20The%20New%20York%20Times&c9=",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "unknown",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/comscore/i"
+  },
+  {
+    "url": "https://sb.scorecardresearch.com/beacon.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/scorecardresearch/i"
+  },
+  {
+    "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202606030101/pubads_impl.js?cb=31098955",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 193458,
+    "decodedBodySize": 616571,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 35362,
+    "decodedBodySize": 112658,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/(^|[./-])doubleclick\\.net/i"
+  },
+  {
+    "url": "https://ssl.google-analytics.com/__utm.gif?utmwv=5.7.2&utms=12&utmn=1855390420&utmhn=www.nytimes.com&utmcs=UTF-8&utmsr=3440x1440&utmvp=3425x1352&utmsc=24-bit&utmul=en-us&utmje=0&utmfl=-&utmdt=Augmented%20Reality%3A%20David%20Bowie%20in%20Three%20Dimensions%20-%20The%20New%20York%20Times&utmhid=879517500&utmr=-&utmp=%2Finteractive%2F2018%2F03%2F20%2Farts%2Fdesign%2Fbowie-costumes-ar-3d-ul.html&utmht=1780968736963&utmac=UA-9262032-1&utmcc=__utma%3D69104142.1270960017.1773411251.1780582841.1780964824.9%3B%2B__utmz%3D69104142.1773413115.1.1.utmcsr%3D(direct)%7Cutmccn%3D(direct)%7Cutmcmd%3D(none)%3B&utmjid=&utmu=qAAAAAAAAAAAAAAAAAAAAAAE~",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static.chartbeat.com/js/chartbeat.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/chartbeat/i"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/02/06/sports/olympics/05-NYT-AR-oly-ar-promo-container/05-NYT-AR-oly-ar-promo-container-master315-v4.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 6927,
+    "decodedBodySize": 6927,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-05AV/visual-bowie-slide-05AV-blog480-v4.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 91999,
+    "decodedBodySize": 91999,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-2X37/visual-bowie-slide-2X37-blog480-v6.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 108303,
+    "encodedBodySize": 108003,
+    "decodedBodySize": 108003,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-A6U6/visual-bowie-slide-A6U6-blog480-v5.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 34338,
+    "encodedBodySize": 34038,
+    "decodedBodySize": 34038,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-FNA1/visual-bowie-slide-FNA1-blog480-v3.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 97734,
+    "decodedBodySize": 97734,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-KP2M/visual-bowie-slide-KP2M-blog480-v4.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 75875,
+    "encodedBodySize": 75575,
+    "decodedBodySize": 75575,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-LTVZ/visual-bowie-slide-LTVZ-blog480-v2.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 101990,
+    "encodedBodySize": 101690,
+    "decodedBodySize": 101690,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-MYQX/visual-bowie-slide-MYQX-blog480-v3.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 93340,
+    "decodedBodySize": 93340,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-QRAC/visual-bowie-slide-QRAC-blog480-v3.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 31750,
+    "encodedBodySize": 31450,
+    "decodedBodySize": 31450,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-SUWA/visual-bowie-slide-SUWA-blog480-v3.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 90769,
+    "encodedBodySize": 90469,
+    "decodedBodySize": 90469,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-VVPJ/visual-bowie-slide-VVPJ-blog480-v4.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 32623,
+    "encodedBodySize": 32323,
+    "decodedBodySize": 32323,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-X6KB/visual-bowie-slide-X6KB-blog480-v3.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 71165,
+    "encodedBodySize": 70865,
+    "decodedBodySize": 70865,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/12/arts/visual-bowie-slide-XGA3/visual-bowie-slide-XGA3-blog480-v2.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 54410,
+    "encodedBodySize": 54110,
+    "decodedBodySize": 54110,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/14/arts/00bowie-jumpsuit1/00bowie-jumpsuit1-blog480-v3.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 82406,
+    "decodedBodySize": 82406,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/14/arts/00bowie-jumpsuit2/00bowie-jumpsuit2-blog480-v2.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 87659,
+    "decodedBodySize": 87659,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/22/arts/design/bowie-costumes-ar-3d-ul-1521581553549/bowie-costumes-ar-3d-ul-1521581553549-facebookJumbo-v2.jpg?year=2018&h=550&w=1050&s=e0eeba04ffb2ac7a27e935358128eba60ab3683ef8c6ecac04a3b31b42406531&k=ZQJBKqZ0VN",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/22/arts/design/bowie-costumes-ar-3d-ul-1521581553549/bowie-costumes-ar-3d-ul-1521581553549-superJumbo-v4.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/22/arts/design/bowie-costumes-ar-3d-ul-1521581553549/bowie-costumes-ar-3d-ul-1521581553549-videoSixteenByNineJumbo1600-v2.jpg",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/images/2018/03/22/arts/design/bowie-costumes-ar-3d-ul-1521581553549/bowie-costumes-ar-3d-ul-1521581553549-videoSixteenByNineJumbo1600-v2.jpg?year=2018&h=900&w=1600&s=8018234d8c6d0f65afceff3611ab5d6956f22e29218d244660a9952c3224592e&k=ZQJBKqZ0VN&tw=1",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://static01.nyt.com/js/mtr.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 166,
+    "decodedBodySize": 172,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/0c73ca33c64b13562047359e28568fdaf53505d3/build.js",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 300,
+    "encodedBodySize": 511236,
+    "decodedBodySize": 2384551,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_AshesToAshes/AshesToAshes-env.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 300,
+    "encodedBodySize": 80974,
+    "decodedBodySize": 127653,
+    "asset_type": "data",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_AshesToAshes/AshesToAshes.glb",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 300,
+    "encodedBodySize": 5575152,
+    "decodedBodySize": 5575152,
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "model_asset_extension"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_GoldHands/GoldHands-env.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 300,
+    "encodedBodySize": 64004,
+    "decodedBodySize": 106483,
+    "asset_type": "data",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_GoldHands/GoldHands.glb",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 300,
+    "encodedBodySize": 4159972,
+    "decodedBodySize": 4159972,
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "model_asset_extension"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_JumpSuit/JumpSuit-env.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 300,
+    "encodedBodySize": 43009,
+    "decodedBodySize": 80863,
+    "asset_type": "data",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_JumpSuit/JumpSuit.glb",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 300,
+    "encodedBodySize": 2761304,
+    "decodedBodySize": 2761304,
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "model_asset_extension"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_TokyoPop/TokyoPop-env.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 300,
+    "encodedBodySize": 125384,
+    "decodedBodySize": 184870,
+    "asset_type": "data",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/fb/models/_TokyoPop/TokyoPop.glb",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 300,
+    "encodedBodySize": 3954112,
+    "decodedBodySize": 3954112,
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "model_asset_extension"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/img/faq-new-wireframe-thumb.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 33632,
+    "decodedBodySize": 33632,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/img/honor-box-thumb.jpg",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 300,
+    "encodedBodySize": 17253,
+    "decodedBodySize": 17253,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/newsgraphics/2018/02/13/bowie-ar/assets/ui/dn_arrow.png",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 300,
+    "encodedBodySize": 300,
+    "decodedBodySize": 300,
+    "asset_type": "texture",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://static01.nyt.com/services/json/sectionfronts/index.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 6014,
+    "decodedBodySize": 27428,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://static01.nyt.com/services/json/taxonomy/v2/flat.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 0,
+    "encodedBodySize": 7088,
+    "decodedBodySize": 32677,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://typeface.nyt.com/css/zam5nzz.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 0,
+    "encodedBodySize": 400,
+    "decodedBodySize": 4662,
+    "asset_type": "style",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://typeface.nyt.com/zam5nzz.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 290,
+    "decodedBodySize": 506,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.google-analytics.com/ga.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-WF9QCL2&gtm_auth=28ykelszAvyta5q5YGRVOg&gtm_preview=env-53&gtm_cookies_win=x",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 0,
+    "decodedBodySize": 0,
+    "asset_type": "script",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/googletagmanager\\.com/i"
+  },
+  {
+    "url": "https://www.nytimes.com/2016/01/12/arts/music/david-bowie-dies-at-69.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/adx/bin/adxrun.html?jsonp=processAdx&page=www.nytimes.com%2Finteractive%2Fyr%2Fmo%2Fday%2Farts%2Fdesign%2Fbowie-costumes-ar-3d-ul.html&positions=Inv1%2CInv2%2CInv3%2Cab1%2Cab2%2Cab3%2Cprop1%2Cprop2%2CAnchor%2CBar1%2CADX_CLIENTSIDE&autoconfirm=0&v=3&cpp=0&attributes=nyt5&keywords=Bowie%2C+David%2CAugmented+Reality+(Computers)%2CCostumes%2CBrooklyn+Museum&secureClientside=1",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 69462,
+    "encodedBodySize": 69162,
+    "decodedBodySize": 69162,
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "exclusion_reason": "",
+    "matched_rule": "story_slug_token"
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/02/27/arts/music/david-bowie-is-brooklyn-museum-exhibit.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/_AshesToAshes/AshesToAshes.glb",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/_GoldHands/GoldHands.glb",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/_JumpSuit/JumpSuit.glb",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/_TokyoPop/TokyoPop.glb",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "model",
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html?forceFallbackMode=1",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "asset_type": "html",
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "url": "https://www.nytimes.com/svc/comscore/pvc.html",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 327,
+    "encodedBodySize": 27,
+    "decodedBodySize": 27,
+    "asset_type": "html",
+    "adaptation_relevance": "tracking_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "tracking_or_adtech",
+    "matched_rule": "/comscore/i"
+  },
+  {
+    "url": "https://www.nytimes.com/svc/web-products/userinfo-v3.json",
+    "source_type": "network_request",
+    "initiatorType": "xmlhttprequest",
+    "transferSize": 455,
+    "encodedBodySize": 155,
+    "decodedBodySize": 155,
+    "asset_type": "data",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/20190823-143533-mbipe/css/styles.css",
+    "source_type": "network_request",
+    "initiatorType": "link",
+    "transferSize": 0,
+    "encodedBodySize": 86907,
+    "decodedBodySize": 515219,
+    "asset_type": "style",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-163x30.png",
+    "source_type": "network_request",
+    "initiatorType": "img",
+    "transferSize": 0,
+    "encodedBodySize": 2330,
+    "decodedBodySize": 2330,
+    "asset_type": "texture",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/images/foundation/logos/nyt-logo-163x30.svg",
+    "source_type": "network_request",
+    "initiatorType": "image",
+    "transferSize": 0,
+    "encodedBodySize": 3400,
+    "decodedBodySize": 9232,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/js/foundation/lib/underscore/1.6.0.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 12814,
+    "decodedBodySize": 45471,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/js/foundation/main.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 67487,
+    "decodedBodySize": 206439,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/js/framework.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 19669,
+    "decodedBodySize": 64086,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/decom-userinfo/js/interactive/main.js",
+    "source_type": "network_request",
+    "initiatorType": "script",
+    "transferSize": 0,
+    "encodedBodySize": 114821,
+    "decodedBodySize": 480474,
+    "asset_type": "script",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  },
+  {
+    "url": "https://www.nytimes.com/vi-assets/static-assets/nyt5/latest/images/sprite/sprite-no-repeat.svg",
+    "source_type": "network_request",
+    "initiatorType": "css",
+    "transferSize": 0,
+    "encodedBodySize": 52239,
+    "decodedBodySize": 208761,
+    "asset_type": "unknown",
+    "adaptation_relevance": "platform_excluded",
+    "story_prefix_match": "",
+    "exclusion_reason": "not_adaptation_relevant",
+    "matched_rule": "no_story_prefix_or_story_token"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "story_url": "https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html",
+    "timestamp": "2026-06-09T02:23:59.457Z",
+    "asset_url": "https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb",
+    "final_url": "https://int.nyt.com/assets/adventure/pluto_models/simple_ceres_alone.glb",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/is-pluto-a-planet_20260609T022355Z/models/simple_ceres_alone-674c0cb49e47.glb",
+    "asset_type": "model",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1418572,
+    "notes": [
+      "absolute URL in text",
+      "content_type:application/octet-stream"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html",
+    "timestamp": "2026-06-09T02:23:57.821Z",
+    "asset_url": "https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb",
+    "final_url": "https://int.nyt.com/assets/adventure/pluto_models/simple_eris_alone.glb",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/is-pluto-a-planet_20260609T022355Z/models/simple_eris_alone-c0c8cc903050.glb",
+    "asset_type": "model",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1244840,
+    "notes": [
+      "absolute URL in text",
+      "content_type:application/octet-stream"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html",
+    "timestamp": "2026-06-09T02:23:59.331Z",
+    "asset_url": "https://int.nyt.com/assets/adventure/pluto_models/simple_moon_alone.glb",
+    "final_url": "https://int.nyt.com/assets/adventure/pluto_models/simple_moon_alone.glb",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/is-pluto-a-planet_20260609T022355Z/models/simple_moon_alone-635816ae721a.glb",
+    "asset_type": "model",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 946208,
+    "notes": [
+      "absolute URL in text",
+      "content_type:application/octet-stream"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html",
+    "timestamp": "2026-06-09T02:23:55.970Z",
+    "asset_url": "https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb",
+    "final_url": "https://int.nyt.com/assets/adventure/pluto_models/simple_pluto_alone.glb",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/is-pluto-a-planet_20260609T022355Z/models/simple_pluto_alone-c00ab371448d.glb",
+    "asset_type": "model",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 633892,
+    "notes": [
+      "absolute URL in text",
+      "fetch",
+      "content_type:application/octet-stream"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html",
+    "timestamp": "2026-06-09T02:23:59.355Z",
+    "asset_url": "https://int.nyt.com/assets/adventure/pluto_models/simple_vesta_alone.glb",
+    "final_url": "https://int.nyt.com/assets/adventure/pluto_models/simple_vesta_alone.glb",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/is-pluto-a-planet_20260609T022355Z/models/simple_vesta_alone-c7629b695534.glb",
+    "asset_type": "model",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "core_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1411704,
+    "notes": [
+      "absolute URL in text",
+      "content_type:application/octet-stream"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html",
+    "timestamp": "2026-06-09T02:23:55.824Z",
+    "asset_url": "https://int.nyt.com/data/godzown/2021-10-12-pluto-adventure-production-stats/stats.json",
+    "final_url": "https://int.nyt.com/data/godzown/2021-10-12-pluto-adventure-production-stats/stats.json",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/is-pluto-a-planet_20260609T022355Z/data/stats-1a70d2430c55.json",
+    "asset_type": "data",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 3759,
+    "notes": [
+      "absolute URL in text",
+      "fetch",
+      "content_type:application/json"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html",
+    "timestamp": "2026-06-09T02:23:56.080Z",
+    "asset_url": "https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-facebookJumbo.png?year=2023&h=550&w=1050&s=918e7b3c59c45a3e067b9f979fc3b5c4d196de3e45a7e28686ed7fb4f156f9a8&k=ZQJBKqZ0VN",
+    "final_url": "https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-facebookJumbo.png?year=2023&h=550&w=1050&s=918e7b3c59c45a3e067b9f979fc3b5c4d196de3e45a7e28686ed7fb4f156f9a8&k=ZQJBKqZ0VN",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/is-pluto-a-planet_20260609T022355Z/textures/17pluto-color-facebookJumbo-aa59fb087b5e.png",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 998594,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html",
+    "timestamp": "2026-06-09T02:23:55.872Z",
+    "asset_url": "https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-superJumbo.png",
+    "final_url": "https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-superJumbo.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/is-pluto-a-planet_20260609T022355Z/textures/17pluto-color-superJumbo-4aac110bc43b.png",
+    "asset_type": "texture",
+    "source_type": "network_request",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference",
+      "network_request"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1607408,
+    "notes": [
+      "absolute URL in text",
+      "css",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html",
+    "timestamp": "2026-06-09T02:23:57.622Z",
+    "asset_url": "https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-videoSixteenByNineJumbo1600.png",
+    "final_url": "https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-videoSixteenByNineJumbo1600.png",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/is-pluto-a-planet_20260609T022355Z/textures/17pluto-color-videoSixteenByNineJumbo1600-66adc7141149.png",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1465564,
+    "notes": [
+      "absolute URL in text",
+      "content_type:image/png"
+    ]
+  },
+  {
+    "story_url": "https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html",
+    "timestamp": "2026-06-09T02:23:56.698Z",
+    "asset_url": "https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-videoSixteenByNineJumbo1600.png?year=2023&h=664&w=1180&s=12acfe5afa6ef76c42a0b871ddc815259a7e9fb63914970b1bd623d550d90063&k=ZQJBKqZ0VN&tw=1",
+    "final_url": "https://static01.nyt.com/images/2016/11/17/science/17pluto-color/17pluto-color-videoSixteenByNineJumbo1600.png?year=2023&h=664&w=1180&s=12acfe5afa6ef76c42a0b871ddc815259a7e9fb63914970b1bd623d550d90063&k=ZQJBKqZ0VN&tw=1",
+    "local_path": "/Users/lutao/Desktop/web2vr_4/is-pluto-a-planet_20260609T022355Z/textures/17pluto-color-videoSixteenByNineJumbo1600-6011e3fdf4b8.png",
+    "asset_type": "texture",
+    "source_type": "html_reference",
+    "source_types": [
+      "html_reference"
+    ],
+    "adaptation_relevance": "supporting_story",
+    "story_prefix_match": "",
+    "discovery_depth": 0,
+    "file_size": 1308331,
+    "notes": [
+      "DOM asset reference",
+      "absolute URL in text",
+      "content_type:image/png"
+    ]
+  }
+]

@@ -1,0 +1,685 @@
+{
+  "id": "is-pluto-a-planet-webxr",
+  "storySlug": "is-pluto-a-planet",
+  "title": "Is Pluto a Planet? What's a Planet, Anyway?",
+  "sourceTitle": "Quiz: Is Pluto a Planet? What Makes a Planet a Planet, Anyway? - The New York Times",
+  "byline": "By Kenneth Chang",
+  "sourceUrl": "https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html",
+  "captureTimestamp": "2026-06-09T02:23:55.541Z",
+  "assetRoot": "/is-pluto-a-planet/captures/active",
+  "colors": {
+    "background": "#090b12",
+    "ink": "#f7f4ec",
+    "muted": "#aeb8c7",
+    "railDynamical": "#74c7ff",
+    "railGeophysical": "#ffd166",
+    "accent": "#f28055",
+    "panel": "#111725"
+  },
+  "assets": {
+    "heroImage": "textures/17pluto-color-videoSixteenByNineJumbo1600-66adc7141149.png",
+    "socialImage": "textures/17pluto-color-facebookJumbo-aa59fb087b5e.png",
+    "statsData": "data/stats-1a70d2430c55.json"
+  },
+  "bodies": [
+    {
+      "id": "pluto",
+      "label": "Pluto",
+      "model": "models/simple_pluto_alone-c00ab371448d.glb",
+      "sourceCanvasId": "three_canvas-1637601485764",
+      "role": "Former ninth planet and the source story's emotional entry point.",
+      "realScaleLabel": "About one-fifth Earth's radius",
+      "category": "Kuiper belt dwarf",
+      "color": "#d98055",
+      "accent": "#f5d3bd",
+      "defaultPosition": {
+        "x": -1.15,
+        "y": 1.18,
+        "z": -2.92
+      },
+      "defaultDiameter": 0.72
+    },
+    {
+      "id": "eris",
+      "label": "Eris",
+      "model": "models/simple_eris_alone-c0c8cc903050.glb",
+      "sourceCanvasId": "three_canvas-1637601605681",
+      "role": "Pluto-like Kuiper belt world whose discovery forced astronomers to define planet more formally.",
+      "realScaleLabel": "Nearly Pluto-sized and more massive",
+      "category": "Kuiper belt dwarf",
+      "color": "#bfc7cc",
+      "accent": "#edf5f8",
+      "defaultPosition": {
+        "x": -0.3,
+        "y": 1.1,
+        "z": -3.08
+      },
+      "defaultDiameter": 0.7
+    },
+    {
+      "id": "ceres",
+      "label": "Ceres",
+      "model": "models/simple_ceres_alone-674c0cb49e47.glb",
+      "sourceCanvasId": "three_canvas-1637601689295",
+      "role": "Former planet and largest asteroid, used to show that planetary categories have changed before.",
+      "realScaleLabel": "About one-thirteenth Earth's radius",
+      "category": "Dwarf / asteroid belt",
+      "color": "#9c9488",
+      "accent": "#e5ded4",
+      "defaultPosition": {
+        "x": 0.48,
+        "y": 0.98,
+        "z": -3
+      },
+      "defaultDiameter": 0.46
+    },
+    {
+      "id": "moon",
+      "label": "Moon",
+      "model": "models/simple_moon_alone-635816ae721a.glb",
+      "sourceCanvasId": "three_canvas-1637601743612",
+      "role": "The orbit-definition test: a round world larger than Pluto that orbits Earth instead of the sun.",
+      "realScaleLabel": "Bigger than Pluto",
+      "category": "Natural satellite",
+      "color": "#c9c9bf",
+      "accent": "#ffffff",
+      "defaultPosition": {
+        "x": 1.13,
+        "y": 1.05,
+        "z": -3.15
+      },
+      "defaultDiameter": 0.58
+    },
+    {
+      "id": "vesta",
+      "label": "Vesta",
+      "model": "models/simple_vesta_alone-c7629b695534.glb",
+      "sourceCanvasId": "derived-from-counterargument",
+      "role": "Lumpy boundary case for the roundness argument.",
+      "realScaleLabel": "Roundish but lumpy",
+      "category": "Asteroid",
+      "color": "#8b8f87",
+      "accent": "#d9ddd2",
+      "defaultPosition": {
+        "x": 1.62,
+        "y": 0.84,
+        "z": -3.02
+      },
+      "defaultDiameter": 0.3
+    }
+  ],
+  "questions": {
+    "pluto": {
+      "id": "multiple_choice_question-1642170103218",
+      "prompt": "Do you think Pluto should be considered a planet?",
+      "answers": [
+        {
+          "id": "poll_answer-1642170103220",
+          "sourceValue": "pluto_yes",
+          "label": "Yes.",
+          "count": 139688,
+          "percent": 69.8
+        },
+        {
+          "id": "poll_answer-1642170103222",
+          "sourceValue": "pluto_no",
+          "label": "No.",
+          "count": 60482,
+          "percent": 30.2
+        }
+      ],
+      "total": 200170
+    },
+    "eris": {
+      "id": "multiple_choice_question-1634060768177",
+      "prompt": "Do you think Eris is a planet?",
+      "answers": [
+        {
+          "id": "poll_answer-1634060768179",
+          "sourceValue": "eris_yes",
+          "label": "Yes.",
+          "count": 17325,
+          "percent": 10.3
+        },
+        {
+          "id": "poll_answer-1634060768181",
+          "sourceValue": "eris_no",
+          "label": "No.",
+          "count": 46085,
+          "percent": 27.5
+        },
+        {
+          "id": "poll_answer-1634156902244",
+          "sourceValue": "eris_huh",
+          "label": "What’s an Eris?",
+          "count": 104430,
+          "percent": 62.2
+        }
+      ],
+      "total": 167840
+    },
+    "ceres": {
+      "id": "multiple_choice_question-1634928681596",
+      "prompt": "What about Ceres? Should Ceres be a planet?",
+      "answers": [
+        {
+          "id": "poll_answer-1634928681598",
+          "sourceValue": "ceres_yes",
+          "label": "Yes.",
+          "count": 15812,
+          "percent": 11.9
+        },
+        {
+          "id": "poll_answer-1634928681600",
+          "sourceValue": "ceres_no",
+          "label": "No.",
+          "count": 56446,
+          "percent": 42.3
+        },
+        {
+          "id": "poll_answer-1634928681602",
+          "sourceValue": "ceres_ugh",
+          "label": "I have never heard of this place. (Wasn’t Ceres the three-headed dog guarding the gates to the Underworld?)",
+          "count": 61106,
+          "percent": 45.8
+        }
+      ],
+      "total": 133364
+    },
+    "moon": {
+      "id": "multiple_choice_question-1634928732202",
+      "prompt": "Last question. Should Earth’s moon be called a planet too?",
+      "answers": [
+        {
+          "id": "poll_answer-1634928732204",
+          "sourceValue": "moon_yes",
+          "label": "Sure, why not? It’s round. It’s bigger than Pluto.",
+          "count": 7388,
+          "percent": 6.3
+        },
+        {
+          "id": "poll_answer-1634928732206",
+          "sourceValue": "moon_no",
+          "label": "No! What part of “moon” do you not understand?",
+          "count": 108965,
+          "percent": 93.7
+        }
+      ],
+      "total": 116353
+    },
+    "final": {
+      "id": "multiple_choice_question-1641835000138",
+      "prompt": "Which definition of planets do you prefer now?",
+      "answers": [
+        {
+          "id": "poll_answer-1642015658245",
+          "sourceValue": "answer-1",
+          "label": "The current definition. (But leave space for Planet Nine!)",
+          "count": 34419,
+          "percent": 61.9
+        },
+        {
+          "id": "poll_answer-1642015721821",
+          "sourceValue": "answer-2",
+          "label": "Everything round that directly orbits the sun.",
+          "count": 14092,
+          "percent": 25.3
+        },
+        {
+          "id": "poll_answer-1642015719148",
+          "sourceValue": "answer-3",
+          "label": "Everything round including the large moons.",
+          "count": 1305,
+          "percent": 2.3
+        },
+        {
+          "id": "poll_answer-1642015716573",
+          "sourceValue": "answer-4",
+          "label": "We should just retire the word “planet.”",
+          "count": 5794,
+          "percent": 10.4
+        }
+      ],
+      "total": 55610
+    }
+  },
+  "outcomeSummaries": [
+    {
+      "id": "conclusion-1634926665597",
+      "match": {
+        "show_on": "total_value",
+        "value": "pluto_no,eris_no,ceres_no,moon_no",
+        "exact_match": true,
+        "roundToNo": true,
+        "requireParentComplete": false
+      },
+      "title": "You seem to like the traditional notion of “planet.”",
+      "summary": "That is, for you, using the word planet, unadorned by adjectives, is shorthand for “big primary planet” — one of the large things that go around the sun. If astronomers say there are eight of those, that's fine with you."
+    },
+    {
+      "id": "conclusion-1634915249321",
+      "match": {
+        "show_on": "total_value",
+        "value": "pluto_yes,eris_no,ceres_no,moon_no",
+        "exact_match": true,
+        "roundToNo": true,
+        "requireParentComplete": false
+      },
+      "title": "You’re a sentimentalist.",
+      "summary": "You just want Pluto back and the solar system restored to the way it was. Unfortunately, that is the one possibility that almost certainly will not occur unless Pluto is grandfathered in as a planet and Eris is summarily dismissed."
+    },
+    {
+      "id": "conclusion-1639771514342",
+      "match": {
+        "show_on": "total_value",
+        "value": "pluto_yes,eris_yes,ceres_no,moon_no",
+        "exact_match": true,
+        "roundToNo": true,
+        "requireParentComplete": false
+      },
+      "title": "You wished the astronomers had gone for the simplest solution of 10 planets.",
+      "summary": "You wanted Pluto to stay a planet and, if Eris is the same size as Pluto, to make it a planet too and call it a day."
+    },
+    {
+      "id": "conclusion-1634926664533",
+      "match": {
+        "show_on": "total_value",
+        "value": "pluto_yes,eris_yes,ceres_yes,moon_yes",
+        "exact_match": true,
+        "roundToNo": true,
+        "requireParentComplete": false
+      },
+      "title": "Congratulations! You’re a member of “Team Round.”",
+      "summary": "If it’s big enough to be shaped by gravity — what scientists call hydrostatic equilibrium, because the internal pressure pushing outward balances the force of gravity pulling inward — it should be called a planet, and it doesn’t matter where it is. (Exception: stars. So everything round that is not lit up by thermonuclear fusion.)"
+    },
+    {
+      "id": "conclusion-1639167790754",
+      "match": {
+        "show_on": "total_value",
+        "value": "pluto_yes,eris_yes,ceres_yes,moon_no",
+        "exact_match": true,
+        "roundToNo": true,
+        "requireParentComplete": false
+      },
+      "title": "Congratulations! You’re a member of “Team Round.”*",
+      "summary": "If it’s big enough to be shaped by gravity — what scientists call hydrostatic equilibrium, because the internal pressure pushing outward balances the force of gravity pulling inward — it should be called a planet, and it doesn’t matter where it is. (Exception: stars. So everything round that is not lit up by thermonuclear fusion.)"
+    },
+    {
+      "id": "conclusion-1634926680436",
+      "match": {
+        "show_on": "fallback",
+        "value": "",
+        "roundToNo": true,
+        "exact_match": false,
+        "requireParentComplete": false
+      },
+      "title": "You seem a bit confused.",
+      "summary": "You’re not the only one, and that is not surprising."
+    }
+  ],
+  "counterargumentSummaries": [
+    {
+      "id": "conclusion-1639417313104",
+      "match": {
+        "show_on": "contains",
+        "value": "pluto_no,eris_no,ceres_no,moon_no",
+        "roundToNo": true,
+        "exact_match": false,
+        "requireParentComplete": false
+      },
+      "title": "But Phil Metzger disagrees with you.",
+      "summary": "Here’s the argument from the other side."
+    },
+    {
+      "id": "conclusion-1639581425577",
+      "match": {
+        "show_on": "contains",
+        "value": "pluto_yes,eris_yes,ceres_yes",
+        "roundToNo": true,
+        "exact_match": false,
+        "requireParentComplete": false
+      },
+      "title": "But not everyone agrees with you.",
+      "summary": "# Here’s why Hal Levison thinks this is a silly way to define “planet.”"
+    },
+    {
+      "id": "conclusion-1639609248881",
+      "match": {
+        "show_on": "fallback",
+        "value": "",
+        "roundToNo": true,
+        "exact_match": false,
+        "requireParentComplete": false
+      },
+      "title": "Perhaps the best answer is that it depends.",
+      "summary": "There are two opposing views, and in contrast to evolution and climate change, the different scientific views are both reasonable and scientifically valid."
+    }
+  ],
+  "assetRoles": [
+    "Pluto GLB: centered emotional and scientific entry point for the first poll.",
+    "Eris GLB: Pluto-like comparison body that forces consistency in any definition.",
+    "Ceres GLB: former planet and asteroid belt example used to explain historical category changes.",
+    "Moon GLB: round body larger than Pluto that tests whether direct solar orbit is required.",
+    "Vesta GLB: lumpy asteroid boundary case for the roundness criterion.",
+    "Pluto texture PNGs: retained as source provenance and non-WebXR backdrop material.",
+    "Stats JSON: poll counts displayed as source reader-result bars."
+  ],
+  "implementationNotes": [
+    "The runtime normalizes GLB bounds before scaling because the source models use different internal unit ranges.",
+    "The app preserves source prompts, answer labels, source IDs and poll counts; it condenses long article branches into representative guided beats.",
+    "Desktop HUD controls mirror the repo's existing WebXR adaptation controls; controller select advances beats in VR."
+  ],
+  "beats": [
+    {
+      "id": "beat-01-pluto",
+      "sourceStepId": "step-1634843600030",
+      "section": "Opening Poll",
+      "title": "Pluto Starts as a Feeling",
+      "narration": "This debate about the icy world that used to be the ninth planet of the solar system is as much linguistics as science, and it is not a question with simple answers.\n\nBut it is a fascinating story about an ancient word with shifting meanings, humanity’s evolving views of its place in the cosmos and the process of scientific discovery, which like all human endeavors, can be messy and contentious.\n\nAre you open to changing your mind about Pluto? Let’s ask a few questions to see where you stand on this question of planetary importance.",
+      "questionKey": "pluto",
+      "focusBodies": [
+        "pluto"
+      ],
+      "mode": "single-focus",
+      "readerAction": "Advance after reading the Pluto poll and looking at the centered model.",
+      "transition": "Pluto enlarges at center while the other bodies remain dim reference points.",
+      "dataFacts": [
+        "Source step name: pluto.",
+        "The source introduces Pluto as a linguistic and scientific debate, then asks whether Pluto should be considered a planet.",
+        "The poll data in the capture records a majority of readers answering yes."
+      ],
+      "index": 0,
+      "question": {
+        "id": "multiple_choice_question-1642170103218",
+        "prompt": "Do you think Pluto should be considered a planet?",
+        "answers": [
+          {
+            "id": "poll_answer-1642170103220",
+            "sourceValue": "pluto_yes",
+            "label": "Yes.",
+            "count": 139688,
+            "percent": 69.8
+          },
+          {
+            "id": "poll_answer-1642170103222",
+            "sourceValue": "pluto_no",
+            "label": "No.",
+            "count": 60482,
+            "percent": 30.2
+          }
+        ],
+        "total": 200170
+      },
+      "sourceKind": "nyt-adventure-quiz-step",
+      "sourceTextIds": [
+        "text-1637076079791"
+      ]
+    },
+    {
+      "id": "beat-02-eris",
+      "sourceStepId": "step-1634843610900",
+      "section": "Comparison",
+      "title": "Eris Makes Sentiment Harder",
+      "narration": "But “Is Pluto a planet?” is the wrong question. Or at least, it’s not the only question. Consider these other places in the solar system.",
+      "questionKey": "eris",
+      "focusBodies": [
+        "pluto",
+        "eris"
+      ],
+      "mode": "paired-comparison",
+      "readerAction": "Compare Pluto and Eris side by side before advancing.",
+      "transition": "Eris slides beside Pluto at nearly the same scale.",
+      "dataFacts": [
+        "Source step name: eris.",
+        "The source says Eris is almost the same size as Pluto and was the domino that led to Pluto's new category.",
+        "The adaptation keeps the source Eris question as the beat's central text."
+      ],
+      "index": 1,
+      "question": {
+        "id": "multiple_choice_question-1634060768177",
+        "prompt": "Do you think Eris is a planet?",
+        "answers": [
+          {
+            "id": "poll_answer-1634060768179",
+            "sourceValue": "eris_yes",
+            "label": "Yes.",
+            "count": 17325,
+            "percent": 10.3
+          },
+          {
+            "id": "poll_answer-1634060768181",
+            "sourceValue": "eris_no",
+            "label": "No.",
+            "count": 46085,
+            "percent": 27.5
+          },
+          {
+            "id": "poll_answer-1634156902244",
+            "sourceValue": "eris_huh",
+            "label": "What’s an Eris?",
+            "count": 104430,
+            "percent": 62.2
+          }
+        ],
+        "total": 167840
+      },
+      "sourceKind": "nyt-adventure-quiz-step",
+      "sourceTextIds": [
+        "text-1639771227313"
+      ]
+    },
+    {
+      "id": "beat-03-ceres",
+      "sourceStepId": "step-1634928681593",
+      "section": "History",
+      "title": "Ceres Shows Categories Can Change",
+      "narration": "Ceres, like Pluto, is a former planet. The question shifts from one favorite object to a history of names, lists and minimum thresholds.",
+      "questionKey": "ceres",
+      "focusBodies": [
+        "ceres",
+        "vesta"
+      ],
+      "mode": "former-planets",
+      "readerAction": "Look from Ceres to Vesta to see the size and roundness boundary become less clean.",
+      "transition": "Ceres moves forward and Vesta appears as a smaller lumpy boundary case.",
+      "dataFacts": [
+        "Source step name: ceres.",
+        "The source uses Ceres to explain that planet lists changed after asteroids were discovered.",
+        "Vesta is included because the captured source assets include a Vesta GLB and the counterargument discusses lumpy roundness."
+      ],
+      "index": 2,
+      "question": {
+        "id": "multiple_choice_question-1634928681596",
+        "prompt": "What about Ceres? Should Ceres be a planet?",
+        "answers": [
+          {
+            "id": "poll_answer-1634928681598",
+            "sourceValue": "ceres_yes",
+            "label": "Yes.",
+            "count": 15812,
+            "percent": 11.9
+          },
+          {
+            "id": "poll_answer-1634928681600",
+            "sourceValue": "ceres_no",
+            "label": "No.",
+            "count": 56446,
+            "percent": 42.3
+          },
+          {
+            "id": "poll_answer-1634928681602",
+            "sourceValue": "ceres_ugh",
+            "label": "I have never heard of this place. (Wasn’t Ceres the three-headed dog guarding the gates to the Underworld?)",
+            "count": 61106,
+            "percent": 45.8
+          }
+        ],
+        "total": 133364
+      },
+      "sourceKind": "nyt-adventure-quiz-step",
+      "sourceTextIds": []
+    },
+    {
+      "id": "beat-04-moon",
+      "sourceStepId": "step-1634928732199",
+      "section": "Boundary Test",
+      "title": "The Moon Tests the Orbit Rule",
+      "narration": "The Moon is round and larger than Pluto, but it orbits Earth. This makes the definition depend on what a body does, not just what it is.",
+      "questionKey": "moon",
+      "focusBodies": [
+        "moon",
+        "pluto"
+      ],
+      "mode": "orbit-test",
+      "readerAction": "Use the orbit ring to compare a direct solar planet definition with a geophysical one.",
+      "transition": "The Moon gets an orbit ring while Pluto remains visible for scale comparison.",
+      "dataFacts": [
+        "Source step name: moon.",
+        "The source question asks whether Earth's moon should also be called a planet.",
+        "This beat maps the source's dynamical-versus-geophysical distinction into a visible orbit cue."
+      ],
+      "index": 3,
+      "question": {
+        "id": "multiple_choice_question-1634928732202",
+        "prompt": "Last question. Should Earth’s moon be called a planet too?",
+        "answers": [
+          {
+            "id": "poll_answer-1634928732204",
+            "sourceValue": "moon_yes",
+            "label": "Sure, why not? It’s round. It’s bigger than Pluto.",
+            "count": 7388,
+            "percent": 6.3
+          },
+          {
+            "id": "poll_answer-1634928732206",
+            "sourceValue": "moon_no",
+            "label": "No! What part of “moon” do you not understand?",
+            "count": 108965,
+            "percent": 93.7
+          }
+        ],
+        "total": 116353
+      },
+      "sourceKind": "nyt-adventure-quiz-step",
+      "sourceTextIds": []
+    },
+    {
+      "id": "beat-05-outcomes",
+      "sourceStepId": "step-1634915222437",
+      "section": "Answer Type",
+      "title": "Your Answers Pick a Taxonomy",
+      "narration": "Based on the four source questions, the story maps readers into competing definitions: traditional eight, Pluto sentimentalist, a ten-planet compromise, Team Round or a fallback mixed view.",
+      "focusBodies": [
+        "pluto",
+        "eris",
+        "ceres",
+        "moon",
+        "vesta"
+      ],
+      "mode": "lineup",
+      "readerAction": "Read the outcome summaries in the data drawer or continue to the definition dispute.",
+      "transition": "All bodies align on a shared comparison rail.",
+      "dataFacts": [
+        "Source step name: your-planet-type.",
+        "The original story uses conditional conclusions; this adaptation summarizes all major outcome categories instead of requiring VR branching."
+      ],
+      "index": 4,
+      "question": null,
+      "sourceKind": "nyt-adventure-quiz-step",
+      "sourceTextIds": [
+        "text-1639166817567"
+      ]
+    },
+    {
+      "id": "beat-06-definition-dispute",
+      "sourceStepId": "step-1639685561687",
+      "section": "Definition",
+      "title": "What Makes a Planet a Planet?",
+      "narration": "Why it’s so hard to define “planet”\n\nThe crux of the dispute: What makes a planet a planet?\nShould a planet be defined by what it is — some specification of size or composition or shape? Or should it be defined by what it does — that it goes around the sun?\n\nOr both?\n\nThe word “planet” derives from the Greek word for “wanderer.” To the ancients, the Earth seemed to be the obvious unmoving center of the universe.\n\nStars seemed to be fixed points of light on a distant rotating globe, but a few brighter spots stood out against the cosmic background. These were Mercury, Venus, Mars, Jupiter and Saturn. The moon and the sun were originally counted as planets because, although they were immensely larger, they also wandered across the sky.",
+      "focusBodies": [
+        "pluto",
+        "eris",
+        "ceres",
+        "moon",
+        "vesta"
+      ],
+      "mode": "definition-rails",
+      "readerAction": "Compare the two rails: orbit dominance and round-world geology.",
+      "transition": "Bodies sort between two labeled rails without moving the reader.",
+      "dataFacts": [
+        "Source step name: Counterarguments.",
+        "The source frames the dispute as what a planet is versus what it does.",
+        "This beat intentionally avoids a single answer because the source argues the disagreement is scientifically meaningful."
+      ],
+      "index": 5,
+      "question": null,
+      "sourceKind": "nyt-adventure-quiz-step",
+      "sourceTextIds": [
+        "text-1639611976599"
+      ]
+    },
+    {
+      "id": "beat-07-final",
+      "sourceStepId": "step-1641834474359",
+      "section": "Final Poll",
+      "title": "The Definition Is Still Open",
+      "narration": "Final thoughts\n\nScience is not a popularity contest. It can be complicated, and scientists do not always agree. But within the differences of opinion often lie intriguing nuances of knowledge.",
+      "questionKey": "final",
+      "focusBodies": [
+        "pluto",
+        "eris",
+        "ceres",
+        "moon",
+        "vesta"
+      ],
+      "mode": "final-poll",
+      "readerAction": "Use the final poll choices as a summary of the competing definitions.",
+      "transition": "The bodies return to a stable arc and the final answer bars appear.",
+      "dataFacts": [
+        "Source step name: Final-Opinion.",
+        "The final source response says there is no consensus and that changing science may explain the disagreement.",
+        "The prototype closes on ambiguity rather than a forced answer."
+      ],
+      "index": 6,
+      "question": {
+        "id": "multiple_choice_question-1641835000138",
+        "prompt": "Which definition of planets do you prefer now?",
+        "answers": [
+          {
+            "id": "poll_answer-1642015658245",
+            "sourceValue": "answer-1",
+            "label": "The current definition. (But leave space for Planet Nine!)",
+            "count": 34419,
+            "percent": 61.9
+          },
+          {
+            "id": "poll_answer-1642015721821",
+            "sourceValue": "answer-2",
+            "label": "Everything round that directly orbits the sun.",
+            "count": 14092,
+            "percent": 25.3
+          },
+          {
+            "id": "poll_answer-1642015719148",
+            "sourceValue": "answer-3",
+            "label": "Everything round including the large moons.",
+            "count": 1305,
+            "percent": 2.3
+          },
+          {
+            "id": "poll_answer-1642015716573",
+            "sourceValue": "answer-4",
+            "label": "We should just retire the word “planet.”",
+            "count": 5794,
+            "percent": 10.4
+          }
+        ],
+        "total": 55610
+      },
+      "sourceKind": "nyt-adventure-quiz-step",
+      "sourceTextIds": [
+        "text-1641834474360"
+      ]
+    }
+  ]
+}

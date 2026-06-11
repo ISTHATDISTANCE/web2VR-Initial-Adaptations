@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-08T22:35:13.557Z",
+  "phase": "done",
+  "elapsed_ms": 247137,
+  "elapsed": "4m 7s",
+  "discovered": 192,
+  "queued": 0,
+  "active": 0,
+  "processed": 192,
+  "downloaded": 174,
+  "failed": 18,
+  "skipped": 116,
+  "skipped_by_robots": 0,
+  "skipped_by_limits": 0,
+  "skipped_by_relevance": 116,
+  "bytes_downloaded": 56252537,
+  "bytes_downloaded_human": "53.6 MB",
+  "max_depth": 3,
+  "max_candidates": 2000,
+  "output_root": "/Users/lutao/Desktop/web2vr_4/wales-usmnt-world-cup-goal-pulisic/captures/active"
+}

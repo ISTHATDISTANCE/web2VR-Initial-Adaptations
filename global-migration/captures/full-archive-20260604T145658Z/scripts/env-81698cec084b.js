@@ -1,0 +1,1 @@
+export const env={"PUBLIC_BIRDKIT_CSS_SCOPED_CLASS":"g-2024-05-20-newsroom-ethical-journalism-handbook","PUBLIC_BIRDKIT_PROJECT_SLUG":"2024-05-20-newsroom-ethical-journalism-handbook"}

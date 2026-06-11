@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-09T02:12:16.131Z",
+  "phase": "done",
+  "elapsed_ms": 6958,
+  "elapsed": "0m 6s",
+  "discovered": 26,
+  "queued": 0,
+  "active": 0,
+  "processed": 26,
+  "downloaded": 21,
+  "failed": 4,
+  "skipped": 96,
+  "skipped_by_robots": 1,
+  "skipped_by_limits": 0,
+  "skipped_by_relevance": 95,
+  "bytes_downloaded": 3687165,
+  "bytes_downloaded_human": "3.52 MB",
+  "max_depth": 3,
+  "max_candidates": 2000,
+  "output_root": "/Users/lutao/Desktop/web2vr_4/thai-cave-rescue-ar-ul_20260609T021209Z"
+}

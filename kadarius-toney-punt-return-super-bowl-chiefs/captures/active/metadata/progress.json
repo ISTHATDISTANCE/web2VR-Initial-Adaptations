@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-08T18:45:57.365Z",
+  "phase": "done",
+  "elapsed_ms": 18863,
+  "elapsed": "0m 18s",
+  "discovered": 158,
+  "queued": 0,
+  "active": 0,
+  "processed": 158,
+  "downloaded": 149,
+  "failed": 9,
+  "skipped": 293,
+  "skipped_by_robots": 0,
+  "skipped_by_limits": 0,
+  "skipped_by_relevance": 293,
+  "bytes_downloaded": 55127519,
+  "bytes_downloaded_human": "52.6 MB",
+  "max_depth": 3,
+  "max_candidates": 2000,
+  "output_root": "/Users/lutao/Desktop/web2vr_4/kadarius-toney-punt-return-super-bowl-chiefs_20260608T184538Z"
+}

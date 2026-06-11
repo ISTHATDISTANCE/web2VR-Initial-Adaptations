@@ -1,0 +1,253 @@
+:root {
+  color-scheme: dark;
+  --ink: #f3ead9;
+  --muted: #c9d1ca;
+  --panel: rgba(15, 22, 24, 0.86);
+  --panel-strong: rgba(10, 15, 17, 0.95);
+  --border: rgba(243, 234, 217, 0.24);
+  --ember: #8b684f;
+  --flame: #e6a443;
+  --sky: #5ab0c8;
+  --pine: #8ea66f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background: #0f1618;
+  color: var(--ink);
+  font-family: "nyt-franklin", "Franklin Gothic Medium", Arial, Helvetica, sans-serif;
+}
+
+button {
+  min-height: 38px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: rgba(247, 239, 228, 0.1);
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+}
+
+button:hover,
+button:focus-visible {
+  background: rgba(106, 185, 200, 0.18);
+  outline: 2px solid rgba(106, 185, 200, 0.52);
+  outline-offset: 2px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+#scene {
+  position: fixed;
+  inset: 0;
+}
+
+#scene canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#hud {
+  position: fixed;
+  left: 24px;
+  top: 24px;
+  z-index: 10;
+  display: flex;
+  width: min(485px, calc(100vw - 48px));
+  max-height: calc(100vh - 48px);
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: 0 22px 62px rgba(0, 0, 0, 0.34);
+  backdrop-filter: blur(18px);
+}
+
+.story-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+#sectionLabel {
+  overflow-wrap: anywhere;
+}
+
+#beatCounter,
+#pageCounter {
+  flex: 0 0 auto;
+  color: var(--flame);
+}
+
+#beatTitle {
+  margin: 0;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+#beatText {
+  overflow: auto;
+  padding-right: 4px;
+  color: #f1e8da;
+  font-size: 15px;
+  line-height: 1.48;
+}
+
+#beatText p {
+  margin: 0 0 12px;
+}
+
+#pageCounter {
+  min-height: 16px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+#nextButton {
+  border-color: rgba(230, 164, 67, 0.74);
+  background: rgba(230, 164, 67, 0.23);
+}
+
+#dataDrawer {
+  position: fixed;
+  right: 24px;
+  top: 24px;
+  z-index: 9;
+  display: none;
+  width: min(405px, calc(100vw - 48px));
+  max-height: calc(100vh - 48px);
+  overflow: auto;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel-strong);
+  box-shadow: 0 22px 62px rgba(0, 0, 0, 0.32);
+}
+
+#dataDrawer.visible {
+  display: block;
+}
+
+#dataDrawer h2 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+#dataDrawer .drawer-meta {
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+#dataDrawer ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 18px;
+}
+
+#dataDrawer li {
+  color: #f1e8da;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+#dataDrawer strong {
+  color: var(--flame);
+}
+
+#loading {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  z-index: 20;
+  transform: translate(-50%, -50%);
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel-strong);
+  color: var(--ink);
+  font-size: 14px;
+}
+
+body.ready #loading {
+  display: none;
+}
+
+.vr-entry-button {
+  left: auto !important;
+  right: 24px !important;
+  bottom: 24px !important;
+  z-index: 12 !important;
+  transform: none !important;
+}
+
+@media (max-width: 760px) {
+  #hud {
+    left: 12px;
+    right: 12px;
+    top: auto;
+    bottom: 12px;
+    width: auto;
+    max-height: 54vh;
+    padding: 14px;
+  }
+
+  #beatTitle {
+    font-size: 20px;
+  }
+
+  #beatText {
+    font-size: 14px;
+  }
+
+  #dataDrawer {
+    left: 12px;
+    right: 12px;
+    top: 12px;
+    width: auto;
+    max-height: 39vh;
+  }
+
+  .vr-entry-button {
+    top: 12px !important;
+    right: 12px !important;
+    bottom: auto !important;
+    max-width: 170px !important;
+  }
+}

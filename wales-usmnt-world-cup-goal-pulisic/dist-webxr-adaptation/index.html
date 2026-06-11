@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pulisic U.S. Goal WebXR Adaptation</title>
+    <link rel="icon" href="data:," />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/node_modules/three/build/three.module.js",
+          "three/examples/jsm/": "/node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" crossorigin src="/wales-usmnt-world-cup-goal-pulisic/dist-webxr-adaptation/assets/index-BhKjvJ5i.js"></script>
+    <link rel="stylesheet" crossorigin href="/wales-usmnt-world-cup-goal-pulisic/dist-webxr-adaptation/assets/index-DCRfuyAC.css">
+  </head>
+  <body>
+    <main id="app">
+      <div id="scene" aria-label="WebXR soccer goal scene"></div>
+      <section id="hud" aria-live="polite">
+        <div class="story-meta">
+          <span id="sectionLabel">Loading</span>
+          <span id="beatCounter">0 / 0</span>
+        </div>
+        <h1 id="beatTitle">Loading story</h1>
+        <div id="beatText"></div>
+        <div id="pageCounter"></div>
+        <div class="controls">
+          <button id="backButton" type="button">Back</button>
+          <button id="replayButton" type="button">Replay</button>
+          <button id="pauseButton" type="button">Pause</button>
+          <button id="dataButton" type="button" aria-pressed="false">Notes</button>
+          <button id="nextButton" type="button">Next</button>
+        </div>
+      </section>
+      <aside id="dataDrawer" aria-label="Beat notes"></aside>
+      <div id="loading">Loading goal reconstruction</div>
+    </main>
+
+  </body>
+</html>

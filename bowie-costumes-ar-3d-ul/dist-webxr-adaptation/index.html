@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>David Bowie Costumes WebXR Adaptation</title>
+    <link rel="icon" href="data:," />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/node_modules/three/build/three.module.js",
+          "three/examples/jsm/": "/node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" crossorigin src="/bowie-costumes-ar-3d-ul/dist-webxr-adaptation/assets/index-JniGoPID.js"></script>
+    <link rel="stylesheet" crossorigin href="/bowie-costumes-ar-3d-ul/dist-webxr-adaptation/assets/index-C8ItlVR7.css">
+  </head>
+  <body>
+    <main id="app">
+      <div id="scene" aria-label="WebXR David Bowie costume gallery scene"></div>
+      <section id="hud" aria-live="polite">
+        <div class="story-meta">
+          <span id="sectionLabel">Loading</span>
+          <span id="beatCounter">0 / 0</span>
+        </div>
+        <h1 id="beatTitle">Loading story</h1>
+        <div id="beatText"></div>
+        <div id="pageCounter"></div>
+        <div class="controls">
+          <button id="backButton" type="button">Back</button>
+          <button id="replayButton" type="button">Replay</button>
+          <button id="pauseButton" type="button">Pause</button>
+          <button id="dataButton" type="button" aria-pressed="false">Notes</button>
+          <button id="nextButton" type="button">Next</button>
+        </div>
+      </section>
+      <aside id="dataDrawer" aria-label="Beat notes"></aside>
+      <div id="loading">Loading Bowie costume gallery</div>
+    </main>
+
+  </body>
+</html>

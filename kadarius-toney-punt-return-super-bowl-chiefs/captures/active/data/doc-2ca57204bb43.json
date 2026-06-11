@@ -1,0 +1,109 @@
+{
+  "body": [
+    {
+      "type": "imr-webgl",
+      "value": {
+        "pixel-height": "15000",
+        "markers": [
+          {
+            "text": "Toney",
+            "type": "regular",
+            "id": "toney-marker-3d"
+          },
+          {
+            "text": "Pascal",
+            "type": "regular",
+            "id": "pascal-marker-3d"
+          }
+        ],
+        "slides": [
+          {
+            "percentage": "0.04",
+            "id": "slide-1-from-doc",
+            "text": "GLENDALE, Ariz. — The Kansas City Chiefs won their second Super Bowl in four seasons after rallying back from a double-digit halftime deficit against the Philadelphia Eagles. The game began to turn in their favor during a series of plays in the fourth quarter, when some unlikely heroes responded to quarterback Patrick Mahomes’s halftime rallying cry."
+          },
+          {
+            "percentage": "0.08",
+            "id": "slide-2-from-doc",
+            "text": "With just over 10 minutes to play, the Eagles punted the ball back to Kansas City for only the second time. Receiver Kadarius Toney, who had given Kansas City its first lead of the game on his team’s previous drive, lined up deep to receive the punt."
+          },
+          {
+            "percentage": "0.13",
+            "id": "slide-3-from-doc",
+            "text": "The punt shanked off the foot of Arryn Siposs, the Eagles punter. Toney scooped up the low ball at Kansas City’s 30-yard line, outside the left hash marks."
+          },
+          {
+            "percentage": "0.17",
+            "id": "slide-4-from-doc",
+            "text": "Toney staggered forward and quickly ran into a cluster of Eagles players. He looked cornered. But Toney said he saw “blood in the water.” He knew there was open field to his right — if he could get there."
+          },
+          {
+            "percentage": "0.24",
+            "id": "slide-5-from-doc",
+            "text": "Toney’s momentum had been carrying him to the left. As he reversed course, Zach Pascal, an Eagles receiver playing on the punt coverage team, dove at him."
+          },
+          {
+            "percentage": "0.34",
+            "id": "slide-6-from-doc",
+            "text": "Toney slipped past Pascal and saw white jerseys to his right — his wall of blockers."
+          },
+          {
+            "percentage": "0.4",
+            "id": "slide-7-from-doc",
+            "text": "Toney scooted horizontally along the 35-yard line, using the speed that made him a first-round draft pick. “I know what I can do with the ball in my hands,” said Toney, whom the Giants traded to Kansas City in the middle of the season."
+          },
+          {
+            "percentage": "0.45",
+            "id": "slide-8-from-doc",
+            "text": "With the ball in his right hand, Toney continued his sprint outside the numbers on the right side of the field. At the 50-yard line, Kansas City tight end Jody Fortson blocked Siposs, the punter, to clear his path."
+          },
+          {
+            "percentage": "0.55",
+            "id": "slide-9-from-doc",
+            "text": "Another block, this one by Kansas City linebacker Darius Harris, set off a domino effect that knocked over multiple Eagles players."
+          },
+          {
+            "percentage": "0.62",
+            "id": "slide-10-from-doc",
+            "text": "Toney was eyeing the end zone, but he finally ran out of room at Philadelphia’s 5-yard line, where Siposs pushed him out of bounds. The 65-yard return was the longest in Super Bowl history."
+          },
+          {
+            "percentage": "0.68",
+            "id": "slide-11-from-doc",
+            "text": "Primed to score, Mahomes led the Kansas City offense back onto the field. Kansas City gained a yard on a first-down run, then Mahomes threw an incomplete pass on a failed gadget play, setting up third-and-goal from the 4-yard line."
+          },
+          {
+            "percentage": "0.71",
+            "id": "slide-12-from-doc",
+            "text": "Skyy Moore, a second-round draft pick who had not scored a touchdown all season, lined up at the top of Kansas City’s offensive formation."
+          },
+          {
+            "percentage": "0.74",
+            "id": "slide-13-from-doc",
+            "text": "In a play designed to take advantage of Philadelphia’s man-to-man coverage, Moore ran toward the middle of the field, bringing Avonte Maddox, the Eagles defensive back, with him."
+          },
+          {
+            "percentage": "0.77",
+            "id": "slide-14-from-doc",
+            "text": "Moore then made a hairpin turn when he got to the hash marks and ran back toward the sideline. No one followed him, leaving Moore wide open for the 4-yard touchdown catch that gave Kansas City a 35-27 lead with 9:22 to play."
+          },
+          {
+            "percentage": "0.9",
+            "id": "slide-15-from-doc",
+            "text": "After the Eagles tied up the game on their next drive, Kansas City kicked a field goal with 8 seconds left, securing the 38-35 win."
+          },
+          {
+            "percentage": "0.95",
+            "id": "slide-16-from-doc",
+            "text": "Mahomes was named the M.V.P., to no one’s surprise. But on a night when Kansas City needed everything it had, a midseason pick-up and a rookie met the moment."
+          }
+        ]
+      }
+    }
+  ],
+  "meta": {
+    "id": "1dTJhGgU1_8u1XOIea6UL8K8nElPOZeHzJ8-9W7gmlTo",
+    "title": "2023-02-10-2023-superbowl-pano-embed",
+    "revisionId": "ABFxVSlT3eZMSv5KAB-BAGlBYFKcaWqimtFAQC7OzEWzG1pMdQG3Ke7xvDEGhAEptllvIIDgPsP7OpIwxndN6Q"
+  }
+}

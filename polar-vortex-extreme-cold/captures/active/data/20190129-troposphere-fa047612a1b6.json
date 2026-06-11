@@ -1,0 +1,10 @@
+{
+  "source": "http://nomads.ncep.noaa.gov",
+  "date": "2019-01-20T00:00Z",
+  "width": 1440,
+  "height": 720,
+  "uMin": -28.9477,
+  "uMax": 63.2523,
+  "vMin": -54.6351,
+  "vMax": 46.6649
+}

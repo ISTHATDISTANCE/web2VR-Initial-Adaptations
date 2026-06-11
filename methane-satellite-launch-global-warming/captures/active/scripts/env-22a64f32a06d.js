@@ -1,0 +1,1 @@
+export const env={"PUBLIC_BIRDKIT_PROJECT_SLUG":"2024-02-20-methanesat-3d","PUBLIC_BIRDKIT_CSS_SCOPED_CLASS":"g-2024-02-20-methanesat-3d"}

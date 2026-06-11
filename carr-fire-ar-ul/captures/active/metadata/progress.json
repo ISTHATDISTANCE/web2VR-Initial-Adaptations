@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-09T01:28:25.880Z",
+  "phase": "done",
+  "elapsed_ms": 22272,
+  "elapsed": "0m 22s",
+  "discovered": 63,
+  "queued": 0,
+  "active": 0,
+  "processed": 63,
+  "downloaded": 55,
+  "failed": 7,
+  "skipped": 101,
+  "skipped_by_robots": 1,
+  "skipped_by_limits": 0,
+  "skipped_by_relevance": 100,
+  "bytes_downloaded": 68895195,
+  "bytes_downloaded_human": "65.7 MB",
+  "max_depth": 3,
+  "max_candidates": 2000,
+  "output_root": "/Users/lutao/Desktop/web2vr_4/carr-fire-ar-ul_20260609T012803Z"
+}

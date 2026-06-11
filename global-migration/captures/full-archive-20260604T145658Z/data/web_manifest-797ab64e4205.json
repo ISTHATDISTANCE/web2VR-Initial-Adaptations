@@ -1,0 +1,15 @@
+
+{
+  "short_name": "Google Pay",
+  "name": "Google Pay",
+  "icons": [{
+    "src": "https://www.gstatic.com/instantbuy/svg/transparent_square.svg"
+  }],
+  "serviceworker": {
+    "src": "/gp/p/service_worker.js",
+    "use_cache": false
+  },
+  "payment": {
+    "supported_delegations": ["payerName", "payerEmail", "payerPhone"]
+  }
+}

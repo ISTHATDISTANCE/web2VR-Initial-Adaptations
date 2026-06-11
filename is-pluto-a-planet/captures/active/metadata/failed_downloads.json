@@ -1,0 +1,1277 @@
+[
+  {
+    "asset_url": "https://int.nyt.com/data/godzown/2021-10-12-pluto-adventure-production-analytics/stats.json",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "absolute URL in text"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-articleLarge.png",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-jumbo.png",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-master315.png",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-master495.png",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-square640.png",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-superJumbo.png",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-thumbLarge.png",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2016/11/17/science/17pluto-color/17pluto-color-thumbStandard.png",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-articleLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-jumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-master315.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-master495.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-square640.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-superJumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-thumbLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2019/08/28/science/28now-pluto1/merlin_142187880_04dfa65d-7d16-483b-ae7e-90e440f354c6-thumbStandard.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-articleLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-jumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-master315.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-master495.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-square640.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-superJumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-thumbLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-brown/PLUTO-interactive-brown-thumbStandard.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-articleLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-jumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-master315.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-master495.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-square640.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-superJumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-thumbLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-ceres/PLUTO-interactive-ceres-thumbStandard.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-articleLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-jumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-master315.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-master495.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-square640.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-superJumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-thumbLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-copernicus/PLUTO-interactive-copernicus-thumbStandard.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-articleLarge-v3.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-jumbo-v3.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-master315-v3.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-master495-v3.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-square640-v3.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-superJumbo-v3.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-thumbLarge-v3.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-levison/PLUTO-interactive-levison-thumbStandard-v3.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-articleLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-jumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-master315.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-master495.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-square640.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-superJumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-thumbLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-metzger/PLUTO-interactive-metzger-thumbStandard.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-articleLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-jumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-master315.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-master495.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-square640.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-superJumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-thumbLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-moon/merlin_195170199_28ae5043-5484-460b-9c68-f16fdeddd8d4-thumbStandard.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-articleLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-jumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-master315.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-master495.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-square640.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-superJumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-thumbLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/11/22/science/PLUTO-interactive-tombaugh/PLUTO-interactive-tombaugh-thumbStandard.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/15/science/pluto-comparison/pluto-comparison-articleLarge-v5.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/15/science/pluto-comparison/pluto-comparison-jumbo-v5.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/15/science/pluto-comparison/pluto-comparison-master315-v5.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/15/science/pluto-comparison/pluto-comparison-master495-v5.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/15/science/pluto-comparison/pluto-comparison-superJumbo-v5.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/15/science/pluto-comparison/pluto-comparison-thumbLarge-v7.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/15/science/pluto-comparison/pluto-comparison-thumbStandard-v7.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/29/science/pluto-planetnine/pluto-planetnine-articleLarge.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/29/science/pluto-planetnine/pluto-planetnine-jumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/29/science/pluto-planetnine/pluto-planetnine-master315.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/29/science/pluto-planetnine/pluto-planetnine-master495.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/29/science/pluto-planetnine/pluto-planetnine-superJumbo.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/29/science/pluto-planetnine/pluto-planetnine-thumbLarge-v2.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/images/2021/12/29/science/pluto-planetnine/pluto-planetnine-thumbStandard-v2.jpg",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "unexpected_html_or_block_page",
+    "discovery_depth": 0,
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "notes": [
+      "absolute URL in text",
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/u002F/u002Fstatic01.nyt.com/u002Fimages/u002F2016/u002F11/u002F17/u002Fscience/u002F17pluto-color/u002F17pluto-color-square640.png",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/u002F/u002Fwww.nytimes.com/u002Finteractive/u002F2022/u002Fscience/u002Fis-pluto-a-planet.html",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  },
+  {
+    "asset_url": "https://www.nytimes.com/u002Finteractive/u002F2022/u002Fscience/u002Fis-pluto-a-planet.html",
+    "source_types": [
+      "html_reference",
+      "inline_script_reference"
+    ],
+    "reason": "download_failed",
+    "discovery_depth": 0,
+    "status": 404,
+    "message": "HTTP 404 Not Found",
+    "notes": [
+      "quoted asset-like path"
+    ]
+  }
+]

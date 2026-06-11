@@ -1,0 +1,502 @@
+{
+  "id": "kadarius-toney-punt-return-super-bowl-chiefs-webxr",
+  "title": "See How Kansas City Secured Its Comeback With a 65-Yard Punt Return",
+  "byline": "By Weiyi Cai, Or Fleisher, Malika Khurana, Mark McKeague, Yuliya Parshina-Kottas, Pablo Robles, Bedel Saget and Jenny Vrentas\nFeb. 13, 2023",
+  "sourceUrl": "https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html",
+  "sourceTitle": "Kadarius Toney’s 65-Yard Punt Return Secures Chiefs’ Super Bowl Comeback - The New York Times",
+  "assetRoot": "/kadarius-toney-punt-return-super-bowl-chiefs/captures/active",
+  "colors": {
+    "chiefsRed": "#d94332",
+    "chiefsGold": "#f4c542",
+    "field": "#326a43",
+    "eaglesSilver": "#d8d8d2",
+    "route": "#f4c542",
+    "redZone": "#6bb6ff",
+    "neutral": "#f8f1e7"
+  },
+  "assets": {
+    "momentModel": "models/3d_moment_superbowl_2023-0014-098857832e4c.glb",
+    "heroImage": "textures/kadarius-toney-punt-return-super-bowl-chiefs-promo-videoSixteenByNine3000-a7a9e520c68c.jpg",
+    "socialImage": "textures/kadarius-toney-punt-return-super-bowl-chiefs-promo-facebookJumbo-9b1e885ee827.jpg"
+  },
+  "assetRoles": [
+    "3D Super Bowl moment GLB: primary WebXR field reconstruction, including field, player and ball nodes.",
+    "GLB player_19 and ball: staged as Toney and the carried football based on the source marker and object positions.",
+    "GLB player_3: staged as Pascal, matching the source Pascal marker near Toney's first reversal.",
+    "Promo and sequence textures: retained captured assets for provenance and supporting visual reference.",
+    "Doc and story-structure metadata: source of the 16 ordered scroll beats and their original text."
+  ],
+  "modelNodes": [
+    "field_lines",
+    "field_plane",
+    "player_89",
+    "player_32",
+    "player_57",
+    "player_3",
+    "player_19",
+    "ball"
+  ],
+  "keyPlayers": {
+    "toney": {
+      "label": "Toney",
+      "nodeName": "player_19",
+      "role": "Receiver Kadarius Toney fields the punt and returns it 65 yards."
+    },
+    "pascal": {
+      "label": "Pascal",
+      "nodeName": "player_3",
+      "role": "Zach Pascal dives during Toney's change of direction."
+    },
+    "ball": {
+      "label": "Ball",
+      "nodeName": "ball",
+      "role": "The football anchors the low-punt pickup and return path."
+    }
+  },
+  "route": [
+    {
+      "id": "catch",
+      "label": "KC 30",
+      "x": 23.3,
+      "y": 0.22,
+      "z": 23.6,
+      "role": "Toney fields the low punt near Kansas City's 30-yard line."
+    },
+    {
+      "id": "cornered",
+      "label": "Traffic",
+      "x": 21.3,
+      "y": 0.22,
+      "z": 25.4,
+      "role": "Eagles coverage closes in, including Pascal near the first cut."
+    },
+    {
+      "id": "reverse",
+      "label": "Reverse",
+      "x": 24.5,
+      "y": 0.22,
+      "z": 31.2,
+      "role": "Toney changes direction toward open field on his right."
+    },
+    {
+      "id": "wall",
+      "label": "Wall",
+      "x": 32.5,
+      "y": 0.22,
+      "z": 33.4,
+      "role": "Kansas City blockers form the lane."
+    },
+    {
+      "id": "numbers",
+      "label": "Right numbers",
+      "x": 40.5,
+      "y": 0.22,
+      "z": 34.6,
+      "role": "The return stretches horizontally before turning upfield."
+    },
+    {
+      "id": "midfield",
+      "label": "50",
+      "x": 47.5,
+      "y": 0.22,
+      "z": 33.6,
+      "role": "The punter is blocked near midfield in the story sequence."
+    },
+    {
+      "id": "domino",
+      "label": "Domino",
+      "x": 52.8,
+      "y": 0.22,
+      "z": 31.2,
+      "role": "A second block produces a chain reaction among Eagles players."
+    },
+    {
+      "id": "phi5",
+      "label": "PHI 5",
+      "x": 57.5,
+      "y": 0.22,
+      "z": 27.5,
+      "role": "The record return ends when Toney is pushed out at Philadelphia's 5-yard line."
+    }
+  ],
+  "redZoneRoute": [
+    {
+      "x": 45.5,
+      "y": 0.35,
+      "z": 14
+    },
+    {
+      "x": 42.5,
+      "y": 0.35,
+      "z": 20.8
+    },
+    {
+      "x": 47,
+      "y": 0.35,
+      "z": 24.8
+    },
+    {
+      "x": 54.5,
+      "y": 0.35,
+      "z": 21.5
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat-01-slide-1-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-1-from-doc",
+      "sourceProgress": 0.04,
+      "section": "Setup",
+      "title": "The comeback hinged on special teams",
+      "verbatimText": "GLENDALE, Ariz. — The Kansas City Chiefs won their second Super Bowl in four seasons after rallying back from a double-digit halftime deficit against the Philadelphia Eagles. The game began to turn in their favor during a series of plays in the fourth quarter, when some unlikely heroes responded to quarterback Patrick Mahomes’s halftime rallying cry.",
+      "routeProgress": 0.02,
+      "visualMode": "overview",
+      "highlightNodes": [
+        "player_19",
+        "ball"
+      ],
+      "readerAction": "Follow the gold return path across the reconstructed field without moving your viewpoint.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: slide-1-from-doc at scroll percentage 0.04.",
+        "The captured GLB preserves the field, player and ball positions for the Toney/Pascal moment; the gold line restages the full return path for VR clarity.",
+        "Highlighted GLB nodes: player_19, ball."
+      ]
+    },
+    {
+      "id": "beat-02-slide-2-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-2-from-doc",
+      "sourceProgress": 0.08,
+      "section": "Punt Return",
+      "title": "Toney waits for the second Eagles punt",
+      "verbatimText": "With just over 10 minutes to play, the Eagles punted the ball back to Kansas City for only the second time. Receiver Kadarius Toney, who had given Kansas City its first lead of the game on his team’s previous drive, lined up deep to receive the punt.",
+      "routeProgress": 0.08,
+      "visualMode": "punt-setup",
+      "highlightNodes": [
+        "player_19",
+        "ball"
+      ],
+      "readerAction": "Follow the gold return path across the reconstructed field without moving your viewpoint.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: slide-2-from-doc at scroll percentage 0.08.",
+        "The captured GLB preserves the field, player and ball positions for the Toney/Pascal moment; the gold line restages the full return path for VR clarity.",
+        "Highlighted GLB nodes: player_19, ball."
+      ]
+    },
+    {
+      "id": "beat-03-slide-3-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-3-from-doc",
+      "sourceProgress": 0.13,
+      "section": "Punt Return",
+      "title": "A low punt reaches the Kansas City 30",
+      "verbatimText": "The punt shanked off the foot of Arryn Siposs, the Eagles punter. Toney scooped up the low ball at Kansas City’s 30-yard line, outside the left hash marks.",
+      "routeProgress": 0.14,
+      "visualMode": "low-ball",
+      "highlightNodes": [
+        "player_19",
+        "ball"
+      ],
+      "readerAction": "Follow the gold return path across the reconstructed field without moving your viewpoint.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: slide-3-from-doc at scroll percentage 0.13.",
+        "The captured GLB preserves the field, player and ball positions for the Toney/Pascal moment; the gold line restages the full return path for VR clarity.",
+        "Highlighted GLB nodes: player_19, ball."
+      ]
+    },
+    {
+      "id": "beat-04-slide-4-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-4-from-doc",
+      "sourceProgress": 0.17,
+      "section": "Punt Return",
+      "title": "Toney looks cornered",
+      "verbatimText": "Toney staggered forward and quickly ran into a cluster of Eagles players. He looked cornered. But Toney said he saw “blood in the water.” He knew there was open field to his right — if he could get there.",
+      "routeProgress": 0.22,
+      "visualMode": "pressure",
+      "highlightNodes": [
+        "player_19",
+        "player_3",
+        "ball"
+      ],
+      "readerAction": "Follow the gold return path across the reconstructed field without moving your viewpoint.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: slide-4-from-doc at scroll percentage 0.17.",
+        "The captured GLB preserves the field, player and ball positions for the Toney/Pascal moment; the gold line restages the full return path for VR clarity.",
+        "Highlighted GLB nodes: player_19, player_3, ball."
+      ]
+    },
+    {
+      "id": "beat-05-slide-5-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-5-from-doc",
+      "sourceProgress": 0.24,
+      "section": "Punt Return",
+      "title": "The reverse begins",
+      "verbatimText": "Toney’s momentum had been carrying him to the left. As he reversed course, Zach Pascal, an Eagles receiver playing on the punt coverage team, dove at him.",
+      "routeProgress": 0.3,
+      "visualMode": "reverse",
+      "highlightNodes": [
+        "player_19",
+        "player_3"
+      ],
+      "readerAction": "Follow the gold return path across the reconstructed field without moving your viewpoint.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: slide-5-from-doc at scroll percentage 0.24.",
+        "The captured GLB preserves the field, player and ball positions for the Toney/Pascal moment; the gold line restages the full return path for VR clarity.",
+        "Highlighted GLB nodes: player_19, player_3."
+      ]
+    },
+    {
+      "id": "beat-06-slide-6-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-6-from-doc",
+      "sourceProgress": 0.34,
+      "section": "Punt Return",
+      "title": "A wall of blockers appears",
+      "verbatimText": "Toney slipped past Pascal and saw white jerseys to his right — his wall of blockers.",
+      "routeProgress": 0.38,
+      "visualMode": "blocker-wall",
+      "highlightNodes": [
+        "player_19",
+        "player_89",
+        "player_32"
+      ],
+      "readerAction": "Follow the gold return path across the reconstructed field without moving your viewpoint.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: slide-6-from-doc at scroll percentage 0.34.",
+        "The captured GLB preserves the field, player and ball positions for the Toney/Pascal moment; the gold line restages the full return path for VR clarity.",
+        "Highlighted GLB nodes: player_19, player_89, player_32."
+      ]
+    },
+    {
+      "id": "beat-07-slide-7-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-7-from-doc",
+      "sourceProgress": 0.4,
+      "section": "Punt Return",
+      "title": "The run turns horizontal",
+      "verbatimText": "Toney scooted horizontally along the 35-yard line, using the speed that made him a first-round draft pick. “I know what I can do with the ball in my hands,” said Toney, whom the Giants traded to Kansas City in the middle of the season.",
+      "routeProgress": 0.48,
+      "visualMode": "sprint",
+      "highlightNodes": [
+        "player_19"
+      ],
+      "readerAction": "Follow the gold return path across the reconstructed field without moving your viewpoint.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: slide-7-from-doc at scroll percentage 0.4.",
+        "The captured GLB preserves the field, player and ball positions for the Toney/Pascal moment; the gold line restages the full return path for VR clarity.",
+        "Highlighted GLB nodes: player_19."
+      ]
+    },
+    {
+      "id": "beat-08-slide-8-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-8-from-doc",
+      "sourceProgress": 0.45,
+      "section": "Punt Return",
+      "title": "A block clears midfield",
+      "verbatimText": "With the ball in his right hand, Toney continued his sprint outside the numbers on the right side of the field. At the 50-yard line, Kansas City tight end Jody Fortson blocked Siposs, the punter, to clear his path.",
+      "routeProgress": 0.6,
+      "visualMode": "midfield-block",
+      "highlightNodes": [
+        "player_19",
+        "player_89"
+      ],
+      "readerAction": "Follow the gold return path across the reconstructed field without moving your viewpoint.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: slide-8-from-doc at scroll percentage 0.45.",
+        "The captured GLB preserves the field, player and ball positions for the Toney/Pascal moment; the gold line restages the full return path for VR clarity.",
+        "Highlighted GLB nodes: player_19, player_89."
+      ]
+    },
+    {
+      "id": "beat-09-slide-9-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-9-from-doc",
+      "sourceProgress": 0.55,
+      "section": "Punt Return",
+      "title": "The domino block",
+      "verbatimText": "Another block, this one by Kansas City linebacker Darius Harris, set off a domino effect that knocked over multiple Eagles players.",
+      "routeProgress": 0.7,
+      "visualMode": "domino",
+      "highlightNodes": [
+        "player_19",
+        "player_57",
+        "player_32"
+      ],
+      "readerAction": "Follow the gold return path across the reconstructed field without moving your viewpoint.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: slide-9-from-doc at scroll percentage 0.55.",
+        "The captured GLB preserves the field, player and ball positions for the Toney/Pascal moment; the gold line restages the full return path for VR clarity.",
+        "Highlighted GLB nodes: player_19, player_57, player_32."
+      ]
+    },
+    {
+      "id": "beat-10-slide-10-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-10-from-doc",
+      "sourceProgress": 0.62,
+      "section": "Record Return",
+      "title": "The longest Super Bowl punt return",
+      "verbatimText": "Toney was eyeing the end zone, but he finally ran out of room at Philadelphia’s 5-yard line, where Siposs pushed him out of bounds. The 65-yard return was the longest in Super Bowl history.",
+      "routeProgress": 0.82,
+      "visualMode": "record-return",
+      "highlightNodes": [
+        "player_19",
+        "ball"
+      ],
+      "readerAction": "Follow the gold return path across the reconstructed field without moving your viewpoint.",
+      "transition": "route-advance",
+      "dataFacts": [
+        "Source slide: slide-10-from-doc at scroll percentage 0.62.",
+        "The captured GLB preserves the field, player and ball positions for the Toney/Pascal moment; the gold line restages the full return path for VR clarity.",
+        "Highlighted GLB nodes: player_19, ball."
+      ]
+    },
+    {
+      "id": "beat-11-slide-11-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-11-from-doc",
+      "sourceProgress": 0.68,
+      "section": "Red Zone",
+      "title": "Mahomes inherits goal-to-go",
+      "verbatimText": "Primed to score, Mahomes led the Kansas City offense back onto the field. Kansas City gained a yard on a first-down run, then Mahomes threw an incomplete pass on a failed gadget play, setting up third-and-goal from the 4-yard line.",
+      "routeProgress": 0.86,
+      "visualMode": "red-zone",
+      "highlightNodes": [
+        "player_19"
+      ],
+      "readerAction": "Keep the field in view while the inset red-zone route explains the scoring sequence that followed.",
+      "transition": "red-zone-advance",
+      "dataFacts": [
+        "Source slide: slide-11-from-doc at scroll percentage 0.68.",
+        "The source article moves from the punt return to Kansas City's red-zone touchdown and final field goal; the inset route keeps that causal sequence visible.",
+        "Highlighted GLB nodes: player_19."
+      ]
+    },
+    {
+      "id": "beat-12-slide-12-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-12-from-doc",
+      "sourceProgress": 0.71,
+      "section": "Red Zone",
+      "title": "Moore lines up outside",
+      "verbatimText": "Skyy Moore, a second-round draft pick who had not scored a touchdown all season, lined up at the top of Kansas City’s offensive formation.",
+      "routeProgress": 0.9,
+      "visualMode": "red-zone",
+      "highlightNodes": [
+        "player_89",
+        "player_32"
+      ],
+      "readerAction": "Keep the field in view while the inset red-zone route explains the scoring sequence that followed.",
+      "transition": "red-zone-advance",
+      "dataFacts": [
+        "Source slide: slide-12-from-doc at scroll percentage 0.71.",
+        "The source article moves from the punt return to Kansas City's red-zone touchdown and final field goal; the inset route keeps that causal sequence visible.",
+        "Highlighted GLB nodes: player_89, player_32."
+      ]
+    },
+    {
+      "id": "beat-13-slide-13-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-13-from-doc",
+      "sourceProgress": 0.74,
+      "section": "Red Zone",
+      "title": "Man coverage follows the first move",
+      "verbatimText": "In a play designed to take advantage of Philadelphia’s man-to-man coverage, Moore ran toward the middle of the field, bringing Avonte Maddox, the Eagles defensive back, with him.",
+      "routeProgress": 0.94,
+      "visualMode": "coverage",
+      "highlightNodes": [
+        "player_89",
+        "player_32"
+      ],
+      "readerAction": "Keep the field in view while the inset red-zone route explains the scoring sequence that followed.",
+      "transition": "red-zone-advance",
+      "dataFacts": [
+        "Source slide: slide-13-from-doc at scroll percentage 0.74.",
+        "The source article moves from the punt return to Kansas City's red-zone touchdown and final field goal; the inset route keeps that causal sequence visible.",
+        "Highlighted GLB nodes: player_89, player_32."
+      ]
+    },
+    {
+      "id": "beat-14-slide-14-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-14-from-doc",
+      "sourceProgress": 0.77,
+      "section": "Touchdown",
+      "title": "The hairpin route breaks free",
+      "verbatimText": "Moore then made a hairpin turn when he got to the hash marks and ran back toward the sideline. No one followed him, leaving Moore wide open for the 4-yard touchdown catch that gave Kansas City a 35-27 lead with 9:22 to play.",
+      "routeProgress": 0.98,
+      "visualMode": "touchdown",
+      "highlightNodes": [
+        "player_89",
+        "player_32"
+      ],
+      "readerAction": "Keep the field in view while the inset red-zone route explains the scoring sequence that followed.",
+      "transition": "red-zone-advance",
+      "dataFacts": [
+        "Source slide: slide-14-from-doc at scroll percentage 0.77.",
+        "The source article moves from the punt return to Kansas City's red-zone touchdown and final field goal; the inset route keeps that causal sequence visible.",
+        "Highlighted GLB nodes: player_89, player_32."
+      ]
+    },
+    {
+      "id": "beat-15-slide-15-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-15-from-doc",
+      "sourceProgress": 0.9,
+      "section": "Finish",
+      "title": "The late field goal finishes it",
+      "verbatimText": "After the Eagles tied up the game on their next drive, Kansas City kicked a field goal with 8 seconds left, securing the 38-35 win.",
+      "routeProgress": 1,
+      "visualMode": "finish",
+      "highlightNodes": [
+        "player_19",
+        "player_89",
+        "player_32"
+      ],
+      "readerAction": "Keep the field in view while the inset red-zone route explains the scoring sequence that followed.",
+      "transition": "red-zone-advance",
+      "dataFacts": [
+        "Source slide: slide-15-from-doc at scroll percentage 0.9.",
+        "The source article moves from the punt return to Kansas City's red-zone touchdown and final field goal; the inset route keeps that causal sequence visible.",
+        "Highlighted GLB nodes: player_19, player_89, player_32."
+      ]
+    },
+    {
+      "id": "beat-16-slide-16-from-doc",
+      "sourceKind": "imr-webgl-slide",
+      "sourceId": "slide-16-from-doc",
+      "sourceProgress": 0.95,
+      "section": "Aftermath",
+      "title": "A midseason pickup and a rookie meet the moment",
+      "verbatimText": "Mahomes was named the M.V.P., to no one’s surprise. But on a night when Kansas City needed everything it had, a midseason pick-up and a rookie met the moment.",
+      "routeProgress": 1,
+      "visualMode": "aftermath",
+      "highlightNodes": [
+        "player_19",
+        "player_89",
+        "player_32",
+        "ball"
+      ],
+      "readerAction": "Keep the field in view while the inset red-zone route explains the scoring sequence that followed.",
+      "transition": "red-zone-advance",
+      "dataFacts": [
+        "Source slide: slide-16-from-doc at scroll percentage 0.95.",
+        "The source article moves from the punt return to Kansas City's red-zone touchdown and final field goal; the inset route keeps that causal sequence visible.",
+        "Highlighted GLB nodes: player_19, player_89, player_32, ball."
+      ]
+    }
+  ]
+}

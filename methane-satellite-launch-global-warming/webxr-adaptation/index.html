@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MethaneSAT WebXR Adaptation</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%230e1110'/%3E%3Cpath d='M2 10c3-4 8-5 12-3' fill='none' stroke='%23f3d86b' stroke-width='1.6'/%3E%3Ccircle cx='10.5' cy='5' r='2' fill='%237be495'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main id="app">
+      <div id="scene" aria-label="WebXR MethaneSAT orbital visualization"></div>
+      <section id="hud" aria-live="polite">
+        <div class="story-meta">
+          <span id="sectionLabel"></span>
+          <span id="beatCounter"></span>
+        </div>
+        <h1 id="beatTitle"></h1>
+        <div id="beatText"></div>
+        <div id="pageCounter"></div>
+        <div class="controls" aria-label="Story controls">
+          <button id="backButton" type="button">Back</button>
+          <button id="replayButton" type="button">Replay</button>
+          <button id="pauseButton" type="button">Pause</button>
+          <button id="dataButton" type="button">Data</button>
+          <button id="nextButton" type="button">Next</button>
+        </div>
+      </section>
+      <aside id="dataDrawer" aria-label="Current beat data"></aside>
+      <div id="loading">Loading MethaneSAT scene...</div>
+    </main>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/node_modules/three/build/three.module.js",
+          "three/examples/jsm/": "/node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

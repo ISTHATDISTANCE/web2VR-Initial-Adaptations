@@ -1,0 +1,57 @@
+# Statue of Liberty Torch WebXR Adaptation
+
+## WebXR Adaptation Concept
+
+The adaptation turns the original AR article into a guided museum-room experience centered on the captured torch GLB. The reader stays comfortably in one position while the torch rotates, source photos appear on a side panel, and a short floor route maps the object from the old pedestal to the new museum. This preserves the source story's object-first premise, its scale revelation, and its logistics narrative without requiring free roaming or dramatic camera motion.
+
+## Story Beat Transformation Plan
+
+1. Opening: preserve the headline, byline and lead while presenting the full torch as the central object.
+2. The move problem: group the first four body paragraphs around the old pedestal and the door-height constraint.
+3. 3D capture: preserve the 675-photo paragraph and the unique WebGL annotation as the scale beat.
+4. Origins: pair the 1885 transport and early balcony-access text with historical imagery.
+5. Closure: pair the 1916 redesign, Black Tom explosion and closure text with a flame/glass highlight.
+6. Restoration: use the 1980s repair and crane-lowering text to move the floor marker toward the crane stop.
+7. New museum: map the pedestal-return and new museum paragraph to the final destination marker.
+8. Taking it apart: focus on the base/balcony and the two-piece disassembly plan.
+9. Across the plaza: animate the route through crane, transport and museum entry.
+10. Meaning: return to the full torch and preserve the final Doug Phelps quotes about importance.
+
+## Asset-Role Plan
+
+- `models/torch_8-2d6fb4d7e4d6.glb`: primary 3D object, normalized to a comfortable viewing scale.
+- `textures/torch_1-31dce071a660.jpg`: opening and closing object reference.
+- `textures/torch_2-9a05d362e677.jpg`, `torch_3-a4c9cacfb221.jpg`, `torch_4-d054987d4146.jpg`, `torch_5-5253f2c3b749.jpg`: historical assembly, exhibition, lowering and repair references.
+- `textures/torchnew_1-6aad7d36d03a.jpg`, `torchnew_2-fe8eedf871a6.jpg`, `torchnew_3-1fa057c9b515.jpg`: 2018 move and new museum construction references.
+- Captured HTML and metadata: source for title, byline, lead, exact article paragraphs, captions, discovery provenance and the WebGL annotation.
+
+## Spatial Layout Plan
+
+The torch sits on a low plinth directly ahead of the viewer. A single changing source-photo panel sits to the viewer's right. The floor contains a short route with five labeled stops: Pedestal, Two pieces, Crane, Transport and Museum. Text appears as a desktop HUD outside XR and as canvas panels inside XR.
+
+## Interaction Plan
+
+The experience is linear and guided. Desktop users use Back, Replay, Pause, Notes and Next. Keyboard right/space advances, left goes back, P pauses and D toggles notes. WebXR users use controller select to advance and squeeze to pause. There is no required locomotion.
+
+## Transition And Pacing Plan
+
+Transitions are short object rotations, route-marker moves and focus-ring changes. The camera remains fixed to avoid discomfort. Longer inspection beats use slower transitions; quote and context beats use shorter hold-context transitions.
+
+## Narration And Text Preservation Plan
+
+`tools/build-story-instance.mjs` extracts `g-body` paragraphs from the captured HTML and composes the generated beats from those exact paragraphs. It also preserves the article metadata lead and byline, plus the unique source WebGL annotation: "The torch stands more than 16 feet tall and weighs 3,600 pounds." The prototype paginates long beat text rather than rewriting it.
+
+## WebXR Implementation Notes
+
+The prototype is a Vite/Three.js app in `statue-of-liberty-torch-ar-ul/webxr-adaptation/`. It uses `GLTFLoader` with `DRACOLoader`, `VRButton`, canvas text panels for XR, an HTML HUD for desktop, and a fallback procedural torch if the GLB fails. The static build output is expected at `statue-of-liberty-torch-ar-ul/dist-webxr-adaptation/` with Vite base `/statue-of-liberty-torch-ar-ul/dist-webxr-adaptation/`. Headset-ready testing should use the root HTTPS server: `npm run serve:https:lan`, then the printed LAN URL.
+
+## Ambiguities, Assumptions And Human Review
+
+- The capture contains one GLB and one unique WebGL annotation, so component-level named-node mapping is approximated with spatial focus rings rather than GLB node labels.
+- The original source was AR-first; this adaptation intentionally uses a guided museum-room staging instead of asking readers to walk through the railing.
+- The article was published before the museum opened; the preserved text keeps that time context instead of updating it.
+- Captions and credits are preserved from the capture where visible, but the opening torch detail caption is inferred from the captured cover asset and should be reviewed if publication-grade credit wording is required.
+
+## Generated WebXR Instance
+
+The prototype uses `statue-of-liberty-torch-ar-ul/webxr-adaptation/data/story-instance.json`, generated by `statue-of-liberty-torch-ar-ul/webxr-adaptation/tools/build-story-instance.mjs`.

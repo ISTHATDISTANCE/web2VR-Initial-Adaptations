@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-08T15:18:07.956Z",
+  "phase": "done",
+  "elapsed_ms": 13846,
+  "elapsed": "0m 13s",
+  "discovered": 38,
+  "queued": 0,
+  "active": 0,
+  "processed": 38,
+  "downloaded": 22,
+  "failed": 16,
+  "skipped": 331,
+  "skipped_by_robots": 0,
+  "skipped_by_limits": 0,
+  "skipped_by_relevance": 331,
+  "bytes_downloaded": 5094954,
+  "bytes_downloaded_human": "4.86 MB",
+  "max_depth": 3,
+  "max_candidates": 2000,
+  "output_root": "/Users/lutao/Desktop/web2vr_4/methane-satellite-launch-global-warming/captures/active"
+}
