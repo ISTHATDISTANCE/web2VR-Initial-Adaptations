@@ -1,0 +1,161 @@
+1. Glabal Migration: https://www.nytimes.com/interactive/2025/04/17/opinion/global-migration-facebook-data.html 
+Evalutation:
+Narratives Preservation: 4. Content wise, it is 100% the orginal text information. It preserves the section headings as as well. But the main content is shown as bulky paragraphs, losing the paragraphing structures in original story.
+Text-Visual Alignment: 4. Largely preserved. The correponding country is facing towards readers when mentioned. But some story beats are viewing in a different angle than the original web story. Also, the text labels are always showing while they are hidden in some beats of the original story.
+Assets Interpretation: 3. While the globe structure and country locations are preserved, the geographic texture is missing. The migration relationships (arc from one country to another) are not well 100% the same. 
+Dynamics Interpretation: 2. The particle system is very primitive. It is not as visually pleasing as the original story.
+Spatial Staging: 5. The story adopts an exocentric view, with the globe placed in front of the reader. 
+User Viewpoint and Comfort: 3. It is overall OK. But it is hard for readers to move closer or farther or change angles.
+Interaction Design: 3. Acceptable button click design. It uses different buttons to change story beats. (An issue) The main text panel is not very comfortable to read at the current fixed position. A better design could be either face towards the reader initial place or attached to reader's hand.
+Transition and Pacing: 5. The globe rotates in an acceptable speed. 
+Overall Usefulness: 4.
+
+More Designs:
+Interaction Design: Instead of button click, it can be hand grabing and rotating to proceed. This make it more embodied. Moreover, the objects can be interactable. It is not semantically helpful but more fun to readers in terms of a VR experience.
+Assets Interpretation, Spatial Staging and User Viewpoints: Instead of a globe, it can be a big 2D floor map. This makes the story more egocentric.
+
+
+2. Methane Satellite Launch Global Warming: https://www.nytimes.com/interactive/2024/03/03/climate/methane-satellite-launch-global-warming.html
+Evaluation:
+Narrative Preservation: 2. The first four paragraphs marked by threebird-scroll-annotations are missing. But the later text-only part is well preserved and separated, though each paragraph is bulky.
+Text-Visual Alignment: 2. (After manually prompting Codex to add the GLB model and annotations.) The GLB model does not show the infrared sensor with the annotations mention it. The generated globe for text-only part is acceptable, but they are not semantically-close related. Also, the generated orbit is not the same as satellite movement, making the orbit confusing.
+Assets Interpretation: 3. The GLB model satellite is not interpreted as the focus at the beginning. Later generated visuals are acceptable but not very semantically related. Also, it is only a empty globe without the geographical layer.
+Dynamics Interpretation: 2. The GLB model dynamics is not preserved. It is not highlighting the infrared sensors. The generated globe creatively highlights some gas fields that produces methane, which is very helpful.
+Spatial Staging: 5. The story adopts an excentric view of GLB model satellite and generated globe. They are placed in front of the reader.
+User Viewpoint and Comfort: 3. It is overall OK. But it is hard for readers to move closer or farther or change angles. (An issue) The main text panel is not very comfortable to read at the current fixed position. A better design could be either face towards the reader initial place or attached to reader's hand.
+Interaction Design: 3. Acceptable button click design. It uses different buttons to change story beats.
+Transition and Pacing: 3. The GLB model transition is not semantically related to the text narrative. It is simply changing positions. The generated globe transition is overall OK but the it is not geographically accurate. It looks more like a rotation effect than rotating a "real earth". I guess it might be probably because the globe starts from an fix initial transform and then transition to the designated transform instead of starting at the current transform. But I am not 100% sure.
+Overall Usefulness: 2.
+
+More Designs:
+Assets Interpretation & Text-Visual Alignment: The GLB models can be a standalone object instead of tied to a generated globe. The visual design of later text-only part can also be associated with methane molecules and how the satellite detect it, which is more aligned with the text content.
+Interaction Design: Instead of button click, it can be hand grabing and rotating to proceed. This make it more embodied.
+
+
+3. Kadarius Toney Punt Return Super Bowl Chiefs: https://www.nytimes.com/interactive/2023/02/13/sports/football/kadarius-toney-punt-return-super-bowl-chiefs.html
+Evaluation:
+Narrative Preservation: 5. All texts are captured and separated perfectly.
+Text-Visual Alignment: 3. While generated visuals are depicting the trajectory of player, the background picture is not changing correspondingly.
+Assets Interpretation: 2. The GLB model is not used. The generated field is not perfect. The green field is visually misaligned with lines. The player is simplified to capsules. (a minor issue) A meaningless circle on the ground is showing.
+Dynamic Interpretation: 1. The highlight of player and ball is missing. The moving anchor (supposed to be the running player) is very faint. The trajectory of ball is not rolled out beat by beat but appears suddenly.
+Spatial Staging: 4. The whole generated field is centered in front of the reader. It is easy to see everything.
+User Viewpoint and Comfort: 4. The story uses an exocentric viewpoint. It is generally good but reader is not enabled any forms of movement in VR. It is hard to change viewpoint. (An issue) The main text panel is not very comfortable to read at the current fixed position. A better design could be either face towards the reader initial place or attached to reader's hand.
+Interaction Design: 3. Acceptable button click design. It uses different buttons to change story beats.
+Transition and Pacing: 3. The tranisition is only showing the trajectory of Toney. The second half about Moore is ignored. 
+Overall Usefulness: 3.
+
+More Designs:
+Interaction Design & Text-Visual Alignment: The reader can follow player's trajectory and move with the player to proceed the story beat. The beat text should be designed along the way.
+
+
+4. Wales USMnt World Cup Goal Pulisic: https://www.nytimes.com/interactive/2022/11/21/sports/world-cup/wales-usmnt-world-cup-goal-pulisic.html
+Evaluation:
+Narrative Preservation: 5. All texts are captured and separated perfectly.
+Text-Visual Alignment: 3. The highlighted cone moves in the player's trajectory, which aligned with the text narratives. The player name annotation is missing. The background picture is not changing correspondingly.
+Assets Interpretation: 2. The GLB model is used but looks very small. Also the soccer is represented by a basic geographic cone, which is not informative and visually pleasing. (a major issue but I don't know why) The ground layer is rendered above the some players and highlights.
+Dynamics Interpretation: 4. The focus is always highlighed. But the remaining player is not dehighlighted. This makes the focus less obvious to keep track of.
+Spatial Staging: 4. The whole field is centered in front of the user. Only the laber and highlight of Pulisic fall a little far away from the center.
+User Viewpoint and Comfort: 4. The story uses an exocentric viewpoint. It is generally good but reader is not enabled any forms of movement in VR. It is hard to change viewpoint. (An issue) The main text panel is not very comfortable to read at the current fixed position. A better design could be either face towards the reader initial place or attached to reader's hand.
+Interaction Design: 3. Trigger press to move to next story beat. But the grip button is assigned to pause animation. When there are multiple interactions, make sure all interactions, especially move forward and back is assigned to available buttons.
+Transition and Pacing: 5. The transition speed is smooth.
+Overall Usefulness: 3.
+
+More Designs:
+Interaction Design & Text-Visual Alignment: The reader can follow player's trajectory and move with the player to proceed the story beat. The beat text should be designed along the way.
+
+
+5. Polar Vortex Extreme Cold: https://192.168.1.34:8444/web2vr-initial-adaptations/polar-vortex-extreme-cold/webxr-adaptation/
+Evaluation:
+Narrative Preservation: 5. All texts are captured and separated perfectly.
+Text-Visual Alignment: 1. The visuals of the story is purely generated, without using the GLB model. So text is not aligned with the correct visuals.
+Assets Interpretation: 1. The GLB model is missing. The interpretation of earth is incorrect (adding a ring the generated globe). As a story of climate, the visuals should be on the surface of globe instead of above it. The geographic base and temperature coating image in the original story is fetch but not used on the globe. 
+Dynamics Interpretation: 1. The vortex animation is incorrect. The generated particle effect is not semantically communicating vortex.
+Spatial Staging: 4. The globe is centered in front of the reader.
+User Viewpoint and Comfort: 4. The story uses an exocentric viewpoint. It is generally good but reader is not enabled any forms of movement in VR. It is hard to change viewpoint. (An issue) The main text panel is not very comfortable to read at the current fixed position. A better design could be either face towards the reader initial place or attached to reader's hand.
+Interaction Design: 3. Trigger press to move to next story beat. But the grip button is assigned to pause animation. When there are multiple interactions, make sure all interactions, especially move forward and back is assigned to available buttons.
+Transition and Pacing: 3. The GLB model transition is not semantically related to the text narrative. It is simply changing positions. The generated globe transition is overall OK but the it is not geographically accurate. It looks more like a rotation effect than rotating a "real earth". I guess it might be probably because the globe starts from an fix initial transform and then transition to the designated transform instead of starting at the current transform. But I am not 100% sure.
+Overall Usefulness: 2.
+
+More Designs:
+Dynamics Interpretation: Instead of showing vortex as a layer on the globe, it is could be 3D: make the globe bigger, and show the vortex with wind and particle effect to show the coldness.
+
+6. Statue of Liberty Torch: https://www.nytimes.com/interactive/2018/11/13/nyregion/statue-of-liberty-torch-ar-ul.html
+Evaluation:
+Narrative Preservation: 4. All texts are captured and separated perfectly. Only the color scale of temperature is missing.
+Text-Visual Alignment: 5. The texts are well aligned with the pictures. The 3D model torch is rotating meaningless but visually acceptable.
+Assets Interpretation: 4. The assets are generally placed well. (A minor issue) The highlight cone and ground lines and dots seems meaningless. (A major issue) the background is rendered on top of the text annotations. 
+Dynamics Interpretation: 5. No special dynamics in this story. The current implemention is good.
+Spatial Staging: 5. The focus (torch model) is centered in front of reader.
+User Viewpoint and Comfort: 4. The story uses an exocentric viewpoint. It is generally good but reader is not enabled any forms of movement in VR. It is hard to change viewpoint. (An issue) The main text panel is not very comfortable to read at the current fixed position. A better design could be either face towards the reader initial place or attached to reader's hand.
+Interaction Design: 3. On the web version of the adaptation, users can use mouse to drag the model. But in VR version it is not able to do so.
+Transition and Pacing: 4. The transition of 3D torch (rotating) is visually pleasing. (A minor issue) The picture change is too sudden and can be more smooth.
+Overall Usefulness: 5.
+
+More Designs:
+Assets Interpretation & Interaction Design: The torch can be resizable to increase interactivity of the story.
+Spatial Staging & User Viewpoint: The torch can be on a statue. This will make the story more egocentric.
+
+
+7. Carr Fire: https://www.nytimes.com/interactive/2018/08/04/us/carr-fire-ar-ul.html
+Evaluation:
+Narrative Preservation: 5. All texts are captured and separated perfectly.
+Text-Visual Alignment: 3. The first half of the does not have GLB models. It should not show GLB models when it is not mentioned.
+Assets Interpretation: 5. The models are presented very accurately. (A major issue) the background is rendered on top of the text annotations. (A minor issue) Some decorative rings around the GLB model is unnecessary.
+Dynamics Interpretation: 5. No special dynamics in the story. The current implemention is good.
+Spatial Staging: 5. The focus (3 GLB models) is centered in front of reader.
+User Viewpoint and Comfort: 4. The story uses an exocentric viewpoint. It is generally good but reader is not enabled any forms of movement in VR. It is hard to change viewpoint. (An issue) The main text panel is not very comfortable to read at the current fixed position. A better design could be either face towards the reader initial place or attached to reader's hand.
+Interaction Design: 3. Trigger press to move to next story beat. But the grip button is assigned to pause animation. When there are multiple interactions, make sure all interactions, especially move forward and back is assigned to available buttons.
+Transition and Pacing: 5. The transition of 3D beds, slide and chimney is smooth.
+Overall Usefulness 4.
+
+More Designs:
+Assets Interpretation & Text-Visual Alignment: The 3 models can be placed at the same time when they are mentioned to show how severe the fire is.
+
+
+8. Thai Cave Rescue: https://www.nytimes.com/interactive/2018/07/21/world/asia/thai-cave-rescue-ar-ul.html
+Evaluation:
+Narrative Preservation: 5. All texts are captured and separated perfectly.
+Text-Visual Alignment: 1. The visual is not designed to follow rescue path into the cave. The text is aligned to generated 2D dots and lines on the ground. 
+Assets Interpretation: 1. The visual is not designed to follow rescue path into the cave. A generated yellow platform is meaningless. (A major issue) the background is rendered on top of the text annotations.
+Dynamics Interpretation: 1. Due to the visual failure, the dynamics is not valid.
+Spatial Staging: 2. It should be positioned as as a top-to-bottom design to be aligned with the reality, instead of being from left to right on the ground.
+User Viewpoint and Comfort: 4. The story uses an exocentric view, which is generally OK. (An issue) The main text panel is not very comfortable to read at the current fixed position. A better design could be either face towards the reader initial place or attached to reader's hand.
+Interaction Design: 3. Trigger press to move to next story beat. But the grip button is assigned to pause animation. When there are multiple interactions, make sure all interactions, especially move forward and back is assigned to available buttons.
+Transition and Pacing: 2. The transition is only the movement of highlight cones. It is not visually obvious. 
+Overall Usefulness: 1.
+
+More Designs:
+Assets Interpretation & Interaction Design & User Viewpoint 1: The story visuals could be top-bottom design, where readers can climb up and down to rescue people trapped in the cave. The interactions are combodied climbing. The user viewpoint becomes egocentric in this case.
+Assets Interpretation & Interaction Design & User Viewpoint 2: The story visual can also be exocentric, with the 3D terrain in front of the reader. A highlight dot moves as the reader proceed the story, indicating the progress of the rescue. The surrounding environment should use the GLB model, which indicate the chamber entry shape at each step.
+
+
+9. Bowie Costumes: https://www.nytimes.com/interactive/2018/03/20/arts/design/bowie-costumes-ar-3d-ul.html
+Evaluation:
+Narrative Preservation: 5. All texts are captured and separated perfectly.
+Text-Visual Alignment: 5. The texts are perfectly aligned with the 3 GLB costumes. The background picture is showing the correponding costumes when mentioned.
+Assets Interpretation: 4. The focus of visuals (3 GLB costumes) is well presented. The two pictures are showing at the correct time. (A minor issue) The ground is showing generated lines and dots for story progress, but it is unnecessary and little disturbing. (A major issue) the background is rendered on top of the text annotations. (A minor issue) In VR version, the annotation text is overlapping the the 3D GLB models.
+Dynamics Interpretation: 4. No special dynamics needed. But it could be better if the costumes could rotate smoothly by default instead of being almost static.
+Spatial Staging: 5. In VR, the 3D costumes are shown on a stage. And two images are shown on both side. This is a valid design.
+User Viewpoint and Comfort: 4. The story uses an exocentric viewpoint, which is comfortable for an exhibition-style VR story experiences. (An issue) The main text panel is not very comfortable to read at the current fixed position. A better design could be either face towards the reader initial place or attached to reader's hand.
+Interaction Design: 3. Trigger press to move to next story beat. But the grip button is assigned to pause animation. When there are multiple interactions, make sure all interactions, especially move forward and back is assigned to available buttons.
+Transition and Pacing: 3. Sudden changes between story beats. Acceptable but not perfect.
+Overall Usefulness: 4.
+
+More Designs:
+Assets Interpretation & Interaction Design & User Viewpoint: Instead of watching the GLB model, reader can wear the costume.
+Assets Interpretation: The story can be a art gallery that shows pictures and GLB models of Bowie's work in an exhibition format.
+
+10. Is Pluto a Planet: https://www.nytimes.com/interactive/2022/science/is-pluto-a-planet.html
+Evaluation:
+Narrative Preservation: 4. The narratives is largely preserved. However, the branching structure of the story is not showing as an interactivity in the story. It directly reveals answers to the reader.
+Text-Visual Alignment: 5. The text is aligned with the "planet" mentioned.
+Assets Interpretation: 4. The "planets" are presented perfectly. (A issue) Pluto is not spinning on its axis. (A major issue) the model of Vesta is missing. It is not in the original story so a generated model should be there if author wants to include its visual. (A minor issue) Moon should not have surrounding rings.
+Dynamics Interpretation: 5. The "planets" are spinning. This dynamic makes sense. As the story proceeds, the "planet" moves to the front and back, which is an aceeptable design of highlight and dehighlight.
+Spatial Staging: 5. The size and position of the "planets" are comfortable in VR.
+User Viewpoint and Comfort. 4. The story uses an excentric view, which is comfortable for an exhibition-style VR story experiences. (An issue) The main text panel is not very comfortable to read at the current fixed position. A better design could be either face towards the reader initial place or attached to reader's hand.
+Interaction Design: 4. The moving forward and backward through button press is acceptable. It lacks the interactions to select poll answers.
+Transition and Pacing: 5. It is good to have smooth move of "planets" between story beats.
+Overall Usefulness: 5.
+
+More Designs:
+Assets Interpretation: Instead of laying out all "planets" in line in front of reader, the "planets" can be placed in a solar system, at their corresponding places to mimic the real layout. The solar system can be large and readers are traveling on a spaceship to be more realistic.
